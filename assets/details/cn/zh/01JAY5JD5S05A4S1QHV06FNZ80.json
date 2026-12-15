@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "该“色彩方案”的灵感源自一种以蓝色着色为特征的彩色负片。当您想要突出天空的深蓝色时，请尝试这一“色彩方案”。\n该“色彩方案”是“Negative Film Blue 01a”“色彩方案”的变体，其特点是增加了对比度和饱和度。",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_Bu_01b",
   "pictureControl": {
     "settingName": "Kodak_UltraMAX_ed",
@@ -29,24 +30,44 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1701187980000",
-    "exposureTime": "1/800",
-    "fNumber": "4",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "focalLength": "34.5mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "34.5mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/800",
+    "aperture": "f/4",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-11-28T16:13:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "camera_detail_url": "",
@@ -54,48 +75,6 @@
   "lens_detail_url": "https://www.nikon.com.cn/sc_CN/product/nikkor-lenses/z-mount/zoom/normal-zoom/z-24-70mm-f-4-s",
   "lens_tmall_url": "",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/57/579ee470b0e0dceabab2c030531fe379826298e79845ec7a604a12df1697b27f.jpg",
-  "previous_recipe": {
-    "id": "01JAY5P0CA96Y1GR893GXTKZ5H",
-    "name": "Negative Film Green&Cyan 01a",
-    "publicDate": "2024-10-24T09:29:30+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Negative_GnCy_01a",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/39/398641f11dd204776767b34f4c53a48a4cb95694d8df79b626c2a899826cc6a8.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAY5C9JYPKVENBG9WT9B0BWR",
-    "name": "Negative Film Blue 01a",
-    "publicDate": "2024-10-24T09:25:15+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Negative_Bu_01a",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/c9/c91b620716129dc5b494de2ffa36651646aa1f7f36adbf45e2e4162e2274b97a.jpg"
-  }
+  "thumbnail": "img/57/579ee470b0e0dceabab2c030531fe379826298e79845ec7a604a12df1697b27f.jpg"
 }

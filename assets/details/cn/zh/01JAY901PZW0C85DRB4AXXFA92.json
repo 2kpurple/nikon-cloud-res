@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\nGolden Dusk色彩方案可将您的图像变成一个温暖而怀旧的世界。它旨在唤起一种让人联想到温暖的秋天日落的舒适氛围，突出鲜艳生动的黄色和橙色色相，在您的照片中注入高饱和度和低对比度，同时增强白色色调的表现力。该色彩方案非常适合营造温馨的氛围，以柔和、活力四射的光芒增添照片魅力，因而是拍摄风景、肖像和城市风光的理想选择。\n该色彩方案专为充满暖光的拍摄环境而设计，例如沐浴在日出或日落的金色光芒下时，或是在色彩缤纷的环境中。特别是在黄金时段，您使用该色彩方案拍出的图像简直就像被笼罩在迷人的金色光波里。",
+  "cameraRecipeName": "",
   "pictureControlName": "GoldenDusk_EmilieH",
   "pictureControl": {
     "settingName": "Golden Dusk",
@@ -29,24 +30,44 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1708585429000",
-    "exposureTime": "1/1000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "69mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "69mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-02-22T07:03:49",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "camera_detail_url": "",
@@ -54,48 +75,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=599609184798",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/66/66e60746dff294f46ffd247d2056ac80a982743a7de023253df387d1b52907f1.jpg",
-  "previous_recipe": {
-    "id": "01JAY948WX5Q9DKCSY7V4FNX6M",
-    "name": "Boho Look by Emilie Hill",
-    "publicDate": "2024-10-24T11:29:40+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "BohoLook_EmilieH",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/21/215bc285200277208bf3b911b9bfbf56674f5f0de17f54d76ac2b2bf69762497.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAY8WHRQFGB7F1S4626H98VT",
-    "name": "Blue Mood by LUIZCLAS",
-    "publicDate": "2024-10-24T11:25:34+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "BlueM_LUIZCLAS",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/f4/f47581a2092447fa1ea646d1f1f6e7fe125311bf64a06498bf384329a77df356.jpg"
-  }
+  "thumbnail": "img/66/66e60746dff294f46ffd247d2056ac80a982743a7de023253df387d1b52907f1.jpg"
 }

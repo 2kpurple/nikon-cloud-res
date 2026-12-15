@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Dit recept is geïnspireerd op een soort kleurnegatieve film die gekenmerkt wordt door groene en cyaan kleuring. De helderblauwe kleur creëert een gevoel van transparantie.\nEen variatie van recept “Negative Film Green&Cyan 01a” in dit recept staan verhoogd contrast en verzadiging.",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_GnCy_01b",
   "pictureControl": {
     "settingName": "Kodak_Ektar_re_ed",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1702033633000",
-    "exposureTime": "1/500",
-    "fNumber": "8",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "24mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/500",
+    "aperture": "f/8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-08T11:07:13+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/cf/cfe885c4d6f1ee5005a3432bebf440c6d67cd17fdf1b82dc766316512c5d39a6.jpg"
 }

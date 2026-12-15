@@ -11,6 +11,7 @@
   "recipeMemo": "Comments from the Creator\nThe Golden Hour Glow imaging recipe provides a hit of golden warmth throughout the frame while enhancing contrast. It is meant for photos with warm tones taken during golden hour, or environmental portraits with dominant yellow tones that you want to warm up. Yellow tones transform into honey hues, while greens are deepened and warmed. Both saturation and highlights are increased, allowing the light in the frame to shimmer with an amber-colored vibrance.\nPhotographing with warmer tones during the golden hour can infuse an image with abundant light and bright colors, but it can also present photography challenges. Skin tones may fall into shadow, images can appear flat, and color casts may dominate.",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThe Golden Hour Glow imaging recipe provides a hit of golden warmth throughout the frame while enhancing contrast. It is meant for photos with warm tones taken during golden hour, or environmental portraits with dominant yellow tones that you want to warm up. Yellow tones transform into honey hues, while greens are deepened and warmed. Both saturation and highlights are increased, allowing the light in the frame to shimmer with an amber-colored vibrance.\nPhotographing with warmer tones during the golden hour can infuse an image with abundant light and bright colors, but it can also present photography challenges. Skin tones may fall into shadow, images can appear flat, and color casts may dominate.",
+  "cameraRecipeName": "",
   "pictureControlName": "GoldenHourGlow_DAnn",
   "pictureControl": {
     "settingName": "GoldenHourGlow_DAnn",
@@ -29,46 +30,42 @@
   "exif": {
     "model": "NIKON Z 9",
     "dateTimeOriginal": "1719341826000",
-    "exposureTime": "1/200",
-    "fNumber": "2.2",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "3",
-    "flash": "SPEEDLIGHT",
-    "focalLength": "135mm",
-    "exposureMode": "1",
-    "whiteBalance": "6670K",
     "lensModel": "NIKKOR Z 135mm f/1.8 S Plena",
-    "focusMode": "AF-S",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "17",
+      "6670K",
+      null,
+      null
+    ],
     "activeDLighting": "0",
-    "afAreaMode": "02_c3"
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "2",
+    "exposureCompForFlash": "0",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-06-25T18:57:06+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 9",
   "lens": "NIKKOR Z 135mm f/1.8 S Plena",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/ea/ea7cf00fe322faf743f2f8dd75ce837e2c184f56e9823beeb509289ff81c9f86.jpg"
 }

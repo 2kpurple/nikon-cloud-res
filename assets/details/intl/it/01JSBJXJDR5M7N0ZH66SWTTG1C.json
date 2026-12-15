@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti della creatrice\nQuesta è una ricetta con toni magenta che dà l'impressione che le immagini siano state catturate su pellicole scadute. Volevo che le immagini rappresentassero le scene in un modo sbiadito, ma anche memorabile. Il contrasto è basso, le ombre sono vivacizzate e la luminosità è generalmente sottotono. Intendevo che le immagini fossero più scure, ma la luminosità può essere regolata per adattarsi alle preferenze individuali.\nLe immagini risultanti appaiono più naturali di quanto ci si potrebbe aspettare, quindi questa ricetta è efficace per creare un'atmosfera insolita e migliorare i toni della pelle nei ritratti.",
+  "cameraRecipeName": "",
   "pictureControlName": "RoseOldFilm_hinano",
   "pictureControl": {
     "settingName": "RoseOldFilm_hinano",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1733830860000",
-    "exposureTime": "1/1000",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z MC 50mm f/2.8",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-12-10T11:41:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z MC 50mm f/2.8",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/16/16f63156fea7248038d0f5c0e8a4437d27995b1252b8c37a18c9496748c4f64a.jpg"
 }

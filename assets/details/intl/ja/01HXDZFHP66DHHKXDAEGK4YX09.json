@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "色味に強い特徴を持つカラーネガフィルムを参考にしたレシピです。肉眼での見た目と異なる色味で幻想的な印象を演出します。\n全体的なコントラストや彩度は控えめにしています。暗部にシアン、中間調にレッド寄りのマゼンダ、明部にグリーンを乗せ、さらに、イエローを強調しています。",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_YeGn_01a",
   "pictureControl": {
     "settingName": "MARIX_400D_ba",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1702047706000",
-    "exposureTime": "1/1250",
-    "fNumber": "5.6",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "51mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "51mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-08T15:01:46+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/ba/ba684872c8ce331df731ff5bf6d206f47cd26e325e8ff36ce1a87233d391a9cd.jpg"
 }

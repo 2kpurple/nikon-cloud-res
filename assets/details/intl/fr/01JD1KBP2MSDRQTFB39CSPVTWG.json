@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commentaires du créateur\nLa recette Summertime Shine crée une ambiance estivale vintage et mémorable avec des teintes chaudes de jaune et d'orange. Apportant un rendu global teinté de nostalgie et de douceur à votre image, elle convient parfaitement aux scènes de jour. Que vous réalisiez des portraits sous une forte lumière naturelle, preniez des instantanés urbains ou des photos de voyage, cette recette permet de conserver les précieux moments sous forme de souvenirs chaleureux.",
+  "cameraRecipeName": "",
   "pictureControlName": "SummerShine_Dondre",
   "pictureControl": {
     "settingName": "SummerShine_Dondre",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722675726000",
-    "exposureTime": "1/1250",
-    "fNumber": "2.8",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-03T09:02:06+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/6a/6af8a68c346d1f7664e78458f427d037d252363e4b8ab2671f6950fea3ea97d2.jpg"
 }

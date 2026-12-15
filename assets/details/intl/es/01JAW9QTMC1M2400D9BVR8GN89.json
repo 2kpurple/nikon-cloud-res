@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nEsta receta es perfecta con escenas de la vida diaria bajo la luz natural, ya sea en días nublados, soleados o con niebla. Entre los escenarios específicos están el césped verde, el cielo azul, las texturas de madera y temas similares. Controla excelentemente la saturación del color y el contraste de las fotos, dando como resultado una sensación suave y natural.",
+  "cameraRecipeName": "",
   "pictureControlName": "Nature_Links",
   "pictureControl": {
     "settingName": "FLEXIBLE_COLOR",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1721487166000",
-    "exposureTime": "1/2000",
-    "fNumber": "5.6",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "31mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "31mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/2000",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-20T14:52:46+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/b4/b4c968e5e8b1fb3f140ceecce696460e8c8085d288a911efd46a74970528917e.jpg"
 }

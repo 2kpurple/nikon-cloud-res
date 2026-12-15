@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios de la creadora\nMoody Shadows ha sido creada para infundir a sus imágenes un ambiente rico y oscuro que recuerda a las pinturas clásicas. Este preajuste protege y mejora las sombras, introduciendo un tono mate que añade profundidad y textura. Al reducir las altas luces y el punto blanco al mismo tiempo que se aumenta el punto negro, se crea una calidad suave, cremosa y pictórica. Añadiendo tonos suaves y cálidos a las sombras, los tonos medios y las altas luces proporcionan una sensación cohesiva y sugerente. Con Moody Shadows, sus fotos tendrán un aspecto sofisticado y atmosférico combinando el contraste y la delicada calidez para crear una estética hermosamente equilibrada y taciturna.\nNota: Al aplicar Moody Shadows en NX Studio en lugar de en la cámara, se recomienda añadir +0,50 EV de compensación de exposición. La configuración de los preajustes oscurecerá la imagen, por lo que este ajuste asegurará un resultado final bien equilibrado.",
+  "cameraRecipeName": "",
   "pictureControlName": "MoodyShadows_Gilmar",
   "pictureControl": {
     "settingName": "MoodyShadows_Gilmar",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1720976816000",
-    "exposureTime": "1/200",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "125",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "85mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 85mm f/1.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "85mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "125",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-07-14T17:06:56+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 85mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/cd/cdae40a0100d2084bd3a455b3065f165f7d6d5f46acfd99b3e794d78cd3a4145.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "クリエイターのコメント\n「Painterly Light」は、キアロスクーロ（明暗法）などの技法で芸術に革命を起こした17世紀のオランダの巨匠画家たちからインスピレーションを受けたレシピです。特にレンブラント・ファン・レインは、光と影を見事に操り、情緒的で美しい作品を生み出しました。巨匠たちのスタイルで光と影のゆらぎを際立たせた写真を撮るためにこのレシピを作りました。青と影を深くすることで光と闇のコントラストが強まり、クラシック絵画で見られる印象的な効果を表現することができます。また、金色の色合いやハイライトを強調し、淡い色の部分に暖かみを与えます。指向性のある光を活かした画像は洗練され、深みが増し、彩度とコントラストが更に上がります。",
   "recipeOutline": "",
   "recipeDetail": "クリエイターのコメント\n「Painterly Light」は、キアロスクーロ（明暗法）などの技法で芸術に革命を起こした17世紀のオランダの巨匠画家たちからインスピレーションを受けたレシピです。特にレンブラント・ファン・レインは、光と影を見事に操り、情緒的で美しい作品を生み出しました。巨匠たちのスタイルで光と影のゆらぎを際立たせた写真を撮るためにこのレシピを作りました。青と影を深くすることで光と闇のコントラストが強まり、クラシック絵画で見られる印象的な効果を表現することができます。また、金色の色合いやハイライトを強調し、淡い色の部分に暖かみを与えます。指向性のある光を活かした画像は洗練され、深みが増し、彩度とコントラストが更に上がります。",
+  "cameraRecipeName": "",
   "pictureControlName": "PainterlyLight_DAnn",
   "pictureControl": {
     "settingName": "PainterlyLight_DAnn",
@@ -29,48 +30,48 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1710954757000",
-    "exposureTime": "1/250",
-    "fNumber": "9",
-    "exposureProgram": "1",
-    "iso": "64",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "SPEEDLIGHT",
-    "focalLength": "85mm",
-    "exposureMode": "1",
-    "whiteBalance": "6250K",
     "lensModel": "NIKKOR Z 85mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "85mm",
+    "whiteBalance": [
+      "17",
+      "6250K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/9",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "64",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "exposureCompForFlash": "0",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-03-20T17:12:37+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 85mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/a6/a671d176450345dac63b0fa0547c6e887bd379554ef600717b9bc4d3f670caef.jpg"
 }

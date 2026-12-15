@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti del creatore\nQuesta ricetta di preimpostazione fotografica conferisce alle immagini un effetto vintage caldo e nostalgico, ispirato all'estetica intramontabile della fotografia di filmati classica. Toni ricchi e dorati e alte luci soffuse evocano la sensazione di ricordi illuminati dal sole, mentre la grana sottile e il contrasto delicato aggiungono un fascino retrò che ricorda le macchine fotografiche analogiche del passato. I colori sono bilanciati con cura per esaltare i rossi, i gialli e i marroni, creando un'atmosfera invitante che è allo stesso tempo onirica e autentica. Perfetta per ritratti, paesaggi o momenti quotidiani, questa preimpostazione trasforma le foto digitali in istantanee evocative che catturano lo spirito delle epoche passate. Che si desideri un'atmosfera cinematografica o semplicemente aggiungere un tocco di calore e nostalgia al proprio lavoro, questo effetto trasporterà le immagini indietro nel tempo, conferendo loro il carattere lirico e la profondità dei vintage film. Ideale per chiunque cerchi un look creativo e di ispirazione retrò con un tocco moderno, questa ricetta fa sì che ogni foto appaia come un ricordo prezioso.",
+  "cameraRecipeName": "",
   "pictureControlName": "VINTAGE_FILM_Ludwig",
   "pictureControl": {
     "settingName": "VINTAGE_FILM_Ludwig",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1751551993000",
-    "exposureTime": "1/640",
-    "fNumber": "8",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "70mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/640",
+    "aperture": "f/8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-07-03T14:13:13+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/16/1652a0ed96cd222e1ed6a1608f42b33121ad54684ee4474ae86c6fbb2add7564.jpg"
 }

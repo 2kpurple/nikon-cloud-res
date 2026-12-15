@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "\n제작자의 설명\nBoho Look 레시피는 이미지에 섬세한 파스텔 매력을 더하기 위해 만들어졌습니다. 부드럽고 몽환적인 느낌을 주기 위해 만들어진 이 레시피는 차분하고 자연스러운 톤을 베이스로 핑크 색조와 따뜻한 섀도우로 쿨한 느낌을 더합니다. 낮은 채도로 콘트라스트를 강조하여 은은하고 신비로운 분위기를 연출합니다.\n\n구름이 많거나 흐린 날과 같이 은은하게 퍼지는 조명에서 촬영하는 데  추천하며 실내외 인물 사진, 여행, 일상 사진 촬영에 적합할 뿐만 아니라 전체적으로 부드럽고 몽환적인 분위기로 만들어 줍니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "BohoLook_EmilieH",
   "pictureControl": {
     "settingName": "Boho Look",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1708584860000",
-    "exposureTime": "1/250",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "38mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "38mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-02-22T06:54:20+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/21/215bc285200277208bf3b911b9bfbf56674f5f0de17f54d76ac2b2bf69762497.jpg"
 }

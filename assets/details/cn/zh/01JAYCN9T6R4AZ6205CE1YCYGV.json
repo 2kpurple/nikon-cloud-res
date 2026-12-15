@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n暖调暗光\n适合室内环境，暖色调暗光，优化了环境和主体的对比度，加强色调柔和感和光线的过渡，营造出温暖治愈的氛围。",
+  "cameraRecipeName": "",
   "pictureControlName": "WarmDimLight_Luna",
   "pictureControl": {
     "settingName": "FLEXIBLE_COLOR",
@@ -29,26 +30,47 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1704096238000",
-    "exposureTime": "1/250",
-    "fNumber": "1.2",
-    "exposureProgram": "3",
-    "iso": "800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cc"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/1.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cc",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-23T15:15:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "camera_detail_url": "",
@@ -56,48 +78,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=627828785632",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/29/298816ca258cd1ca1ecf25ee951bd4ab594aa97951e0a679ee5fa644d2e72f32.jpg",
-  "previous_recipe": {
-    "id": "01JD6FGX28AYSP9H9B036N1T2D",
-    "name": "Sunkissed Warmth by Julia Nimke",
-    "publicDate": "2024-11-21T13:33:44+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "SunkissedWarm_Julia",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/e5/e503e77e6c1f948a229d423bfd431c168a289a4fc6e5364ff1a3ea4b0644d3c2.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAYCJP2B79XXAHE7YT7B1ME4",
-    "name": "Blue Hour by Luna",
-    "publicDate": "2024-10-24T13:21:31+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "BlueHour_Luna",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/a1/a15679d6740c7dcd9dbfb3bca4e2b97770c16f2e194a2195bc6ccba81e09741c.jpg"
-  }
+  "thumbnail": "img/29/298816ca258cd1ca1ecf25ee951bd4ab594aa97951e0a679ee5fa644d2e72f32.jpg"
 }

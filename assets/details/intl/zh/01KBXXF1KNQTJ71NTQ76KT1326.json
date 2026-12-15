@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n“Grit & Glow”以高对比度为特色，将深邃浓郁的阴影与明亮鲜艳的高光相结合。色彩充满活力，尤其是橙色和红色，在冷调的阴影背景衬托下更添暖意。肤色保留一丝冷调，又带有淡淡的暖色调，营造出一种均衡而富有张力的氛围。深色区域醒目突出，添加了一种原始且前卫的感觉。这种风格充满力量与动感，非常适合用于充满张力的叙事场景。\n\n使用该色彩方案时，建议在照相机上将[动态D-Lighting]设为[高+]或[高1]。选择其中任一选项可在保留亮部细节的同时在图像中实现丰富、电影般的色调渐变。",
+  "cameraRecipeName": "",
   "pictureControlName": "CineBias-WC",
   "pictureControl": {
     "settingName": "CineBias-WC",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON ZR",
     "dateTimeOriginal": "1762613360000",
-    "exposureTime": "1/1600",
-    "fNumber": "2.8",
-    "exposureProgram": "3",
-    "iso": "200",
-    "exposureBiasValue": "+0.3",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "70mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S II",
-    "focusMode": "AF-C",
-    "activeDLighting": "7",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "7",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1600",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "+0.3",
+    "iso": [
+      "200",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-11-08T14:49:20+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON ZR",
   "lens": "NIKKOR Z 24-70mm f/2.8 S II",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/20/20811bc828711618bd37cde9e92fc31306867288fb2c62bc4a88f5273f36ae94.jpg"
 }

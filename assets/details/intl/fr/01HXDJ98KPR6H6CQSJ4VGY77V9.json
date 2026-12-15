@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commentaires du créateur\nLa recette Purple Mood crée une expérience visuelle onirique, en présentant de fortes ombres aux tons violets et des hautes lumières jaunes. Le contraste élevé renforce les ombres, ce qui en fait une recette parfaitement adaptée aux scènes sombres, créant une ambiance quelque peu mystérieuse.\nCette recette donne les meilleurs résultats sous un éclairage artificiel, mais fonctionne bien en photographie intérieure et extérieure.",
+  "cameraRecipeName": "",
   "pictureControlName": "PurpleM_LUIZCLAS",
   "pictureControl": {
     "settingName": "Purple Mood",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1705833208000",
-    "exposureTime": "1/250",
-    "fNumber": "1.2",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/1.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-01-21T10:33:28+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/7f/7fb08ba5b2440fe3ad3f455ff505dff8082f4906fface6cf6742ffda75bbb0ec.jpg"
 }

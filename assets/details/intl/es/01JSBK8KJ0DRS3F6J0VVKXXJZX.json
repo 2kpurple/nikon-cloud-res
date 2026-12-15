@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nEsta receta simula el estilo de la fotografía de película, con un contraste moderado y colores ricos. Mejora los tonos del cian en las zonas medias a oscuras al mismo tiempo que preserva los tonos saludables y cálidos de la piel de los sujetos. Es apta en varios entornos y climas, y su esquema cromático puede usarse a largo plazo.",
+  "cameraRecipeName": "",
   "pictureControlName": "VitalityFilm_Pmango",
   "pictureControl": {
     "settingName": "VitalityFilm_Pmango",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1733928545000",
-    "exposureTime": "1/160",
-    "fNumber": "18",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "-0.3",
-    "meteringMode": "5",
-    "focalLength": "55mm",
-    "exposureMode": "1",
-    "whiteBalance": "SUNNY",
     "lensModel": "VR 24-70mm f/2.8G",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "55mm",
+    "whiteBalance": [
+      "5",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "1",
+      "0.0",
+      "+1.0"
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "1,0.0,+1.0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/160",
+    "aperture": "f/18",
+    "exposureBiasValue": "-0.3",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-12-11T14:49:05+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "AF-S NIKKOR 24-70mm f/2.8E ED VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/bf/bfe11ae8ee410bd5dccfa463e839840b9424f00c2e4c1dc9f70d270725aa8a70.jpg"
 }

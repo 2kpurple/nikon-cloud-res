@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "イエローの発色が特徴のカラーネガフィルムを参考にしたレシピです。朝焼けや夕焼けを鮮やかに演出します。全体的なコントラストや彩度は控えめにし、暗部にブルー、明部にパープルを乗せています。",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_Ye_01a",
   "pictureControl": {
     "settingName": "ColorPlus_re_ba",
@@ -29,46 +30,39 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1702775800000",
-    "exposureTime": "1/3200",
-    "fNumber": "5.6",
-    "exposureProgram": "1",
-    "exposureBiasValue": "-0.3",
-    "meteringMode": "5",
-    "focalLength": "42mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "42mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/3200",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "-0.3",
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-16T18:16:40+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/c1/c1bdb5805f419ef3aa05612b7efa632a839375904ab91ddb42064b1423890b57.jpg"
 }

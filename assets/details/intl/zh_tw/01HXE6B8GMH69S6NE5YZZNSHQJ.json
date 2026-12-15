@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "這個色彩方案的靈感來源於電影中常用的色彩分級技術“橙色和藍綠色”的效果。\n它突出了橙色及其青綠色的互補色。對比度有所增強，以突出造型的色彩。",
+  "cameraRecipeName": "",
   "pictureControlName": "ClrMode_TealOr_01a",
   "pictureControl": {
     "settingName": "Si_TealOrange0",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1700699544000",
-    "exposureTime": "1/4000",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "500",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "24mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/4000",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "500",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-11-22T16:32:24+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/19/19059194d4c1a5d0ea1fb6dceb91175d35474e3cc6533fc0b418ff7262384925.jpg"
 }

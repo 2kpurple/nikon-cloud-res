@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nColor Splash voegt een mild spatje van levendige verzadiging toe aan elke tint, waarmee uw foto’s worden verbeterd met een levendige maar toch evenwichtige uitstraling. Dit recept is perfect voor mensen die hun beelden willen voorzien van glans en helderheid zonder het tafereel ermee te overspoelen. Een warme noot in de hoge lichten creëert een uitnodigende gloed, terwijl zorgvuldige aanpassingen ervoor zorgen dat huidtinten natuurlijk blijven. Met Color Splash stralen uw foto’s zachte, levendige energie uit, waardoor elke kleur er net genoeg uitspringt om de aandacht te trekken, zonder de natuurlijke schoonheid van het beeld te overstemmen.",
+  "cameraRecipeName": "",
   "pictureControlName": "ColorSplash_Gilmar",
   "pictureControl": {
     "settingName": "ColorSplash_Gilmar",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1720882081000",
-    "exposureTime": "1/250",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "85mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 85mm f/1.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "85mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-07-13T14:48:01+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 85mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/88/8878de226a7de765e5f4ac02638588f0397dc3bdcb1b2155774033f70c2a7dbb.jpg"
 }

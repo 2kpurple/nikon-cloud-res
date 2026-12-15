@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nВсе, с чем мы сталкиваемся и чему уделяем внимание каждый день, наполнено любовью, будь то небо, деревья, цветы или люди, которых мы любим. Этот рецепт основан на моем подходе – мне нравятся яркие тона в изображениях. Я рекомендую использовать его в солнечные дни для фотографий с синим небом, природной зеленью, пурпурными и желтыми цветами. Вы получите яркие, живые изображения, которые никогда не наскучат. Для достижения оптимальных результатов я рекомендую использовать настройку «Активный D-Lighting Сверхусиленный». Это поможет вам создать яркие, живые изображения, которые не перестанут очаровывать.",
+  "cameraRecipeName": "",
   "pictureControlName": "CallItLove_Faloo Mi",
   "pictureControl": {
     "settingName": "CallItLove_Faloo Mi",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1739521358000",
-    "exposureTime": "1/3200",
-    "fNumber": "5.6",
-    "exposureProgram": "3",
-    "iso": "320",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "48mm",
-    "exposureMode": "0",
-    "whiteBalance": "5560K",
     "lensModel": "NIKKOR Z 28-75mm f/2.8",
-    "focusMode": "AF-C",
-    "activeDLighting": "5",
+    "focalLength": "48mm",
+    "whiteBalance": [
+      "17",
+      "5560K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "5",
+    "shootingMode": "A",
+    "shutterSpeed": "1/3200",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "320",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-02-14T08:22:38+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 28-75mm f/2.8",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/17/171541ed813443698d8253fc4a4cdc7a8a07616552c8992d9c9f6d52ac35d8de.jpg"
 }

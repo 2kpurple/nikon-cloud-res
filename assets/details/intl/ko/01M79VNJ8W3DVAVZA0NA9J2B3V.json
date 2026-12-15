@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\n이 레시피는 사진에 차갑고 몽환적인 느낌을 더해줍니다. 모든 장면은 독특하게 보이므로, 이를 색 보정의 기준으로 삼아 이미지에 맞게 조정하면 자신만의 스타일을 만들 수 있습니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "BlueHour_Rafaelle",
   "pictureControl": {
     "settingName": "BlueHour_Rafaelle",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1751141421000",
-    "exposureTime": "1/1250",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "250",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "14mm",
-    "exposureMode": "1",
-    "whiteBalance": "SHADE",
     "lensModel": "NIKKOR Z 14-24mm f/2.8 S",
-    "focusMode": "MANUAL",
-    "activeDLighting": "0",
+    "focalLength": "14mm",
+    "whiteBalance": [
+      "7",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "250",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "MF",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2025-06-28T20:10:21+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 14-24mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/a1/a1a6f7f7e9a5632a232646a8690c5473df82238903e48a19bcbd3ba1403be6a5.jpg"
 }

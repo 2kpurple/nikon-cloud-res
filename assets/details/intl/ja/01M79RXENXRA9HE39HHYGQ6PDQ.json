@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "クリエイターからのコメント\nこのレシピは、情景本来の質感を保ちながら、画像に温もりと柔らかさの効果を加えます。肌の色をより魅力的に引き出すとともに、寒色を和らげて全体のバランスを整えることで、穏やかで落ち着いた仕上がりになります。屋外での人物撮影、旅行写真、日常のスナップショットに適しており、明るい場所や曇り空の下の撮影におすすめです。強い光を和らげたいとき、寒色や曇りのシーンに温かみを足したいとき、あるいは日常の光景にさりげないノスタルジックな雰囲気を与えたいときにお使いください。",
+  "cameraRecipeName": "",
   "pictureControlName": "LaMer_LouJasmine",
   "pictureControl": {
     "settingName": "LaMer_LouJasmine",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1781978058000",
-    "exposureTime": "1/250",
-    "fNumber": "8",
-    "exposureProgram": "1",
-    "iso": "160",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "3",
-    "focalLength": "43mm",
-    "exposureMode": "1",
-    "whiteBalance": "FLASH",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "43mm",
+    "whiteBalance": [
+      "16",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "1",
+      "0.0",
+      "0.0"
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "1,0.0,0.0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "160",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "2",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2026-06-20T17:54:18+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/80/803926d92ad35ec35d0b98f7e950ed4bc7b19d56139d9e7761dc991878987c3a.jpg"
 }

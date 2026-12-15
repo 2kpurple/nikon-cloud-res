@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "This recipe was inspired by a tungsten color negative film. Typical night views are made to look like scenes from movies.\nUse this recipe with a white balance setting near 3200K. The recipe dials down the overall contrast and saturation. Shadows are condensed with added yellow and blue is applied to the highlights. Reds are adjusted to a magenta tint.",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_T_01a",
   "pictureControl": {
     "settingName": "MARIX_800T_ba",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1699224037000",
-    "exposureTime": "1/200",
-    "fNumber": "2",
-    "exposureProgram": "3",
-    "iso": "1600",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "0",
-    "whiteBalance": "3000K",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "17",
+      "3000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "1600",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-11-05T22:40:37+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/dc/dce635a16707321dc2ef6383971d5e137410a337e5a416f10fd0005c26802d63.jpg"
 }

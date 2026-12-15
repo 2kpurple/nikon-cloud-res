@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nLa fotografía en blanco y negro siempre ha sido mi gran pasión. Al capturar tomas en películas en blanco y negro, no hay una solución única. Las diferentes emulsiones de las películas responden a la luz y a los tonos de color de modo diferente, por lo que decidí crear una colección de recetas Flexible Picture Control que imitase el aspecto único de mis películas favoritas. Esta receta está diseñada para imitar la curva de reproducción de tonos de la emulsión de película en blanco y negro European ISO 100 clásica. Ha sido optimizada para lograr altas luces uniformes y retener los detalles de las sombras profundas.",
+  "cameraRecipeName": "",
   "pictureControlName": "EuroFilmBW_Vincent",
   "pictureControl": {
     "settingName": "EuroFilmBW_Vincent",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1720620000000",
-    "exposureTime": "1/160",
-    "fNumber": "1.8",
-    "exposureProgram": "3",
-    "iso": "320",
-    "exposureBiasValue": "-2.3",
-    "meteringMode": "5",
-    "focalLength": "135mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 135mm f/1.8 S Plena",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/160",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "-2.3",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-10T14:00:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 135mm f/1.8 S Plena",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/c7/c768cab7e9b33e5f0177150ee4db2c155543701eaac962a6b68221571c25362b.jpg"
 }

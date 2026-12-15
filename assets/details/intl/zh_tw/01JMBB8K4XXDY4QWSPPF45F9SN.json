@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nFern 可為富含冷色調、自然色調的場景添加一種憂鬱的電影感。透過加深緑色和強調藍色，突顯原本較為暗淡或壓抑環境中的戲劇性情境。在陰影中添加對比度，加強氛圍，同時柔化白色，營造出一種朦朧、空靈的效果。非常適合拍攝以冷色調為主的各種戶外場景，為背陰或寒冷環境添加深度和神秘感。",
+  "cameraRecipeName": "",
   "pictureControlName": "Fern_IanHarland",
   "pictureControl": {
     "settingName": "Fern_IanHarland",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1727891342000",
-    "exposureTime": "1/500",
-    "fNumber": "6.3",
-    "exposureProgram": "3",
-    "iso": "320",
-    "exposureBiasValue": "-0.3",
-    "meteringMode": "5",
-    "focalLength": "12mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "12mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/500",
+    "aperture": "f/6.3",
+    "exposureBiasValue": "-0.3",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-10-02T17:49:02+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/c1/c13adfc33792348852cb75d804598bcaa15d56178079fdd3423e4c5f98aee897.jpg"
 }

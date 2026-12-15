@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\n실내 환경에 적합한 Warm-toned dim lighting은 주변 환경과 피사체 간의 대비를 최적화하고 계조의 부드러움과 빛이 전환되는 모습을 향상시켜 따뜻하고 차분한 분위기를 만들어줍니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "WarmDimLight_Luna",
   "pictureControl": {
     "settingName": "FLEXIBLE_COLOR",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1704096238000",
-    "exposureTime": "1/250",
-    "fNumber": "1.2",
-    "exposureProgram": "3",
-    "iso": "800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cc"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/1.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cc",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-23T15:15:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/29/298816ca258cd1ca1ecf25ee951bd4ab594aa97951e0a679ee5fa644d2e72f32.jpg"
 }

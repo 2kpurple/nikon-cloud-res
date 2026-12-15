@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commentaires du créateur\nIdéale pour les scènes à contre-jour, cette recette apporte une touche de chaleur à vos photos. En désaturant subtilement la palette et en accentuant les tons chauds, elle crée une harmonie de couleurs homogènes et analogues. Les ombres et les hautes lumières présentent des teintes dorées, tandis que les blancs sont surexposés volontairement, ce qui ajoute un effet doux et flou évoquant l'éclat délicat du soleil.",
+  "cameraRecipeName": "",
   "pictureControlName": "Honey_IanHarland",
   "pictureControl": {
     "settingName": "Honey_IanHarland",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1727868529000",
-    "exposureTime": "1/500",
-    "fNumber": "9",
-    "exposureProgram": "1",
-    "iso": "1000",
-    "exposureBiasValue": "+0.7",
-    "meteringMode": "5",
-    "focalLength": "32.5mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "32.5mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/9",
+    "exposureBiasValue": "+0.7",
+    "iso": [
+      "1000",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-10-02T11:28:49+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/39/3923168b2b48204ecd65a1306ec989b14c2b0e7f666898a9e65e87dfb995938d.jpg"
 }

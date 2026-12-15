@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "该“色彩方案”产生清晰的对比度，使图像看起来像彩色负片。\n它给阴影添加了绿色并给亮部添加了橙色。绿色被抑制而青色被突出，从而产生了具有怀旧感的色彩。",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_Cy_01a",
   "pictureControl": {
     "settingName": "Fuji_ClassicNega",
@@ -29,24 +30,44 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1702048588000",
-    "exposureTime": "1/640",
-    "fNumber": "5.6",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "70mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/640",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-08T15:16:28",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "camera_detail_url": "",
@@ -54,48 +75,6 @@
   "lens_detail_url": "https://www.nikon.com.cn/sc_CN/product/nikkor-lenses/z-mount/zoom/normal-zoom/z-24-70mm-f-4-s",
   "lens_tmall_url": "",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/26/2699121b143cfc402125c6129646b6824afcdc5499879b0ca3985085734e536d.jpg",
-  "previous_recipe": {
-    "id": "01JAY7YWY2NBKH4HJ79HD6J1PC",
-    "name": "Vintage Mellow by Takahiro Sakai",
-    "publicDate": "2024-10-24T11:11:33+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "VintageM_Tsakai",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/4e/4e685c88bef538328da4fbd1bb2b9d14998a70edb9e4aedbbfd4eaaf78e22346.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAY9SDVEPHZGGW9Q7DATAB7Y",
-    "name": "Negative Film Yellow&Cyan 02a",
-    "publicDate": "2024-10-24T10:42:01+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Negative_YeCy_02a",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/92/9296f5f0c38c99c03aace53af83fc91f18960114cbb9e949ac01ce49ce3e51ab.jpg"
-  }
+  "thumbnail": "img/26/2699121b143cfc402125c6129646b6824afcdc5499879b0ca3985085734e536d.jpg"
 }

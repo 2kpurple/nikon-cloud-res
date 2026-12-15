@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios de la creadora\nHojas revoloteando con el viento, la luz del sol chispeante filtrándose entre los árboles y las pequeñas flores que invitan a ser tocadas; Yuragi es una receta que captura con delicadeza estas escenas cotidianas y la belleza de los momentos fugaces. Una exposición ligeramente más brillante y un contraste tenue crean una sensación general de suavidad y delicadeza. Los tonos se desplazan ligeramente hacia el azul para evocar un ambiente fresco y limpio. Esta receta es ideal para instantáneas de senderos, resaltando tanto flores como vegetación. También es muy adecuada para retratos con luz natural, ya que reproduce los tonos de la piel de una manera realista y favorecedora.",
+  "cameraRecipeName": "",
   "pictureControlName": "Yuragi_Hinami",
   "pictureControl": {
     "settingName": "Yuragi_Hinami",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1750008185000",
-    "exposureTime": "1/1000",
-    "fNumber": "2.5",
-    "exposureProgram": "1",
-    "iso": "125",
-    "exposureBiasValue": "-1.7",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/2.5",
+    "exposureBiasValue": "-1.7",
+    "iso": [
+      "125",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-06-15T17:23:05+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/ea/ea83bf1709b0c333303666428d73e96077ef2e5c9e329e7dc4de6a6aba860a56.jpg"
 }

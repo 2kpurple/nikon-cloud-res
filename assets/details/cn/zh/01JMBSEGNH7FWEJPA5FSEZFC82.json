@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n黒白摄影一直是我的最爱。当我使用黒白胶片拍摄时，没有放之四海而皆准的解决方案。不同的胶片乳剂对光线和色调的反应各不相同，因此我着手创作灵活优化校准系列色彩方案，以再现我喜欢的胶片所营造的独特氛围。该色彩方案旨在模拟经典的英国ISO 400黒白胶片乳剂在ISO 200下进行曝光以及“拉片”处理时的色调还原曲线，营造出良好的肤色和平滑的过渡效果。",
+  "cameraRecipeName": "",
   "pictureControlName": "BritFilmBW_Vincent",
   "pictureControl": {
     "settingName": "BritFilmBW_Vincent",
@@ -29,24 +30,44 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1709971806000",
-    "exposureTime": "1/1600",
-    "fNumber": "1.8",
-    "exposureProgram": "4",
-    "iso": "2000",
-    "exposureBiasValue": "+1.0",
-    "meteringMode": "2",
-    "focalLength": "135mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 135mm f/1.8 S Plena",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "S",
+    "shutterSpeed": "1/1600",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "+1.0",
+    "iso": [
+      "250",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "1",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-03-09T08:10:06",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 135mm f/1.8 S Plena",
   "camera_detail_url": "",
@@ -54,48 +75,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=743195808849",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/74/7463fd981b428ff49372d6b8d8cf6c4bb37ba6923d04f3fd1b0de209afee2794.jpg",
-  "previous_recipe": {
-    "id": "01JMBT1MR663SKT1CRETZN3CGJ",
-    "name": "Euro Film Black and White by Vincent Versace",
-    "publicDate": "2025-02-19T10:14:42+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "EuroFilmBW_Vincent",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/c7/c768cab7e9b33e5f0177150ee4db2c155543701eaac962a6b68221571c25362b.jpg"
-  },
-  "next_recipe": {
-    "id": "01JD6GCC5J64C2JZ7SQBKM77ZW",
-    "name": "Turquoise Blue by Yuki Hirotani",
-    "publicDate": "2024-11-21T14:33:50+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Turquoise_Blue_Yuki",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/69/6965087a24874128fe976069f856741202bba6bfea66f6083ca897c9f1462065.jpg"
-  }
+  "thumbnail": "img/74/7463fd981b428ff49372d6b8d8cf6c4bb37ba6923d04f3fd1b0de209afee2794.jpg"
 }

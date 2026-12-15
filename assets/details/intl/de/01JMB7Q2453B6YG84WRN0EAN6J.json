@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen des Erstellers\nDer Schwarz-Weiß-Fotografie galt schon immer meine größte Liebe. Als ich noch auf Schwarz-Weiß-Filmen fotografierte, gab es keine »Standardlösung«. Da verschiedene Filmemulsionen unterschiedlich auf Licht und Farbtöne reagieren, habe ich mir vorgenommen, eine Sammlung von flexiblen Picture-Control-Rezepten zu erstellen, die den einzigartigen Look meiner Lieblingsfilme wiedergeben. Dieses Rezept wurde entwickelt, um die Gradation (Tonwertreproduktionskurve) einer klassischen amerikanischen Schwarz-Weiß-Film-Emulsion mit Empfindlichkeit ISO 25 nachzubilden, die mit einem Feinkorn-Entwickler entwickelt wird. Es wurde für feine Details, guten Kontrast und eine gleichmäßige Tonalität in den hellsten Grautönen (Zonen VII bis IX) optimiert.",
+  "cameraRecipeName": "",
   "pictureControlName": "USAFilmBW_Vincent",
   "pictureControl": {
     "settingName": "USAFilmBW_Vincent",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1721846123000",
-    "exposureTime": "1/1250",
-    "fNumber": "1.8",
-    "exposureProgram": "3",
-    "iso": "160",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "160",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-24T18:35:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/a3/a3f1c40563811cb1adbf49ac2eb436e34de12972864c38b69b66f2c4ea0fd6cf.jpg"
 }

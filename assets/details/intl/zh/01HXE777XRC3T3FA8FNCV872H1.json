@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "该色彩方案的灵感源自一种钨金色彩的负片。使典型的夜景变得看似电影中的场景。\n\n请配合3200K左右的白平衡设定使用该色彩方案。该色彩方案降低了整体对比度和饱和度。通过添加黄色使阴影变浓，并给亮部添加了蓝色。将红色调整成洋红色调。",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_T_01a",
   "pictureControl": {
     "settingName": "MARIX_800T_ba",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1699224037000",
-    "exposureTime": "1/200",
-    "fNumber": "2",
-    "exposureProgram": "3",
-    "iso": "1600",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "0",
-    "whiteBalance": "3000K",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "17",
+      "3000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "1600",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-11-05T22:40:37+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/dc/dce635a16707321dc2ef6383971d5e137410a337e5a416f10fd0005c26802d63.jpg"
 }

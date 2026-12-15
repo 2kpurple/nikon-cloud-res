@@ -11,6 +11,7 @@
   "recipeMemo": "Anmerkungen der Erstellerin\nWie der Name schon sagt, soll dieses Rezept eine wohlige Atmosphäre vermitteln, die an das Abendlicht erinnert. Da dieses Rezept für warme Farben entwickelt wurde, passt es nicht gut zu Motiven oder Hauptobjekten mit kühlen Farben wie Blau. Die besten Ergebnisse werden erzielt, wenn Sie eine Landschaft mit neutralen Grüntönen aufnehmen. Genießen Sie die Wärme von Sunset Glow, um stimmungsvolle und behagliche Fotos von Natur- und Stadtlandschaften zu machen. \nWenn Sie dieses Rezept für Porträts verwenden, empfehle ich, die Personen so zu positionieren, dass Licht auf die Haut trifft, um den Kontrast der Farbtöne zum Ausdruck zu bringen.",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen der Erstellerin\nWie der Name schon sagt, soll dieses Rezept eine wohlige Atmosphäre vermitteln, die an das Abendlicht erinnert. Da dieses Rezept für warme Farben entwickelt wurde, passt es nicht gut zu Motiven oder Hauptobjekten mit kühlen Farben wie Blau. Die besten Ergebnisse werden erzielt, wenn Sie eine Landschaft mit neutralen Grüntönen aufnehmen. Genießen Sie die Wärme von Sunset Glow, um stimmungsvolle und behagliche Fotos von Natur- und Stadtlandschaften zu machen. \nWenn Sie dieses Rezept für Porträts verwenden, empfehle ich, die Personen so zu positionieren, dass Licht auf die Haut trifft, um den Kontrast der Farbtöne zum Ausdruck zu bringen.",
+  "cameraRecipeName": "",
   "pictureControlName": "SunsetGlow_Mikan",
   "pictureControl": {
     "settingName": "SunsetGlow_Mikan",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1727025961000",
-    "exposureTime": "1/500",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "1800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-A",
-    "activeDLighting": "65535",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "65535",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "160",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-09-22T17:26:01+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/09/094738ebc0e0c31996f6629bebfed5e735e127d5f9e52cdf3414338bc70dc2cd.jpg"
 }

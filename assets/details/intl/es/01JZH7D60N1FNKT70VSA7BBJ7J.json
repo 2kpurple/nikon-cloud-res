@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nCreé esta receta para lograr retratos claros y translúcidos. Usé la gradación para mejorar los azules y los cian, y aumenté ligeramente el contraste para crear una imagen más nítida. Esta receta es especialmente adecuada para la fotografía de retratos con luz natural, puesto que otorga a la piel del sujeto tonos translúcidos. Sin embargo, también puede usarse en varias situaciones. ¡Pruébela!",
+  "cameraRecipeName": "",
   "pictureControlName": "CRYSClear_Eisuke",
   "pictureControl": {
     "settingName": "CRYSClear_Eisuke",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z5_2",
     "dateTimeOriginal": "1740065143000",
-    "exposureTime": "1/100",
-    "fNumber": "6.3",
-    "exposureProgram": "1",
-    "iso": "400",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "135mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-200mm f/4-6.3 VR",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/100",
+    "aperture": "f/6.3",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "400",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "2",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-02-20T15:25:43+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z5_2",
   "lens": "NIKKOR Z 24-200mm f/4-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/84/84f7ca7137b5c4b552b43bf4b006270c7f1a5502dc50c1d4db4a308433346258.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti del creatore\nLa ricetta Teal & Arancione rafforza i blu delle immagini, rendendoli saturi, e allo stesso tempo dà anche loro una tinta che tende più al verde acqua. Amplifica inoltre la saturazione degli arancioni e dei rossi, producendo toni e colori molto complementari che fanno risaltare il soggetto. Nel complesso, mantiene un livello moderato di saturazione e contrasto.\n\nQuesta ricetta si applica bene a scene che mostrano già nell'insieme dei blu e degli arancioni diversi, perché si esprime particolarmente all'interno di queste due zone diverse di colore. È ottima per scattare ritratti durante l'ora dorata subito prima dell'alba o subito dopo il tramonto o quando si cattura un tramonto dove è possibile giocare con i colori complementari. Teal & Orange funziona con qualsiasi tempo o in qualsiasi ora del giorno. Fa risaltare il soggetto e rafforza i colori nell'inquadratura, rendendola ideale per foto che presentano già questi elementi.",
+  "cameraRecipeName": "",
   "pictureControlName": "T&O_BrandonW",
   "pictureControl": {
     "settingName": "Teal & Orange",
@@ -29,46 +30,46 @@
   "exif": {
     "model": "NIKON Z 7_2",
     "dateTimeOriginal": "1654459699000",
-    "exposureTime": "1/1250",
-    "fNumber": "1.8",
-    "exposureProgram": "1",
-    "iso": "80",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "255",
-    "focalLength": "20mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 20mm f/1.8 S",
-    "focusMode": "AF-C",
+    "focalLength": "20mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "activeDLighting": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "shootingMode": "M",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "80",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "4",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2022-06-05T20:08:19+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 7_2",
   "lens": "NIKKOR Z 20mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/dc/dcb3cc63d3095eaa8c9ed1dc396f0425751c08eb3066ccf493ef936204fdbb32.jpg"
 }

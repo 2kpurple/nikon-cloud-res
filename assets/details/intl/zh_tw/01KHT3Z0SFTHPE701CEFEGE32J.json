@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nPink Watercolor 再現了我編輯風格的精髓：清透、純粹且飽含細膩情愫。其柔和的粉色調能營造出微妙純淨的氛圍，非常適合讓模特自然凸顯，無需繁雜背景襯托。尤其在雪原之上的柔和冬光裡，或是樹隙間灑落的暖陽下時，能在每一張畫面中定格獨有的靜謐與純淨。",
+  "cameraRecipeName": "",
   "pictureControlName": "PinkWater_HYEYA",
   "pictureControl": {
     "settingName": "PinkWater_HYEYA",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1761234236000",
-    "exposureTime": "1/200",
-    "fNumber": "2.8",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "35mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX MC 35mm f/1.7",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "35mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-10-23T15:43:56+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX MC 35mm f/1.7",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/a5/a5df1ee46cd6e180c0de0d5ef86771c5069cdcd51a47ca608b77d9e58b2fc52f.jpg"
 }

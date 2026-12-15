@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "クリエイターのコメント\n「CineBias」は、清潔感のあるクールな色合いを基調とし、柔らかさのあるシネマチックな雰囲気を実現します。青や緑がさりげなく強調されながらも、ナチュラルなスキントーンを保ちつつクールダウンしたルックに仕上がります。シャドーは深みがありながらもなめらかで、硬さを感じさせることなく奥行きを与えます。コントラストはゆるやかで、柔らかく雰囲気のある仕上がりを維持しつつも、撮影した画像に明瞭さと深みを与えます。モダンでシネマティックな雰囲気が求められるストーリーテリングに適しています。\n\nこのレシピをお使いの際は、カメラ側でアクティブD-ライティングを[より強め]もしくは[より強め1]に設定していただくことを推奨します。アクティブD-ライティングを[より強め]もしくは[より強め1]にすることで、ハイライトの白とびを抑えシネマのように豊かな階調を表現できます。",
+  "cameraRecipeName": "",
   "pictureControlName": "CineBias_RED",
   "pictureControl": {
     "settingName": "CineBias_RED",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON ZR",
     "dateTimeOriginal": "1762600130000",
-    "exposureTime": "1/6400",
-    "fNumber": "4",
-    "exposureProgram": "3",
-    "iso": "200",
-    "exposureBiasValue": "-0.3",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "40mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-C",
-    "activeDLighting": "7",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "7",
+    "shootingMode": "A",
+    "shutterSpeed": "1/6400",
+    "aperture": "f/4",
+    "exposureBiasValue": "-0.3",
+    "iso": [
+      "200",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-11-08T11:08:50+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON ZR",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/47/4786f74dbad336f4168cb51fe7d3634b1b87f806f38a13c957c50f3ab35461dd.jpg"
 }

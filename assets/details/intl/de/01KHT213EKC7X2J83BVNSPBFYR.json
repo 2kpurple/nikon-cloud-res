@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen des Erstellers\nDie Stadt steht nie wirklich still, doch es gibt flüchtige Momente, in denen die Sonne tief steht und alles inne zu halten scheint und durchatmet. Golden Grid wurde geschaffen, um die Wärme und Stille dieser flüchtigen Augenblicke einzufangen. Dieses Rezept verstärkt den unverwechselbaren Glanz der goldenen Stunde und behält gleichzeitig die subtile Tiefe und Detailtreue in den Schatten bei. Die Lichter werden leicht abgeschwächt, um die Reflexionen auf Glas- und Gebäudeoberflächen zu betonen, während Mitteltöne und Schatten die Struktur und die Lebendigkeit der Stadt bewahren. Die Farbabstimmung konzentriert sich auf warme Orange- und Rottöne, ergänzt durch den Hauch zarter Blautöne, welche die Klarheit der Luft und den ruhigen Lauf der Zeit vermitteln. An der Schnittstelle zwischen urbaner Ordnung und freiem Puls des Stadtlebens offenbart Golden Grid sowohl Wärme als auch Spannung. Das Rezept eignet sich ideal, um besondere Nuancen eines Tages einzufangen, sei es bei Sonnenaufgang oder Sonnenuntergang, wenn das Licht das Vertraute in etwas Neues verwandelt.",
+  "cameraRecipeName": "",
   "pictureControlName": "Golden_Grid_LKJ",
   "pictureControl": {
     "settingName": "Golden_Grid_LKJ",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1758911921000",
-    "exposureTime": "1/250",
-    "fNumber": "5.6",
-    "exposureProgram": "3",
-    "iso": "400",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "2",
-    "focalLength": "120mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "120mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "400",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "1",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-09-26T18:38:41+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/9f/9f6d81efde97c8c74d50a97ce22edb3327fb748cd0174456c6fd713085352c89.jpg"
 }

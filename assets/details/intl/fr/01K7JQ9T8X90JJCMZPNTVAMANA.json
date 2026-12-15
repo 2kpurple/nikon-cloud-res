@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commentaires de la créatrice\nLorsque j'ai créé cette recette au rendu doux, proche de celui d'un film sépia, j'imaginais un chat lové dans le nuage de vapeur émanant d'une tasse de café. Les tons moyens sont d'un jaune orangé qui fait ressortir la chaleur naturelle du bois et du pelage. Les hautes lumières sont teintées d'un rouge orangé et les ombres comportent également des couleurs chaudes. Par conséquent, les zones sombres ne sont pas trop foncées et la beauté du pelage blanc du chat est conservée. Les bords sont légèrement accentués pour ne perdre ni les détails ni la douceur. La saturation est réduite dans son ensemble pour créer un rendu équilibré : l'arrière-plan est estompé et la chaleur des tons allant du rouge à l'orange est conservée. Une légère baisse de l'exposition renforce l'aspect nostalgique tandis que son augmentation crée une ambiance douce, proche de celle que l'on peut trouver dans un café. Je recommande d'utiliser cette recette pour photographier sous un éclairage intérieur doux les moments où le chat se repose.",
+  "cameraRecipeName": "",
   "pictureControlName": "CafeCat_yw",
   "pictureControl": {
     "settingName": "CafeCat_yw",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1751093740000",
-    "exposureTime": "1/100",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "1000",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "4",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/100",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "1000",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "4",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-06-28T06:55:40+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/1c/1c3a90098df0f1c16ba53799a417814d31a2b92769907e3b1cd9ef520bfbff5c.jpg"
 }

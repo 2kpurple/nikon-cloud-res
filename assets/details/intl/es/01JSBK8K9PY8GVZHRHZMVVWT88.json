@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nEsta receta de imágenes se basa en mi estilo fotográfico; evoca un estado de ánimo sereno y nostálgico fusionando tonos suaves y pastel con un contraste delicado que nos recuerda a la luz de la mañana en el mar. El filtro enfatiza los tonos cálidos del amarillo y los azules apagados, al mismo tiempo que añade un efecto vintage sutil que mejora el ambiente natural de la costa. Es perfecta para crear fotos artísticas atemporales de ensueño.",
+  "cameraRecipeName": "",
   "pictureControlName": "Coastal Glow_NM",
   "pictureControl": {
     "settingName": "Coastal Glow_NM",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1719643389000",
-    "exposureTime": "1/500",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "95mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "95mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-06-29T06:43:09+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/59/5983851e9dfd8adbf63483fbd2f0bcdbd787c0b0735a2a925aebec6a8cef7813.jpg"
 }

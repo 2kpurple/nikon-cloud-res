@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "该“色彩方案”增强了整体着色，以产生一种清爽和多彩的外观。\n该“色彩方案”对图像进行调整，使蓝色和橙色更具层次感。将对比度调高，并将阴影稍微减少和加浓。",
+  "cameraRecipeName": "",
   "pictureControlName": "ClrMode_Gn_01a",
   "pictureControl": {
     "settingName": "Si_ForestGreen0",
@@ -29,24 +30,44 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1701551912000",
-    "exposureTime": "1/100",
-    "fNumber": "5.6",
-    "exposureProgram": "1",
-    "iso": "800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "70mm",
-    "exposureMode": "1",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/100",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-02T14:18:32",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "camera_detail_url": "",
@@ -54,48 +75,6 @@
   "lens_detail_url": "https://www.nikon.com.cn/sc_CN/product/nikkor-lenses/z-mount/zoom/normal-zoom/z-24-70mm-f-4-s",
   "lens_tmall_url": "",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/5b/5bad33c75d47ac2b46cc2332a949bfdeae4385e0aa1602a2dc9fa5b954e8f2f5.jpg",
-  "previous_recipe": {
-    "id": "01JAY8ZHQ6J4KKD58YR3R2ATT2",
-    "name": "Color Mode Green 01b",
-    "publicDate": "2024-10-24T10:27:26+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "ClrMode_Gn_01b",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/3e/3e1c8a7d2d74cc7a293277fb04dc5f1ba862043d4b58a04307c5ac02a80f2403.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAY8JTJMS9SW5A9RMSSXSDZX",
-    "name": "Color Mode Blue 01b",
-    "publicDate": "2024-10-24T10:21:16+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "ClrMode_Bu_01b",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/06/06ac8bce9e97845c69adb2cf571a8c16f674a3a4bee3a104e25eb0abd4393300.jpg"
-  }
+  "thumbnail": "img/5b/5bad33c75d47ac2b46cc2332a949bfdeae4385e0aa1602a2dc9fa5b954e8f2f5.jpg"
 }

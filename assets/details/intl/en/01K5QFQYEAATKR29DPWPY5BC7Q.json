@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThis recipe is specialized for nighttime portrait photography using red lighting. It gives night portraits a cinematic look. Because reds are shifted to be more orange, skin tones captured under red lighting have a more natural orange-tinted red. The shadows are shifted toward green, making the reds stand out even more. Achieve the ideal look by manually adjusting the white balance toward much cooler colors prior to shooting. Try it when shooting night portraits under red lighting.\n",
+  "cameraRecipeName": "",
   "pictureControlName": "CINENigRed_Fuji",
   "pictureControl": {
     "settingName": "CINENigRed_Fuji",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1748806919000",
-    "exposureTime": "1/125",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "4550K",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "17",
+      "4550K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "01_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-06-01T19:41:59+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/e4/e4ea70f2c2b11a52f895ef3dacc550ce5cf17c4c15a5d6a076af6f719f50a6de.jpg"
 }

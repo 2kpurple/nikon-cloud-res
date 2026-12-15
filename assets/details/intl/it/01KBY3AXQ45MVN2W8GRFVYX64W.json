@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti dei creatori\n\"CineBias Achromic\" svuota l'immagine dal colore, presentando un'estetica in puro bianco e nero. I toni di grigio sono equilibrati, con neri profondi, toni intermedi morbidi e alte luci intense che creano un forte contrasto senza asprezza. Questo look sottolinea le trame, i tratti del volto e l'illuminazione, attirando l'attenzione dello spettatore verso dettagli dai quali potrebbe altrimenti essere distratto dal colore. Evoca l'atemporalità e l'emozione, in modo perfetto per ritratti che puntano a raccontare una storia autentica, senza abbellimenti.\n\nQuando si utilizza questa ricetta, si consiglia di impostare [D-Lighting attivo] su [Molto alto] o [Molto alto 1] sulla fotocamera. La selezione di una di queste opzioni preserva i dettagli nelle alte luci, ottenendo al contempo ricche gradazioni tonali di stile cinematografico nell'immagine.",
+  "cameraRecipeName": "",
   "pictureControlName": "CineAchromic",
   "pictureControl": {
     "settingName": "CineAchromic",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON ZR",
     "dateTimeOriginal": "1762510541000",
-    "exposureTime": "1/250",
-    "fNumber": "2",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "35mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 35mm f/1.4",
-    "focusMode": "AF-S",
-    "activeDLighting": "7",
+    "focalLength": "35mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "7",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-11-07T10:15:41+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON ZR",
   "lens": "NIKKOR Z 35mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/46/467d82d4f5901c273a279d5615456f15a31bbbb5651dd8ec87eba389c47c9fdc.jpg"
 }

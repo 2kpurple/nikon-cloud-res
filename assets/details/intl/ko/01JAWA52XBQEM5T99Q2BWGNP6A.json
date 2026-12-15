@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\n이 색상 팔레트는 여행 중 다채로운 색상의 건물과 거리 장면을 촬영하는 다큐멘터리 촬영에 안성맞춤입니다. 이는 화상의 대비와 고유 색상 밀도를 눈에 띄게 향상시킵니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "TexturedDocmntry_MS",
   "pictureControl": {
     "settingName": "FLEXIBLE_COLOR",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1715512689000",
-    "exposureTime": "1/2500",
-    "fNumber": "2.8",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "200mm",
-    "exposureMode": "1",
-    "whiteBalance": "5600K",
     "lensModel": "NIKKOR Z 70-200mm f/2.8 VR S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "200mm",
+    "whiteBalance": [
+      "17",
+      "5600K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/2500",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-05-12T11:18:09+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/38/38847ca8ed7d9c538007ed679efdba73eec142f54bb121f4a5ddb2b3e35f669c.jpg"
 }

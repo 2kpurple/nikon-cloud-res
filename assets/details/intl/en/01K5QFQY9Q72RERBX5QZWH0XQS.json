@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThis recipe offers a vintage look with subdued colors and slightly low contrast. It is ideal for shooting in situations that tend to exhibit strong contrast, such as portrait photography under strong natural light or when using flashes and RGB lighting. It brings the atmosphere together, even under mixed lighting, giving the photographer the opportunity to try various expressions.\n",
+  "cameraRecipeName": "",
   "pictureControlName": "VINTAGEFla_Fuji",
   "pictureControl": {
     "settingName": "VINTAGEFla_Fuji",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1748638533000",
-    "exposureTime": "1/125",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "+0.3",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "5260K",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "17",
+      "5260K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/2",
+    "exposureBiasValue": "+0.3",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-05-30T20:55:33+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/67/678faf6071a6f5d4f39d9319631645618f3efdc04588a6261ecec794eab8eff8.jpg"
 }

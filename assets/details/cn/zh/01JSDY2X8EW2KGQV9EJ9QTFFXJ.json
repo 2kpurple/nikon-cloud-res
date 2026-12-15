@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n该色彩方案适合夜景及室内灯光的生活场景，高饱和度的色彩配置，忧郁的蓝调灯光，加上对比感强烈的柔和暖色调，能轻易创造出港风电影的胶片色调，让影像有一种赛博朋克城市的怀旧感。这种配色可牵动情感，将观众带入梦幻的城市景观，联结对城市生活的共同记忆。",
+  "cameraRecipeName": "",
   "pictureControlName": "HKReminisce_Hiuman",
   "pictureControl": {
     "settingName": "HKReminisce_Hiuman",
@@ -29,26 +30,47 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1730372266000",
-    "exposureTime": "1/500",
-    "fNumber": "4",
-    "exposureProgram": "3",
-    "iso": "4000",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "14mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 14-30mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "14mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "4",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/500",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "4000",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ],
+    "subjectDetection": "4",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-10-31T10:57:46",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 14-30mm f/4 S",
   "camera_detail_url": "",
@@ -56,48 +78,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=592210731673",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/ba/ba2f14691a4d4832c45d7826385168e32a2235a634cb6287ccc9b0b71bd51269.jpg",
-  "previous_recipe": {
-    "id": "01JSDY4WN88219BJHSZB5RAVGX",
-    "name": "Sunset Film Portrait by Jatenipat Ketpradit (JKBoy)",
-    "publicDate": "2025-04-24T09:08:22+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "SunsetFilm_JKBoy",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/28/28533207de089012e5643ed2377b7e24ab0a4e5f657a9aad072f5392e43f14d5.jpg"
-  },
-  "next_recipe": {
-    "id": "01JSDY2X2T5C94YHYFK2C574ER",
-    "name": "The SOFT GLOW AURA by Harpreet Singh",
-    "publicDate": "2025-04-24T09:07:39+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "SoftGlow_Harpreet",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/8c/8c0e0d241b59360494c776da6355394a2d45f4c14fec00a28ee7d6c54ced4733.jpg"
-  }
+  "thumbnail": "img/ba/ba2f14691a4d4832c45d7826385168e32a2235a634cb6287ccc9b0b71bd51269.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThis recipe was inspired by the atmosphere of rural Japan. It brings out the simple warmth of wooden tableware, earth, and greenery, while keeping highlights from becoming too bright and preserving elements such as the natural tones of skin and the texture of white rice. It’s ideal for gently capturing simple scenes from everyday life, much like life with a wood-fired oven. It works beautifully on sunny days, as well as in dappled sunlight and on overcast days. Try adjusting the exposure and white balance to suit the scene and your preferred look.",
+  "cameraRecipeName": "",
   "pictureControlName": "Satoyama_Kiku",
   "pictureControl": {
     "settingName": "Satoyama_Kiku",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z5_2C",
     "dateTimeOriginal": "1786555310000",
-    "exposureTime": "1/8000",
-    "fNumber": "2",
-    "exposureProgram": "3",
-    "iso": "1600",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "1",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "3200",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2026-08-12T17:21:50+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z5_2C",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/bf/bfd84b20ce0c22f1ac1b367dbe7b13ff8ba2bcae0e3ef38d6237203b0e1a729f.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\n這款高對比度、來自菲林靈感的色彩方案可突顯貓咪眼睛和毛髮的立體感。陰影和高光中微妙的藍緑色調營造出稍冷氛圍，而中間色調中的暖橙色則柔化了整體印象。色度被適度抑制，喚起類似復古菲林攝影般的沉穩與懷舊質感。特別是貓咪的眼中映入清晨自然的藍光時，會格外清亮，毛髮的陰影和紋理也會變得更加栩栩如生。在窗邊柔和的光線下拍攝特寫照片時建議使用此色彩方案，它可利用清晨的逆光帶來富於戲劇性和表現力的效果。",
+  "cameraRecipeName": "",
   "pictureControlName": "Catgrain_yw",
   "pictureControl": {
     "settingName": "Catgrain_yw",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1752221581000",
-    "exposureTime": "1/125",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "800",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "SUNNY",
     "lensModel": "NIKKOR Z 50mm f/1.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "5",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "4",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "4",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-07-11T08:13:01+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 50mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/bc/bc0daefd68084b5c5c494d8735c7ca51702600fb2e52cb9b2cb6fd3a2b103678.jpg"
 }

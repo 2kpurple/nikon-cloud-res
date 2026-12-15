@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nCreé esta receta para dar la impresión de que las imágenes han capturado la atmósfera desenfada del momento. Con los tonos verdes y azules que dotan una nota refrescante general, esta receta mantiene las imágenes lo más naturales posible para las escenas diarias, y también se recomienda para los retratos, puesto que los colores y las texturas son equilibrados, haciendo que las personas tengan un aspecto saludable. Creo que también resultaría ideal para imágenes que incluyan una cantidad importante de paisajes naturales con plantas, árboles y agua. Como las imágenes pueden estar fácilmente un poco sobreexpuestas, aplicar ajustes de exposición ligeramente más oscuros, reducir la temperatura del color y desplazar los colores en la dirección del verde sacará el máximo provecho de las características de la receta.",
+  "cameraRecipeName": "",
   "pictureControlName": "AirGreen_Gunji",
   "pictureControl": {
     "settingName": "AirGreen_Gunji",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1721658503000",
-    "exposureTime": "1/8000",
-    "fNumber": "1.4",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "-1.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "6000K",
     "lensModel": "NIKKOR Z 50mm f/1.4",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "17",
+      "6000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cd"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/1.4",
+    "exposureBiasValue": "-1.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cd",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-22T14:28:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/99/99fb4cd9bf6ea01f9c1e337065de2cfe34951dcbe1a27d680f73970ef1e18bbd.jpg"
 }

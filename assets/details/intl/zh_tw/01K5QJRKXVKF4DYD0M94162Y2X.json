@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\n此色彩方案專為採用紅光照明的夜間人像攝影而優化，可賦予作品電影級視覺質感。透過將紅色調偏移至橙色調，使紅光下的膚色呈現更自然的橙紅色。陰影部分則偏向青色，進一步突出紅色效果。建議拍攝前手動將白平衡調至較冷色調以達最佳效果。它適用於紅光照明下的夜間人像拍攝。\n",
+  "cameraRecipeName": "",
   "pictureControlName": "CINENigRed_Fuji",
   "pictureControl": {
     "settingName": "CINENigRed_Fuji",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1748806919000",
-    "exposureTime": "1/125",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "800",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "4550K",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "17",
+      "4550K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "01_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-06-01T19:41:59+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/e4/e4ea70f2c2b11a52f895ef3dacc550ce5cf17c4c15a5d6a076af6f719f50a6de.jpg"
 }

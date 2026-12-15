@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nPastel Nostalgia 色彩方案為您的影像披上一層淺黃色調的面紗，引發一種微妙的懷舊和溫暖感。這個色彩方案非常適合藍色、黃色或其他色彩鮮豔的照片，以及那些帶有微妙復古魅力的照片。\n為了最大限度地展現出該色彩方案的效果，請考慮在拍攝照片時稍微增加曝光，它對偏亮的影像效果特別好。這種誘人的魅力元素可為您的影像賦予懷舊之美和令人回味的情感。",
+  "cameraRecipeName": "",
   "pictureControlName": "PastelNos_TSakai",
   "pictureControl": {
     "settingName": "Pastel Nostalgia",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1706191958000",
-    "exposureTime": "1/8000",
-    "fNumber": "2.8",
-    "exposureProgram": "1",
-    "iso": "400",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "48mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "65535",
+    "focalLength": "48mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "65535",
+    "shootingMode": "M",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "400",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-01-25T14:12:38+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/8c/8c46875949c7df17a3c15fd53afadfbf2bc65939a4cdd0d94b89cf07a876ff70.jpg"
 }

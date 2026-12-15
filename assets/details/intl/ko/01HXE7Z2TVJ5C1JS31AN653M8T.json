@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "이 레시피는 청록색과 파란색을 특징으로 하는 컬러 네거티브 필름을 참고하였습니다. 빛이 통과하는 느낌을 강조하여 선명한 분위기를 만들어냅니다.\n레시피의 변형 “NegativeFilm Cyan&Blue 01a”을 선택하면 이 레시피는 콘트라스트와 채도를 높이는 것이 특징입니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "Negative_CyBu_01b",
   "pictureControl": {
     "settingName": "Kodak_PORTRA400_ed",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1703024245000",
-    "exposureTime": "1/250",
-    "fNumber": "5.6",
-    "exposureProgram": "1",
-    "iso": "5000",
-    "exposureBiasValue": "-0.3",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/250",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "-0.3",
+    "iso": [
+      "5000",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-12-19T15:17:25+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/f5/f5fdc3ae8a98f968699c642b77c4b615275abc96afb1bc4531c305ccc469ce8f.jpg"
 }

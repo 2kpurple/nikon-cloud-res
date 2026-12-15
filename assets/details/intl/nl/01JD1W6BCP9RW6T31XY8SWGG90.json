@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nHet Cozy Autumn recept is de optie die u moet hebben voor warme, aardse herfsttonen. Het haalt de diepe oranje, rode en bruine tinten naar voren die de herfst zo knus maken. Het verzacht koelere tonen en zorgt ervoor dat alles warm en uitnodigend aanvoelt, ideaal voor het creëren van de huiselijke sfeer van het jaargetijde. Dit recept is schitterend voor het vastleggen van landschappen en natuur, en ook voor portretten gemaakt in natuurlijk licht, vooral in parken of bossen tijdens de herfstmaanden.",
+  "cameraRecipeName": "",
   "pictureControlName": "CozyAutumn_Leno",
   "pictureControl": {
     "settingName": "CozyAutumn_Leno",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1723268489000",
-    "exposureTime": "1/200",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "24mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 24mm f/1.7",
-    "focusMode": "AF-A",
-    "activeDLighting": "5",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-10T05:41:29+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 24mm f/1.7",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/47/47d10538c580bbd0ad8e197cbe925cc93d4a461ce1614390a8cdf918e1e28227.jpg"
 }

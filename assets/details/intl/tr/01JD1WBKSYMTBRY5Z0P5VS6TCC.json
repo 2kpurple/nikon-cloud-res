@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Yaratıcının Yorumları\nCalm Breeze tarifi, yeşil ve sarı tonlarıyla görüntülerinize yumuşak, zamansız bir nitelik katarak anın duygusal derinliğini artırır. Parlak gün ışığından düşük ışıklı sahnelere kadar çeşitli aydınlatma koşullarında çok yönlüdür. Portrelerinize modern ve şık bir estetik katmak için ideal olan bu tarif, konunuzu beyaz bir fonda yakalamak, canlı yeşil yaprakları vurgulamak veya gece çekimlerine sıcaklık katmak için mükemmeldir.",
+  "cameraRecipeName": "",
   "pictureControlName": "CalmBreeze_Dondre",
   "pictureControl": {
     "settingName": "CalmBreeze_Dondre",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722623738000",
-    "exposureTime": "1/200",
-    "fNumber": "4.2",
-    "exposureProgram": "1",
-    "iso": "1000",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "25mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "25mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/4.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "1000",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-02T18:35:38+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/d7/d71a59d0a2507a4e986c041537043b295c82a2dda6fc78b574569573e69b4698.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThe Vintage Mellow recipe captures the essence of slightly faded, yet rich colors reminiscent of cherished memories shot on vintage film. While enhancing the overall rustic tone, it retains the authenticity of the original color scheme, making it versatile across various situations.\nTo best portray the recipe’s color depth, it is especially recommended for images with strong contrast or those taken in the warm sunset glow.",
+  "cameraRecipeName": "",
   "pictureControlName": "VintageM_TSakai",
   "pictureControl": {
     "settingName": "Vintage Mellow",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1706197877000",
-    "exposureTime": "1/1000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "250",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "92mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 70-200mm f/2.8 VR S",
-    "focusMode": "AF-S",
-    "activeDLighting": "65535",
+    "focalLength": "92mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "65535",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "250",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-01-25T15:51:17+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/4e/4e685c88bef538328da4fbd1bb2b9d14998a70edb9e4aedbbfd4eaaf78e22346.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti della creatrice\nQuesta è una ricetta di stile cinematografico che produce una tinta nostalgica, dal colore blu sbiadito. Il contrasto è basso e le ombre sono di un blu grigiastro per toni di colore nostalgici che mantengono un calore complessivo. È adatta per catturare le cose di tutti i giorni come fiori, piante e paesaggi urbani, ma è consigliata anche per i ritratti poiché esprime delicatamente i toni e le trame della pelle. Utilizzare questa ricetta con qualsiasi tempo. Produce un'atmosfera calma e calda nelle giornate di sole e un'impressione chic e calma nelle giornate nuvolose.\n",
+  "cameraRecipeName": "",
   "pictureControlName": "FadedBlue_Hinami",
   "pictureControl": {
     "settingName": "FadedBlue_Hinami",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1750004895000",
-    "exposureTime": "1/500",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "-1.7",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/2",
+    "exposureBiasValue": "-1.7",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-06-15T16:28:15+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/4a/4aca927a74e6bb8574f11ad7e97c4393cff73e6dab735a927b8af1824a1847a3.jpg"
 }

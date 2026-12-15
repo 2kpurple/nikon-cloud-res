@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\n“CineBias Achromic”剝離畫面色彩，呈現純粹的黒白美學。灰度色調平衡得當，深邃的黒色、柔和的中間色調與明亮的高光共同營造出強烈的對比，且毫無生硬之感。這種風格著重突出紋理、面部特徵與光影效果，將觀眾的注意力聚焦於可能被色彩分散的細節之上。它能喚起永恆的情感共鳴，尤其適合用於旨在講述真實、質樸故事的人像攝影。\n\n使用該色彩方案時，建議在相機上將 [主動式 D-Lighting] 設為 [超高] 或 [超高 1]。選擇其中任一選項可在保留高光細節的同時在影像中實現豐富、電影般的色調漸變。",
+  "cameraRecipeName": "",
   "pictureControlName": "CineAchromic",
   "pictureControl": {
     "settingName": "CineAchromic",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON ZR",
     "dateTimeOriginal": "1762510541000",
-    "exposureTime": "1/250",
-    "fNumber": "2",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "35mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 35mm f/1.4",
-    "focusMode": "AF-S",
-    "activeDLighting": "7",
+    "focalLength": "35mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "7",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-11-07T10:15:41+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON ZR",
   "lens": "NIKKOR Z 35mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/46/467d82d4f5901c273a279d5615456f15a31bbbb5651dd8ec87eba389c47c9fdc.jpg"
 }

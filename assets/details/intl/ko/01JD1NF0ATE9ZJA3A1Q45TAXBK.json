@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\nPrimary Pop은 이미지를 생동감 넘치는 기본 색상으로 채워 촬영한 모든 사진에 깊이와 채도를 더하도록 고안되었습니다. 강렬한 색상이 불러일으키는 기쁨과 에너지에서 영감을 얻은 이 레시피는 생동감 넘치는 색조로 행복한 느낌의 사진을 만들어줍니다. 이 레시피는 매트 효과를 절묘하게 가미하고, 깔끔하고 세련된 모습을 유지하면서도 어두운 부분을 보호하는 동시에, 대비와 기본 색상의 섬세하게 처리하여 놀라운 시각적 효과는 물론 모든 이미지를 돋보이게 합니다. Primary Pop을 사용하면 하이라이트는 선명하게 유지하면서 사진에 생생하고 역동적인 느낌을 가미할 수 있습니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "PrimaryPop_Gilmar",
   "pictureControl": {
     "settingName": "PrimaryPop_Gilmar",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1720099835000",
-    "exposureTime": "1/100",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "65mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "65mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/100",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-07-04T13:30:35+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/81/81cd0a0ba0137c6e16e6d9c5be380343cecf8acd09d625bf9de270bb92c63678.jpg"
 }

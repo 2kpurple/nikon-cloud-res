@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Yaratıcının Yorumları\nMavi camgöbeğine, sarı turuncuya, soğuk ve sıcak kontrastlara kayar, dikkat çekmek için kontrastı vurgular. Şehrin maviliklerinde manzara fotoğrafları için mükemmel.",
+  "cameraRecipeName": "",
   "pictureControlName": "MV Green Orange_Woo",
   "pictureControl": {
     "settingName": "MV Green Orange_Woo",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1731660683000",
-    "exposureTime": "1/60",
-    "fNumber": "8",
-    "exposureProgram": "3",
-    "iso": "250",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "88mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "8",
+    "focalLength": "88mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "1",
+      "M1.0",
+      "+2.0"
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "1,M1.0,+2.0",
-    "afAreaMode": "02_cc"
+    "activeDLighting": "8",
+    "shootingMode": "A",
+    "shutterSpeed": "1/60",
+    "aperture": "f/8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "250",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cc",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-11-15T08:51:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/03/03192d824940dda0b4b959525af3bfed2953f57a77f2d2a160a9f90cfebe3882.jpg"
 }

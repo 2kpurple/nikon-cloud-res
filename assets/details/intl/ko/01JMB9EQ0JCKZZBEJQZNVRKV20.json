@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\n저는 상쾌함을 느끼는 순간을 사진으로 포착하고 싶어 이 레시피를 만들었습니다. 상쾌한 느낌을 주기 위해 파란색과 녹색 색조를 사용한 이 레시피는 일상적인 장면에서 이미지를 최대한 자연스럽게 보여줍니다. 또한 사람이 건강해 보이도록 색상과 질감의 균형이 맞춰져 있어 인물 사진에도 권장됩니다. 식물, 나무, 물 등 자연 풍경이 대부분인 이미지에도 적합할 것 같습니다. 이미지의 노출이 약간 과도할 수 있기 때문에 노출 설정을 조금 더 어둡게 하고, 색온도를 낮추며, 색상을 녹색으로 바꾸면 레시피의 특성을 최대한 활용할 수 있습니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "AirGreen_Gunji",
   "pictureControl": {
     "settingName": "AirGreen_Gunji",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1721658503000",
-    "exposureTime": "1/8000",
-    "fNumber": "1.4",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "-1.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "6000K",
     "lensModel": "NIKKOR Z 50mm f/1.4",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "17",
+      "6000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cd"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/1.4",
+    "exposureBiasValue": "-1.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cd",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-22T14:28:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/99/99fb4cd9bf6ea01f9c1e337065de2cfe34951dcbe1a27d680f73970ef1e18bbd.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\nIndoor Harmony色彩方案通过均衡地调整亮部和暗部色调，营造出微妙的模拟感。它非常适合各种室内拍摄，无论是静物还是人像。较为平缓的对比度和中性色调可为场景带来宁静的氛围。该色彩方案还可以使简约风格的建筑照片大放异彩，尤其适合那些在画面中以几何线条和中性色彩为特色的照片。",
+  "cameraRecipeName": "",
   "pictureControlName": "IndoorHarmony_Julia",
   "pictureControl": {
     "settingName": "IndoorHarmony_Julia",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722944362000",
-    "exposureTime": "1/500",
-    "fNumber": "10",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "34mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
-    "focusMode": "AF-A",
-    "activeDLighting": "5",
+    "focalLength": "34mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/10",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-06T11:39:22+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/84/849069400cb30b4af36ac2f2c43082f050bcfe2746c2b1f10f02975611c5762e.jpg"
 }

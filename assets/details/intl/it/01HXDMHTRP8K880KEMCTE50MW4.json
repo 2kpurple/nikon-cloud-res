@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti del creatore\nLa ricetta Cinematic Blue si applica in modo meraviglioso a scene di ambienti ripresi durante l'ora blu (subito prima dell'alba). È particolarmente indicata nei momenti in cui si tenta di esprimere una vibrazione cinematografica.\n\nLa ricetta Cinematic Blue fornisce alle immagini un effetto fantastico e simile a un film. Le alte luci fanno risaltare i toni gialli caldi, mentre i mezzitoni e le ombre tendono verso un effetto blu-verde, facendo sì che ogni immagine acquisita dia l'effetto di essere stata ripresa direttamente da un film. Presenta un contrasto moderato e una saturazione decisa all'interno dei blu. Cinematic Blue funziona bene con qualunque tempo e in qualunque momento della giornata, ma brilla veramente quando si amplia il fotogramma e si mette il soggetto leggermente fuori fuoco.",
+  "cameraRecipeName": "",
   "pictureControlName": "CineBlue_BrandonW",
   "pictureControl": {
     "settingName": "Cinematic Blue",
@@ -29,46 +30,46 @@
   "exif": {
     "model": "NIKON Z 7_2",
     "dateTimeOriginal": "1654807215000",
-    "exposureTime": "1/200",
-    "fNumber": "1.8",
-    "exposureProgram": "1",
-    "iso": "500",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "255",
-    "focalLength": "20mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 20mm f/1.8 S",
-    "focusMode": "AF-C",
+    "focalLength": "20mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "activeDLighting": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "500",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "4",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2022-06-09T20:40:15+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 7_2",
   "lens": "NIKKOR Z 20mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/48/48757fd9c9e7713b8d4549ce66526a0c4edd631f5bed1f393e5b413419bd0444.jpg"
 }

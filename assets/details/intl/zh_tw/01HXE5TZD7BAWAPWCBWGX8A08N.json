@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nGolden Dusk 色彩方案可將您的影像變成一個溫暖而懷舊的世界。它旨在喚起一種讓人聯想到溫暖的秋天日落的舒適氛圍，突出鮮豔生動的黃色和橙色色相，在您的照片中注入高飽和度和低對比度，同時增強白色色調的表現力。該色彩方案非常適合營造溫馨的氛圍，以柔和、活力四射的光芒增添照片魅力，因而是拍攝風景、人像和城市風光的理想選擇。\n\n該色彩方案專為充滿暖光的拍攝條件而設計，例如沐浴在日出或日落的金色光芒下時，或是在色彩繽紛的環境中。特別是在黃金時段，您使用該色彩方案拍出的影像簡直就像被籠罩在一層迷人的金色面紗裡。",
+  "cameraRecipeName": "",
   "pictureControlName": "GoldenDusk_EmilieH",
   "pictureControl": {
     "settingName": "Golden Dusk",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1708585429000",
-    "exposureTime": "1/1000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "69mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "69mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-02-22T07:03:49+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/66/66e60746dff294f46ffd247d2056ac80a982743a7de023253df387d1b52907f1.jpg"
 }

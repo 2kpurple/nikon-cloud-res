@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Yaratıcının Yorumları\nCine Mood tarifi, sıradan görüntülerinizi bugünlerde trend olan sinematik bir görünüme dönüştürmek için her zaman popüler olan turuncu ve deniz mavisi paletini kullanır. Herhangi bir sahne için sıcak, samimi bir hava yaratmak ve izleyicilerin kalbini fethetmek için mükemmeldir.\nİster içeride ister dışarıda, bu çok yönlü stil işinizi görecektir. Kontrastın azaltılmasıyla, güneş altında, altın saatte, gece vakti veya yapay aydınlatma kullanıyor olmanızdan bağımsız olarak bu tariften faydalanabilirsiniz.",
+  "cameraRecipeName": "",
   "pictureControlName": "CineM_LUIZCLAS",
   "pictureControl": {
     "settingName": "Cine Mood",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1705767897000",
-    "exposureTime": "1/1000",
-    "fNumber": "1.2",
-    "exposureProgram": "1",
-    "iso": "400",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/1.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "400",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-01-20T16:24:57+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/65/650adedc473597757e168eed6463be537e52552c92155feb002a308f6febe7c9.jpg"
 }

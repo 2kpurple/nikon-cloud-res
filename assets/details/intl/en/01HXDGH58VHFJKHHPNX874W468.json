@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nThe DG Film Look is designed to elevate the emotional impact of video footage shot in all situations, whether outside in bright sunlight or indoors in low-light conditions. The colors and look were created to evoke the feel and nostalgic memories of release prints made for projection in cinemas.\nThe DG Film Look can be applied in-camera to instantly give the video footage you are recording a more dense, cinematic look that recalls the color palettes of legendary, classic film stocks. To achieve this look, the highlights have been softened to be more neutral, and the blacks are kept rich, all the while achieving an overall clean image. As the look is geared towards shooting human-drama fiction pieces and documentaries, you can get movie-like skin-tone colors and a Hollywood-style-inspired look in any shooting situation, in any weather, heightening the impact on your audience, whatever the story you are telling.",
+  "cameraRecipeName": "",
   "pictureControlName": "DGFilmLook_DannyG",
   "pictureControl": {
     "settingName": "DG Film Look",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1706094163000",
-    "exposureTime": "1/1000",
-    "fNumber": "4.5",
-    "exposureProgram": "1",
-    "iso": "250",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "70mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c4"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/4.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "250",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c4",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-01-24T11:02:43+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/6e/6ee0d8798b34129239f0aff18f3409fe1fbd4a069fb4f0f9a09ba558a7ed13ad.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nЭто кинематографический рецепт, предназначенный для съемки на природе – под пасмурным небом или в лесу. Он придает темным участкам голубой оттенок, подчеркивая зеленый фон леса и листву отдельных деревьев. Он также рассчитан на портреты, поэтому хорошо сохраняет цвет кожи и других портретных деталей. Этот рецепт создает совершенно разное впечатление в зависимости от яркости видео или фото, поэтому стоит поэкспериментировать с экспозицией во время съемки, чтобы найти ту атмосферу, которая нравится вам больше всего.",
+  "cameraRecipeName": "",
   "pictureControlName": "CloudyForest_Y2",
   "pictureControl": {
     "settingName": "CloudyForest_Y2",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1704067766000",
-    "exposureTime": "1/320",
-    "fNumber": "1.3",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "5000K",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "17",
+      "5000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/320",
+    "aperture": "f/1.3",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-04-22T15:17:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/7c/7c67928c7ac5e51a4c6e9de7436a3abf6a477ac75574351f346cd7368b82216b.jpg"
 }

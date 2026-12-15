@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen des Erstellers\nDas Bildrezept Golden Dusk verwandelt Ihr Bild in eine Welt voller Wärme und Nostalgie. Es wurde entwickelt, um eine gemütliche Stimmung zu schaffen, die an einen warmen Sonnenuntergang im Herbst erinnert. Das Rezept hebt lebhafte Gelb- und Orangetöne hervor und verleiht Ihren Fotos eine hohe Sättigung bei geringem Kontrast, wodurch Weißabstufungen zur Geltung kommen. Dieses Rezept eignet sich perfekt für eine einladende Atmosphäre und ist ideal für Landschaften, Porträts und Stadtszenen, denen es einen sanften, lebendigen Glanz verleiht.\n\nOb im goldenen Licht von Sonnenaufgang oder Sonnenuntergang oder in farbenfroher Umgebung – dieses Rezept ist für Aufnahmebedingungen konzipiert, bei denen warmes Licht vorherrscht. Das Rezept bewährt sich in der Goldenen Stunde und hüllt Ihre Bilder in eine faszinierende Woge aus goldenem Licht.",
+  "cameraRecipeName": "",
   "pictureControlName": "GoldenDusk_EmilieH",
   "pictureControl": {
     "settingName": "Golden Dusk",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1708585429000",
-    "exposureTime": "1/1000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "69mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "69mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-02-22T07:03:49+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/66/66e60746dff294f46ffd247d2056ac80a982743a7de023253df387d1b52907f1.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n此色彩方案的灵感来源于我自身的摄影风格，它能让人引发清晨海边光线的柔和淡雅色调与轻柔的对比度相融合的联想，营造出宁静且怀旧的氛围。该滤镜着重于黄色的暖色调和柔和的蓝色调，同时添加了些许复古效果，突出在海边所能感受到的自然韵味。非常适合用来创建具有梦幻感且永不过时的唯美照片。",
+  "cameraRecipeName": "",
   "pictureControlName": "Coastal Glow_NM",
   "pictureControl": {
     "settingName": "Coastal Glow_NM",
@@ -29,26 +30,47 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1719643389000",
-    "exposureTime": "1/500",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "95mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "95mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-06-29T06:43:09",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "camera_detail_url": "",
@@ -56,48 +78,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=662337654953",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/59/5983851e9dfd8adbf63483fbd2f0bcdbd787c0b0735a2a925aebec6a8cef7813.jpg",
-  "previous_recipe": {
-    "id": "01JSDY4X8B3M55RV42J121ZAAR",
-    "name": "Warm Street by Ben",
-    "publicDate": "2025-04-24T09:09:06+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Warm Street_Ben",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/32/322caded0a1de965abab965734d8c23a953ee20fa519a60c5cd94888f14ab7bc.jpg"
-  },
-  "next_recipe": {
-    "id": "01JSDY4WN88219BJHSZB5RAVGX",
-    "name": "Sunset Film Portrait by Jatenipat Ketpradit (JKBoy)",
-    "publicDate": "2025-04-24T09:08:22+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "SunsetFilm_JKBoy",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/28/28533207de089012e5643ed2377b7e24ab0a4e5f657a9aad072f5392e43f14d5.jpg"
-  }
+  "thumbnail": "img/59/5983851e9dfd8adbf63483fbd2f0bcdbd787c0b0735a2a925aebec6a8cef7813.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\nSunkissed Cool 레시피는 Sunkissed Warmth 레시피의 변형입니다. 이 레시피는 중간 톤과 하이라이트에 푸른 색조를 가미하고, 따뜻한 그림자 톤을 유지함으로써 균형을 유지하고 화상에 빈티지한 느낌을 더합니다. 이 기능은 밝은 낮에서 사용하기 적합하고, 특히 푸른 하늘을 강조하고 싶을 때 유용합니다. 이 레시피는 인물 사진, 정물 사진, 도시 풍경 등 어떤 장면이든 향수를 느낄 수 있는 따뜻한 추억으로 바꿔줍니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "SunkissedCool_Julia",
   "pictureControl": {
     "settingName": "SunkissedCool_Julia",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722943458000",
-    "exposureTime": "1/2500",
-    "fNumber": "6.3",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "24mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 24mm f/1.7",
-    "focusMode": "AF-A",
-    "activeDLighting": "5",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/2500",
+    "aperture": "f/6.3",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-06T11:24:18+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 24mm f/1.7",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/72/7225b49f589e0a90099a57390cb397cbeba9235dff159bd581c2727969992284.jpg"
 }

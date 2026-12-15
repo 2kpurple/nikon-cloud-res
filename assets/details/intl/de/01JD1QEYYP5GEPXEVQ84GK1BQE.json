@@ -11,6 +11,7 @@
   "recipeMemo": "Anmerkungen der Erstellerin\nSunkissed Warmth ist ein wunderschön nostalgisches Rezept, das sich hervorragend eignet, um Ihren Bildern einen Hauch von analoger und warmer Atmosphäre zu verleihen, wobei die Mitteltöne und Schatten in Richtung eines behaglichen Orangetons verschoben werden. Es eignet sich am besten für sonnige Momente im Freien und sorgt dafür, dass sich das starke Sonnenlicht wie ein warmes, einladendes Leuchten anfühlt, während das leuchtende Blau des Himmels schön zur Geltung kommt. Zudem verleiht es Sonnenuntergängen mehr Dramatik, indem es die satten Orangetöne des Abendlichts betont.",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen der Erstellerin\nSunkissed Warmth ist ein wunderschön nostalgisches Rezept, das sich hervorragend eignet, um Ihren Bildern einen Hauch von analoger und warmer Atmosphäre zu verleihen, wobei die Mitteltöne und Schatten in Richtung eines behaglichen Orangetons verschoben werden. Es eignet sich am besten für sonnige Momente im Freien und sorgt dafür, dass sich das starke Sonnenlicht wie ein warmes, einladendes Leuchten anfühlt, während das leuchtende Blau des Himmels schön zur Geltung kommt. Zudem verleiht es Sonnenuntergängen mehr Dramatik, indem es die satten Orangetöne des Abendlichts betont.",
+  "cameraRecipeName": "",
   "pictureControlName": "SunkissedWarm_Julia",
   "pictureControl": {
     "settingName": "SunkissedWarm_Julia",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722969344000",
-    "exposureTime": "1/200",
-    "fNumber": "9",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "24mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 24mm f/1.7",
-    "focusMode": "AF-A",
-    "activeDLighting": "5",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/9",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-06T18:35:44+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 24mm f/1.7",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/02/0200322ec02892e96533d4b65590148f251c8636c339ff9bcf83c9751296db30.jpg"
 }

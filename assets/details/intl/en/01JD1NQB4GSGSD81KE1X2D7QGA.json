@@ -11,6 +11,7 @@
   "recipeMemo": "Comments from the Creator\nPrimary Pop is designed to make your images burst with vibrant primary colors, adding depth and saturation to every shot. Inspired by the joy and energy that bold colors can evoke, this recipe brings a touch of happiness to your photography with its lively hues. The recipe introduces a subtle matte effect, protecting dark areas while maintaining a clean, polished look, while enhanced contrast and meticulous treatment of primary colors create a stunning visual impact, making every image stand out. With Primary Pop, your photos will exude a vivid, dynamic feel while preserving crisp highlights.",
   "recipeOutline": "",
   "recipeDetail": "Comments from the Creator\nPrimary Pop is designed to make your images burst with vibrant primary colors, adding depth and saturation to every shot. Inspired by the joy and energy that bold colors can evoke, this recipe brings a touch of happiness to your photography with its lively hues. The recipe introduces a subtle matte effect, protecting dark areas while maintaining a clean, polished look, while enhanced contrast and meticulous treatment of primary colors create a stunning visual impact, making every image stand out. With Primary Pop, your photos will exude a vivid, dynamic feel while preserving crisp highlights.",
+  "cameraRecipeName": "",
   "pictureControlName": "PrimaryPop_Gilmar",
   "pictureControl": {
     "settingName": "PrimaryPop_Gilmar",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1720099835000",
-    "exposureTime": "1/100",
-    "fNumber": "4",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "65mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-70mm f/4 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "65mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/100",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-07-04T13:30:35+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/81/81cd0a0ba0137c6e16e6d9c5be380343cecf8acd09d625bf9de270bb92c63678.jpg"
 }

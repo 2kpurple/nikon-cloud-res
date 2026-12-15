@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\nVintage Mellow 레시피는 소중한 추억을 담은 필름 사진처럼, 조금 색이 바랜 깊이 있는 색감을 생각하고 만들었습니다. 전체적으로 차분한 느낌을 주면서, 색감은 크게 바꾸지 않도록 하였으며, 다양한 상황에 적용할 수 있도록 설정했습니다.\n특히 콘트라스트가 있는 사진이나 석양빛에서 찍은 사진을 추천하며, 해당 색의 깊이를 잘 표현할 수 있습니다.",
+  "cameraRecipeName": "",
   "pictureControlName": "VintageM_TSakai",
   "pictureControl": {
     "settingName": "Vintage Mellow",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1706197877000",
-    "exposureTime": "1/1000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "250",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "92mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 70-200mm f/2.8 VR S",
-    "focusMode": "AF-S",
-    "activeDLighting": "65535",
+    "focalLength": "92mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "65535",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "250",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-01-25T15:51:17+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/4e/4e685c88bef538328da4fbd1bb2b9d14998a70edb9e4aedbbfd4eaaf78e22346.jpg"
 }

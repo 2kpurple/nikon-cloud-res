@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nOmdat hij licht, helder en gemakkelijk te gebruiken is, is deze voorinstelling perfect voor beginners die een heldere, luchtige esthetiek willen die eruit springt.",
+  "cameraRecipeName": "",
   "pictureControlName": "GlowUp_Preston",
   "pictureControl": {
     "settingName": "GlowUp_Preston",
@@ -29,50 +30,51 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1727713950000",
-    "exposureTime": "1/200",
-    "fNumber": "2.2",
-    "exposureProgram": "1",
-    "iso": "160",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "BUILT_IN",
-    "focalLength": "35mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 35mm f/1.4",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "35mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2.2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "160",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "exposureCompForFlash": "0",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-09-30T16:32:30+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z 35mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/b2/b242e9c6d7746546c1d050a7dd6fd5a2f817ea93f25750245d3e947ab389a12b.jpg"
 }

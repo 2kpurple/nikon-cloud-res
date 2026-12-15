@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nHet Film Pop recept haalt de vrijmoedige en levendige kant van straatfotografie naar voren. Het versterkt de kleuren en het contrast, waardoor alles er krachtig en levendig uitziet, terwijl de authentieke filmische sfeer behouden blijft. De focus is om uw foto's te voorzien van knallende kleuren om de levendigheid weer te geven van de omgeving waarin u fotografeert. Het is perfect wanneer u kleuren wilt laten opvallen — van stads- en straatfotografie tot reisfoto's, feesten en modefotoshoots — en het brengt op uw foto's energie en spanning in.",
+  "cameraRecipeName": "",
   "pictureControlName": "FilmPop_Leno",
   "pictureControl": {
     "settingName": "FilmPop_Leno",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1723364599000",
-    "exposureTime": "1/320",
-    "fNumber": "8",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "135mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/320",
+    "aperture": "f/8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-11T08:23:19+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/7a/7aa89803116658d12eb10bd5d79b95134d5790fac7af0f6c18a23e62bfe28c20.jpg"
 }

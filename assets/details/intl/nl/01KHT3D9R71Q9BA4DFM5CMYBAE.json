@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nIn het Bluegrain recept komen de rust van blauw en de warmte van film bij elkaar. Een delicate blauwtint legt de stilte en het nazinderen van het dagelijks leven vast, en de extra grijstint roept een transparante gloed op met een vleugje nostalgie: niet koel, maar een zacht blauw dat het licht omhult. Het tilt op prachtige wijze rustige momenten zoals bewolkte luchten, kustlijnen of het ochtendlicht bij het raam naar een hoger niveau.",
+  "cameraRecipeName": "",
   "pictureControlName": "Bluegrain_jyota",
   "pictureControl": {
     "settingName": "Bluegrain_jyota",
@@ -31,49 +32,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1734970606000",
-    "exposureTime": "1/125",
-    "fNumber": "3.8",
-    "exposureProgram": "1",
-    "iso": "1600",
-    "exposureBiasValue": "+0.3",
-    "meteringMode": "5",
-    "focalLength": "26.5mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "26.5mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/3.8",
+    "exposureBiasValue": "+0.3",
+    "iso": [
+      "1600",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-12-23T16:16:46+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/0e/0e92aef663c679cd7105e6b13b3c4c2a4361cc03638941f90df2451db01c43fa.jpg"
 }

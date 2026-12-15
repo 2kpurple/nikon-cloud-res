@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nЧерно-белая фотография всегда была моей самой большой любовью. Когда я снимал на черно-белую пленку, никогда не существовало решения, которое бы подходило для всех ситуаций. Разные эмульсии пленки по-разному реагируют на свет и передают тона цвета, поэтому я решил создать коллекцию рецептов Flexible Picture Control, которые воспроизводят уникальный стиль моих любимых пленок. Этот рецепт разработан для имитации кривой воспроизведения тонов классической британской эмульсии черно-белой пленки c 400 ISO, экспонированной при ISO 200 и проявленной с понижением чувствительности для создания оптимальных тонов кожи и более плавных переходов.",
+  "cameraRecipeName": "",
   "pictureControlName": "BritFilmBW_Vincent",
   "pictureControl": {
     "settingName": "BritFilmBW_Vincent",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1709971806000",
-    "exposureTime": "1/1600",
-    "fNumber": "1.8",
-    "exposureProgram": "4",
-    "iso": "2000",
-    "exposureBiasValue": "+1.0",
-    "meteringMode": "2",
-    "focalLength": "135mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 135mm f/1.8 S Plena",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "135mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "0",
+    "shootingMode": "S",
+    "shutterSpeed": "1/1600",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "+1.0",
+    "iso": [
+      "250",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "1",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-03-09T08:10:06+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 135mm f/1.8 S Plena",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/74/7463fd981b428ff49372d6b8d8cf6c4bb37ba6923d04f3fd1b0de209afee2794.jpg"
 }

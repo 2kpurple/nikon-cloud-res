@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nРежим Picture Control «Soft Vivid» справится идеально. Он немного усилит естественные тона, мягко подчеркнет зелень и смягчит освещение, сохраняя элегантный и естественный вид.",
+  "cameraRecipeName": "",
   "pictureControlName": "Soft Vivid_Vijay",
   "pictureControl": {
     "settingName": "Soft Vivid_Vijay",
@@ -29,46 +30,46 @@
   "exif": {
     "model": "NIKON Z 7_2",
     "dateTimeOriginal": "1674753520000",
-    "exposureTime": "1/8000",
-    "fNumber": "1.2",
-    "exposureProgram": "1",
-    "iso": "64",
-    "exposureBiasValue": "+0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "SHADE",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "7",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "activeDLighting": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "shootingMode": "M",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/1.2",
+    "exposureBiasValue": "+0.7",
+    "iso": [
+      "64",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2023-01-26T17:18:40+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 7_2",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/1d/1d87466d077ac38b8861f810efffa6ad676e43e99ad3a2cc7637605dcd2dffb2.jpg"
 }

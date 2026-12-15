@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nSunset Reset 是一個以“冷漠數字世界中的心靈家園”為主題的色彩方案，它可為您的照片營造出一種溫暖、柔和而舒緩的氛圍。非常適合捕捉日常生活中的溫馨時刻，如與家人共進晚餐時，或與朋友或寵物共度的寶貴時刻，向觀眾傳達一種溫暖而寧靜的感受。該色彩方案在金色光線下以及室內間接照明中拍攝時同樣表現出色。Sunset Reset 這個名字包含了將夕陽視為重設機遇並擁抱全新開始的寓意。",
+  "cameraRecipeName": "",
   "pictureControlName": "SunsetReset_Baek",
   "pictureControl": {
     "settingName": "SunsetReset_Baek",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1726093080000",
-    "exposureTime": "1/125",
-    "fNumber": "4.5",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "+0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z MC 50mm f/2.8",
-    "focusMode": "MANUAL",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/4.5",
+    "exposureBiasValue": "+0.7",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "MF",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-09-11T22:18:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z MC 50mm f/2.8",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/94/9480b1cc084e4fca5558322e16549cf82771c46c0992f11e7b6ccad099bc5937.jpg"
 }

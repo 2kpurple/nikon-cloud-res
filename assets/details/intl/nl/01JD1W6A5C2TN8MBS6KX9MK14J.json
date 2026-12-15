@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Opmerkingen van de maker\nHet Sunkissed Cool recept is een variant van het Sunkissed Warmth recept. Het voegt een klassieke uitstraling toe aan uw beelden, doordat de middentonen en hoge lichten verschuiven naar een blauwe tint, terwijl de warme schaduwtonen behouden blijven om een mooie balans te creëren. Het is ideaal voor situaties bij helder daglicht, vooral wanneer u de kleur van een blauwe lucht wilt versterken. Dit recept transformeert de scène naar een nostalgische maar verfrissende herinnering, of het nu om portretten, stillevens of kiekjes in een stad gaat.",
+  "cameraRecipeName": "",
   "pictureControlName": "SunkissedCool_Julia",
   "pictureControl": {
     "settingName": "SunkissedCool_Julia",
@@ -29,50 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1722943458000",
-    "exposureTime": "1/2500",
-    "fNumber": "6.3",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "NONE",
-    "focalLength": "24mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 24mm f/1.7",
-    "focusMode": "AF-A",
-    "activeDLighting": "5",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c3"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/2500",
+    "aperture": "f/6.3",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c3",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-06T11:24:18+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 24mm f/1.7",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/72/7225b49f589e0a90099a57390cb397cbeba9235dff159bd581c2727969992284.jpg"
 }

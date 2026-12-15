@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\nMoody Shadows 旨在為您的影像注入一種豐富、深沉的氛圍，讓人聯想到經典畫作。此預設保護並改善陰影，引入啞光效果，添加深度和質感。透過降低高光和白點，同時提高黒點，它創造出一種柔和、絲滑、繪畫般的質感。將柔和的暖色調添加至陰影、中間色調和高光，給人一種整體協調而迷人的感覺。使用 Moody Shadows，您的照片將精緻並具有氛圍感，透過結合對比度和微妙的暖意，營造出一種優美均衡且引發情感共鳴的美感。\n注意：當在 NX Studio 而非相機內套用 Moody Shadows 時，建議您將曝光補償提高 +0.50 EV。此預設設定會使影像自然變暗，因此這樣調整曝光補償可確保獲得均衡的最終效果。",
+  "cameraRecipeName": "",
   "pictureControlName": "MoodyShadows_Gilmar",
   "pictureControl": {
     "settingName": "MoodyShadows_Gilmar",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1720976816000",
-    "exposureTime": "1/200",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "125",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "85mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 85mm f/1.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "85mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "3",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/200",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "125",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-07-14T17:06:56+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 85mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/cd/cdae40a0100d2084bd3a455b3065f165f7d6d5f46acfd99b3e794d78cd3a4145.jpg"
 }

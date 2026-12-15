@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nПодчеркнув гармонию цветов художественным приемом, я изобразила сумерки в зеленом и красном, которые идеально дополняют друг друга. Голубовато-зеленый цвет добавляет нотку артистизма, которая также отражает динамичную атмосферу Дубая.\nЭтот рецепт лучше всего подходит для съемок в сумерках, когда пейзажи приобретают голубоватый оттенок и подсвечены цветными фонарями или светом автомобильных фар. Он смягчает красный цвет и усиливает голубовато-зеленый, позволяя добиться идеальной гармонии и художественного эффекта.",
+  "cameraRecipeName": "",
   "pictureControlName": "HT Harmony_HanaaT",
   "pictureControl": {
     "settingName": "HT Harmony Mood",
@@ -29,47 +30,47 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1672531405000",
-    "exposureTime": "25",
-    "fNumber": "18",
-    "exposureProgram": "1",
-    "iso": "Lo 1",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "16mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "16mm f/2.8D",
-    "focusMode": "MANUAL",
-    "activeDLighting": "0",
+    "focalLength": "16mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "25",
+    "aperture": "f/18",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "Lo 1",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "MF",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-02-29T18:40:00+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "16mm f/2.8D",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/96/962a6e6291198d0f852b13e71d91e2cef0621d5957f201a5a1598e77da877dc2.jpg"
 }

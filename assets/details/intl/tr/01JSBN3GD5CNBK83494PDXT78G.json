@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Yaratıcının Yorumları\nBu Picture Control, gün batımı sırasında portre fotoğrafçılığı için idealdir, sıcak turuncu tonları geliştirirken gereksiz renkleri en aza indirir ve daha rafine ve büyüleyici bir sonuç için dramatik ton ekler.",
+  "cameraRecipeName": "",
   "pictureControlName": "SunsetFilm_JKBoy",
   "pictureControl": {
     "settingName": "SunsetFilm_JKBoy",
@@ -29,48 +30,48 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1724610484000",
-    "exposureTime": "1/1250",
-    "fNumber": "2.8",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "flash": "SPEEDLIGHT",
-    "focalLength": "40mm",
-    "exposureMode": "1",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "exposureCompForFlash": "0",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-08-25T18:28:04+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/28/28533207de089012e5643ed2377b7e24ab0a4e5f657a9aad072f5392e43f14d5.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Commenti della creatrice\nQuesta ricetta è stata ispirata da scene tratte dai ricordi, delicatamente immerse in una luce pallida e soffusa. Crea colori morbidi e delicati per catturare i momenti ricchi di emozioni, dalla vita di tutti i giorni e dai viaggi fino al mutare delle stagioni, ai fiori, alla natura e alle persone. Con una qualità leggermente velata, si abbina splendidamente a scene dai toni freddi, ai verdi naturali e ai toni dell'incarnato. Anche gli ambienti familiari possono sembrare un po' più speciali se catturati nei colori che si amano. Questa ricetta è stata creata con la speranza di ispirare un certo modo di vivere la fotografia.",
+  "cameraRecipeName": "",
   "pictureControlName": "memory_hiromin",
   "pictureControl": {
     "settingName": "memory_hiromin",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z5_2C",
     "dateTimeOriginal": "1786210905000",
-    "exposureTime": "1/8000",
-    "fNumber": "5",
-    "exposureProgram": "1",
-    "iso": "4000",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.8 S",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "2",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/8000",
+    "aperture": "f/5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2026-08-08T17:41:45+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z5_2C",
   "lens": "NIKKOR Z 50mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/5d/5d2c9a1547516cfbe54f9b964390c3f527497d8d5c2c9bd2bb3297c05d9b9fdc.jpg"
 }

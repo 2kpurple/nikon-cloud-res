@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen der Erstellerin\nDas Rezept Shades of Fall verleiht jeder Szenerie einen herbstlichen Glanz, indem es kräftige Farbtöne von Bernstein, Gold und zartem Rot ins Bild bringt. Es verstärkt die natürliche Wärme des Lichts, lässt Landschaften lebendiger und sonniger erscheinen, und bringt das Laub im Frühherbst näher an die volle Farbenpracht. Ideal für Landschaften oder heimelige Momente im Haus.",
+  "cameraRecipeName": "",
   "pictureControlName": "ShadeFall_BrittanyK",
   "pictureControl": {
     "settingName": "ShadeFall_BrittanyK",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1728978951000",
-    "exposureTime": "1/15",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "2500",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "12mm",
-    "exposureMode": "1",
-    "whiteBalance": "CLOUDY",
     "lensModel": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "12mm",
+    "whiteBalance": [
+      "6",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/15",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "2500",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-10-15T07:55:51+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/b3/b35e2546a5d569a8b72827e7d25fe16a5aef852ec4c42d8c890c99fe40946f3d.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios del creador\nEsta receta produce resultados de película ideales para los paisajes naturales japoneses. Quería lograr un aspecto que nos recordase al obtenido por una tienda de fotos local en lugar de uno más actualizado producido por los laboratorios modernos.\nCon su aspecto cálido de tonos ámbar, creo que la receta es más idónea para elementos naturales, tales como los cielos azules y las flores, en lugar de para objetos inorgánicos con poco color. Recomiendo su uso en exteriores con luz natural. En función de la situación, también puede resultar ideal para rápidas instantáneas de 28 mm a 35 mm, como aquellas capturadas con una cámara de película compacta, en lugar de capturar fotos difuminadas usando un teleobjetivo medio.",
+  "cameraRecipeName": "",
   "pictureControlName": "Japanesque_Arashida",
   "pictureControl": {
     "settingName": "Japanesque_Arashida",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1735559907000",
-    "exposureTime": "1/1000",
-    "fNumber": "5.6",
-    "exposureProgram": "3",
-    "iso": "125",
-    "exposureBiasValue": "+0.3",
-    "meteringMode": "5",
-    "focalLength": "24mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO2",
     "lensModel": "NIKKOR Z 24-120mm f/4 S",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "24mm",
+    "whiteBalance": [
+      "3",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "3",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1000",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "+0.3",
+    "iso": [
+      "125",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "3",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-12-30T11:58:27+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 24-120mm f/4 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/3d/3dc8fcefd03f1a8003b70edc74b753e4dd0147b448073c8bf7b0483850caff8f.jpg"
 }

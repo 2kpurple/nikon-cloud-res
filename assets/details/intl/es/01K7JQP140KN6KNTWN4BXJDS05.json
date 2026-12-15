@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Comentarios de la creadora\nEsta receta de alto contraste e inspirada en el cine realza la calidad tridimensional de los ojos y el pelaje de los gatos. Un sutil tinte azul verdoso en las sombras y en las luces crea un tono ligeramente frío, mientras que el naranja cálido en los tonos medios suaviza la impresión general. La crominancia se atenúa para evocar la sensación de calma y nostalgia de la fotografía de película antigua. Especialmente, cuando los ojos captan la luz azul natural de la mañana, su claridad se profundiza y las sombras y texturas del pelaje cobran vida. Recomiendo esta receta para tomas de primeros planos realizadas bajo la suave luz de una ventana, utilizando la luz de fondo matutina para lograr un acabado dramático y expresivo.",
+  "cameraRecipeName": "",
   "pictureControlName": "Catgrain_yw",
   "pictureControl": {
     "settingName": "Catgrain_yw",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1752221581000",
-    "exposureTime": "1/125",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "800",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "SUNNY",
     "lensModel": "NIKKOR Z 50mm f/1.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "5",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "4",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/125",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "800",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ],
+    "subjectDetection": "4",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-07-11T08:13:01+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 50mm f/1.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/bc/bc0daefd68084b5c5c494d8735c7ca51702600fb2e52cb9b2cb6fd3a2b103678.jpg"
 }

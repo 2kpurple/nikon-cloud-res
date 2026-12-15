@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n黒白摄影一直是我的最爱。当我使用黒白胶片拍摄时，没有通用的“万能”解决方案。不同的胶片乳剂对光线和色调的反应各不相同，因此我着手创作灵活优化校准系列色彩方案，以再现我喜欢的胶片所营造的独特氛围。该色彩方案旨在模拟经典美国ISO 25黒白胶片乳剂在精细颗粒显影剂中显影时的色调还原曲线。它是为展现精细细节、高对比度以及VII-IX区域中的平滑色调范围而进行的优化。",
+  "cameraRecipeName": "",
   "pictureControlName": "USAFilmBW_Vincent",
   "pictureControl": {
     "settingName": "USAFilmBW_Vincent",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1721846123000",
-    "exposureTime": "1/1250",
-    "fNumber": "1.8",
-    "exposureProgram": "3",
-    "iso": "160",
-    "exposureBiasValue": "-0.7",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "0",
-    "whiteBalance": "NATURAL AUTO",
     "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "4",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/1.8",
+    "exposureBiasValue": "-0.7",
+    "iso": [
+      "160",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-24T18:35:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 50mm f/1.2 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/a3/a3f1c40563811cb1adbf49ac2eb436e34de12972864c38b69b66f2c4ea0fd6cf.jpg"
 }

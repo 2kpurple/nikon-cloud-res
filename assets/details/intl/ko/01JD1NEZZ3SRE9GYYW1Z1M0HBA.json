@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "제작자의 설명\n이 레시피는 부드럽고, 따뜻하며, 온화한 햇살을 받는 느낌을 주기 위해 고안되었습니다. 푸른 하늘, 흐린 날, 일몰 등 다양한 장면과 상황에 사용할 수 있도록 이 레시피를 만들었습니다. 특히 꽃이나 자연 풍경, 다채로운 색상의 건물을 촬영하는 데 적합합니다. 뷰파인더를 들여다보는 즉시 독특한 세계에 빠져들 수 있도록 색상이 미세하게 조정되었습니다. 원하는 대로 노출과 화이트 밸런스를 조정하고 가장 마음에 드는 스타일을 찾아보십시오.",
+  "cameraRecipeName": "",
   "pictureControlName": "Hidamari_Haruka",
   "pictureControl": {
     "settingName": "Hidamari_Haruka",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1726841988000",
-    "exposureTime": "1/400",
-    "fNumber": "5.6",
-    "exposureProgram": "1",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "16mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
-    "focusMode": "AF-A",
-    "activeDLighting": "0",
+    "focalLength": "16mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/400",
+    "aperture": "f/5.6",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-09-20T14:19:48+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/d4/d4ca8c8ae9a80fcac17c3b0e5dfde79a43b978453e13a06e3a8a1fe4f580909b.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n这款色彩方案基于我个人的摄影风格而打造，突出绿色调、红色调与柔美肤色。呈现如胶片质感般柔和细腻的渐变效果，绿色青葱浓郁，红色沉稳笃实。无论是绿树成荫的公园，还是红色元素随处可见的城市街景，亮部略带的一抹洋红都能出彩。这款色彩方案在背光场景下呈现效果优美，非常适合于想要把人像肤色拍出明亮、柔和且通透效果的场景。",
+  "cameraRecipeName": "",
   "pictureControlName": "MateFilm_Choi matae",
   "pictureControl": {
     "settingName": "MateFilm_Choi matae",
@@ -29,26 +30,47 @@
   "exif": {
     "model": "NIKON Z f",
     "dateTimeOriginal": "1767101369000",
-    "exposureTime": "1/1600",
-    "fNumber": "1.4",
-    "exposureProgram": "3",
-    "iso": "100",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 50mm f/1.4",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/1600",
+    "aperture": "f/1.4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "100",
+      "1",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-12-30T13:29:29",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z f",
   "lens": "NIKKOR Z 50mm f/1.4",
   "camera_detail_url": "",
@@ -56,48 +78,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=837374550817",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/ad/ad1de59729d93651703a99e51460a5d7d8ae190f4eb698420281bbb94d6b4289.jpg",
-  "previous_recipe": {
-    "id": "01M7GZJ1H1SQV30Z1MW4Z1PZQD",
-    "name": "Yoin by asami",
-    "publicDate": "2026-11-27T09:23:46+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Yoin by asami",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/12/12d0dc26edfca83744f888a53cc74907a25f06c1ea89e4ac4032da2048d69643.jpg"
-  },
-  "next_recipe": {
-    "id": "01M3P66TEGJN0PWMR0KM7R18T2",
-    "name": "Mid-Spring by Yinukhi",
-    "publicDate": "2026-10-14T09:54:29+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "Mid-Spring_Yinukhi",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/ce/ce409aa18b4e935f3d08f90a7c33c1e6c713c766ea657123b01b6a26bd9f30d1.jpg"
-  }
+  "thumbnail": "img/ad/ad1de59729d93651703a99e51460a5d7d8ae190f4eb698420281bbb94d6b4289.jpg"
 }

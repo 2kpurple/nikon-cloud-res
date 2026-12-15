@@ -11,6 +11,7 @@
   "recipeMemo": "Anmerkungen des Erstellers\nDas Rezept Soft Film verleiht Ihren Fotos einen sanften, verträumten Look mit weicher Schärfe, einem subtilen Hauch von Farbe und einer flacheren Kontrastkurve. Es gibt Ihren Aufnahmen einen warmen, zeitlosen Ton und bleibt dabei der ursprünglichen Farbgebung treu. Dieses Rezept eignet sich für eine Vielzahl von Motiven, z. B. für romantische, intime Momente bei Porträts, für friedliche, ruhige Landschaften, für Lifestyle-Aufnahmen, die einen subtilen Farbakzent erhalten, und für nostalgische Hochzeits- oder Verlobungsfotos.",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen des Erstellers\nDas Rezept Soft Film verleiht Ihren Fotos einen sanften, verträumten Look mit weicher Schärfe, einem subtilen Hauch von Farbe und einer flacheren Kontrastkurve. Es gibt Ihren Aufnahmen einen warmen, zeitlosen Ton und bleibt dabei der ursprünglichen Farbgebung treu. Dieses Rezept eignet sich für eine Vielzahl von Motiven, z. B. für romantische, intime Momente bei Porträts, für friedliche, ruhige Landschaften, für Lifestyle-Aufnahmen, die einen subtilen Farbakzent erhalten, und für nostalgische Hochzeits- oder Verlobungsfotos.",
+  "cameraRecipeName": "",
   "pictureControlName": "SoftFilm_Leno",
   "pictureControl": {
     "settingName": "SoftFilm_Leno",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z50_2",
     "dateTimeOriginal": "1723453523000",
-    "exposureTime": "1/500",
-    "fNumber": "4.5",
-    "exposureProgram": "1",
-    "iso": "320",
-    "exposureBiasValue": "+0.3",
-    "meteringMode": "5",
-    "focalLength": "26.5mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
-    "focusMode": "AF-S",
-    "activeDLighting": "5",
+    "focalLength": "26.5mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "5",
+    "shootingMode": "M",
+    "shutterSpeed": "1/500",
+    "aperture": "f/4.5",
+    "exposureBiasValue": "+0.3",
+    "iso": [
+      "320",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-08-12T09:05:23+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z50_2",
   "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/01/01047077aa8fac39f8ab0f7d4f93e4e74e0dcb06d288f770eec7cc770fd940c3.jpg"
 }

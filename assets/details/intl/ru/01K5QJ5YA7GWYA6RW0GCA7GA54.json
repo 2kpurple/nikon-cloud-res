@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Комментарии автора\nНасыщенный тон кожи объекта, деликатно переданный тонкими градациями, создает тепло-холодный контраст с бирюзовыми тонами, окутывающими весь сюжет, что не только позволяет выделить объект, но и подчеркивает текстуру кожи. Подходит для сюжетов с зеленой растительностью на открытом воздухе в дневное время.\n",
+  "cameraRecipeName": "",
   "pictureControlName": "Green Soul_Wong",
   "pictureControl": {
     "settingName": "Green Soul_Wong",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z5_2",
     "dateTimeOriginal": "1744908089000",
-    "exposureTime": "1/1250",
-    "fNumber": "2",
-    "exposureProgram": "1",
-    "iso": "200",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "50mm",
-    "exposureMode": "1",
-    "whiteBalance": "5000K",
     "lensModel": "NIKKOR Z 50mm f/1.4",
-    "focusMode": "AF-S",
-    "activeDLighting": "0",
+    "focalLength": "50mm",
+    "whiteBalance": [
+      "17",
+      "5000K",
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "2",
-    "afAreaMode": "02_c1"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/1250",
+    "aperture": "f/2",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "200",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-S",
+    "afAreaMode": [
+      "c1",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2025-04-17T16:41:29+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z5_2",
   "lens": "NIKKOR Z 50mm f/1.4",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/37/37bfed2a64c1ec38a4dcd6594954e52d00f603c39573bc4626b87182eac73c79.jpg"
 }

@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "创作者的说明\n蓝调时刻\n高对比和高饱和度，适合晴天外景海边或者蓝调时刻的调色。",
+  "cameraRecipeName": "",
   "pictureControlName": "BlueHour_Luna",
   "pictureControl": {
     "settingName": "FLEXIBLE_COLOR",
@@ -29,26 +30,47 @@
   "exif": {
     "model": "NIKON Z6_3",
     "dateTimeOriginal": "1704096213000",
-    "exposureTime": "1/250",
-    "fNumber": "2.8",
-    "exposureProgram": "3",
-    "iso": "160",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "70mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "70mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "1",
-    "afPrioritySelection": "1",
-    "afAreaMode": "02_cc"
+    "activeDLighting": "0",
+    "shootingMode": "A",
+    "shutterSpeed": "1/250",
+    "aperture": "f/2.8",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "160",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cc",
+      null,
+      null
+    ],
+    "subjectDetection": "1",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2024-07-23T18:50:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z6_3",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "camera_detail_url": "",
@@ -56,48 +78,6 @@
   "lens_detail_url": "",
   "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=599609184798",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
-  "thumbnail": "img/a1/a15679d6740c7dcd9dbfb3bca4e2b97770c16f2e194a2195bc6ccba81e09741c.jpg",
-  "previous_recipe": {
-    "id": "01JAYCN9T6R4AZ6205CE1YCYGV",
-    "name": "Warm-toned dim lighting by Luna",
-    "publicDate": "2024-10-24T13:21:50+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "WarmDimLight_Luna",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/29/298816ca258cd1ca1ecf25ee951bd4ab594aa97951e0a679ee5fa644d2e72f32.jpg"
-  },
-  "next_recipe": {
-    "id": "01JAYCF1BF3K1DDM9TS3N97S89",
-    "name": "Textured Documentary by MediaStorm",
-    "publicDate": "2024-10-24T13:21:07+08:00",
-    "userLikeStatus": false,
-    "pictureControlName": "TexturedDocmntry_MS",
-    "publicSetting": 1,
-    "outline": null,
-    "likeCount": 0,
-    "thumbnail": "img/38/38847ca8ed7d9c538007ed679efdba73eec142f54bb121f4a5ddb2b3e35f669c.jpg"
-  }
+  "thumbnail": "img/a1/a15679d6740c7dcd9dbfb3bca4e2b97770c16f2e194a2195bc6ccba81e09741c.jpg"
 }

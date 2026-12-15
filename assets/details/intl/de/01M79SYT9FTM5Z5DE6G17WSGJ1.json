@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "Anmerkungen der Erstellerin\nDieses Rezept basiert auf dezenten, zurückhaltenden Farbtönen mit etwas tieferen Schatten und sanften Lichtern. Trotz verringerter Sättigung bleibt genügend Farbe erhalten, um den Charakter von Licht und Schatten zur Geltung zu bringen. Das Ergebnis ist eine unterschwellig nachhallende Stimmung, die auch in den alltäglichsten Momenten wahrnehmbar ist. Das Rezept eignet sich besonders gut für Katzenfotos in Innenräumen sowie für Motive, bei denen Hell und Dunkel im Vordergrund stehen, beispielsweise in der Dämmerung.",
+  "cameraRecipeName": "",
   "pictureControlName": "Yoin by asami",
   "pictureControl": {
     "settingName": "Yoin by asami",
@@ -29,49 +30,50 @@
   "exif": {
     "model": "NIKON Z5_2C",
     "dateTimeOriginal": "1784735906000",
-    "exposureTime": "1/250",
-    "fNumber": "4",
-    "exposureProgram": "0",
-    "iso": "1400",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "focalLength": "40mm",
-    "exposureMode": "0",
-    "whiteBalance": "AUTO1",
     "lensModel": "NIKKOR Z 40mm f/2",
-    "focusMode": "AF-A",
-    "activeDLighting": "65535",
+    "focalLength": "40mm",
+    "whiteBalance": [
+      "2",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afSubjectDetection": "2",
-    "afPrioritySelection": "-",
-    "afAreaMode": "02_c5"
+    "activeDLighting": "65535",
+    "shootingMode": "AUTO",
+    "shutterSpeed": "1/250",
+    "aperture": "f/4",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "AUTO",
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "focusMode": "AF-A",
+    "afAreaMode": [
+      "c5",
+      null,
+      null
+    ],
+    "subjectDetection": "2",
+    "afCPrioritySelection": "1",
+    "afSPrioritySelection": "2"
   },
-  "shootingDate": "2026-07-22T15:58:26+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z5_2C",
   "lens": "NIKKOR Z 40mm f/2",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/2e/2ebfff3db062ce9c5121fe91d21aee5b3ae7fde141f45f167ba7a4ca3067c892.jpg"
 }

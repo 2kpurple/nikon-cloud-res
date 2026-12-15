@@ -11,6 +11,7 @@
   "recipeMemo": "",
   "recipeOutline": "",
   "recipeDetail": "創作者的說明\n此色彩方案在戶外效果尤佳，呈現出溫暖的金色調，突顯您的主體。",
+  "cameraRecipeName": "",
   "pictureControlName": "GoldenBrownSiinapse",
   "pictureControl": {
     "settingName": "GoldenBrownSiinapse",
@@ -29,48 +30,48 @@
   "exif": {
     "model": "NIKON Z 8",
     "dateTimeOriginal": "1714135761000",
-    "exposureTime": "1/5000",
-    "fNumber": "3.5",
-    "exposureProgram": "1",
-    "iso": "500",
-    "exposureBiasValue": "0.0",
-    "meteringMode": "5",
-    "flash": "SPEEDLIGHT",
-    "focalLength": "25.5mm",
-    "exposureMode": "1",
-    "whiteBalance": "AUTO0",
     "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focusMode": "AF-C",
-    "activeDLighting": "0",
+    "focalLength": "25.5mm",
+    "whiteBalance": [
+      "1",
+      null,
+      null,
+      null
+    ],
+    "portraitImpressionBalance": [
+      "0",
+      null,
+      null
+    ],
     "skinSoftening": "0",
-    "portraitImpressionBalance": "0",
-    "afAreaMode": "02_cf"
+    "activeDLighting": "0",
+    "shootingMode": "M",
+    "shutterSpeed": "1/5000",
+    "aperture": "f/3.5",
+    "exposureBiasValue": "0.0",
+    "iso": [
+      "500",
+      "0",
+      null,
+      null,
+      null,
+      null
+    ],
+    "meteringMode": "3",
+    "exposureCompForFlash": "0",
+    "focusMode": "AF-C",
+    "afAreaMode": [
+      "cf",
+      null,
+      null
+    ]
   },
-  "shootingDate": "2024-04-26T12:49:21+00:00",
-  "shootingLocation": "",
+  "cameraRecipeSettings": {
+    "pictureControl": 1
+  },
   "camera": "NIKON Z 8",
   "lens": "NIKKOR Z 24-70mm f/2.8 S",
   "publicSetting": 1,
-  "publicItemSetting": {
-    "iso": 1,
-    "lens": 1,
-    "flash": 1,
-    "camera": 1,
-    "fNumber": 1,
-    "afConfig": 1,
-    "focalLength": 1,
-    "exposureMode": 1,
-    "exposureTime": 1,
-    "meteringMode": 1,
-    "shootingDate": 1,
-    "whiteBalance": 1,
-    "skinSoftening": 1,
-    "activeDLighting": 1,
-    "exposureProgram": 1,
-    "shootingLocation": 1,
-    "exposureBiasValue": 1,
-    "portraitImpressionBalance": 1
-  },
   "tags": [],
   "thumbnail": "img/69/699361e72760f9c835d08a877cdf0c50ea2a0149975679955eda0c75891558a2.jpg"
 }
