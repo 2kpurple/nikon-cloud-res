@@ -21,6 +21,7 @@
  *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片的完整 CDN 网址)
  *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本地图片路径)
  *   details/{站点}/{语言}/{id}.json    方案详情快照(图片 URL 已重写为本地路径)
+ *   recipes.json                       方案映射表(一个方案一条:共用参数 + 各站点各语言的 id)
  *   img/<hash前2位>/<sha256>.<ext>     图片本体
  *   img/manifest.json                  下载清单(源对象 -> hash),支持增量跳过
  *
@@ -33,6 +34,7 @@ const https = require('https');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const assert = require('assert');
 
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const IMG_DIR = path.join(ASSETS_DIR, 'img');
@@ -373,7 +375,40 @@ async function scrapeSiteLang(site, lang, langCode) {
 
   const recipes = creatorsOut.reduce((n, c) => n + c.recipes.length, 0);
   console.log(`     创摄者 ${creatorsOut.length}/${recipes} 方案 | 书 "${bookOut.label}" ${bookOut.recipes.length} | 详情 ${details.length}`);
-  return { creators: creatorsOut.length, recipes, details: details.length };
+  return { creators: creatorsOut.length, recipes, details: details.length, rawDetails: details };
+}
+
+// --- 方案映射表:同一方案在各站点/语言只有 id 不同,按名称归并成一条 ---
+// groups: [{ key: 'cn_zh', details: [...] }],key 与 book_{key}.json 后缀一致
+function buildRecipeMap(groups) {
+  const byName = new Map();
+  const params = ({ settingName, ...rest }) => rest; // settingName 是站内标签,各站写法不同
+  for (const { key, details } of groups) {
+    for (const d of details) {
+      const name = d.name.replace(/\s+/g, ' ').trim(); // 个别站点名称里有多余空格
+      let r = byName.get(name);
+      if (!r) {
+        r = {
+          name,
+          camera: d.camera,
+          lens: d.lens,
+          pictureControlName: d.pictureControlName,
+          pictureControl: params(d.pictureControl),
+          exif: d.exif,
+          ids: {},
+        };
+        byName.set(name, r);
+      }
+      if (r.ids[key]) throw new Error(`映射 ${key}: 方案重名 "${name}"`);
+      try {
+        assert.deepStrictEqual(params(d.pictureControl), r.pictureControl);
+      } catch {
+        throw new Error(`映射 ${key}: "${name}" 的参数与其他站点不一致,不能归并`);
+      }
+      r.ids[key] = d.id;
+    }
+  }
+  return [...byName.values()].sort((a, b) => (a.name < b.name ? -1 : 1));
 }
 
 // --- 终检:所有 JSON 里的 img/ 引用必须真实存在 ---
@@ -408,8 +443,14 @@ async function main() {
   }
   imageStore.save();
 
+  const recipeMap = buildRecipeMap(summary.map((s) => ({ key: s.tag.replace('/', '_'), details: s.rawDetails })));
+  fs.writeFileSync(path.join(ASSETS_DIR, 'recipes.json'), JSON.stringify(recipeMap, null, 2) + '\n', 'utf-8');
+
   console.log('\n========== 汇总 ==========');
   for (const s of summary) console.log(`  ${s.tag}: 创摄者 ${s.creators}, 方案 ${s.recipes}, 详情 ${s.details}`);
+  const partial = recipeMap.filter((r) => Object.keys(r.ids).length < summary.length);
+  console.log(`  映射表: ${recipeMap.length} 个方案, 其中 ${partial.length} 个未覆盖全部站点/语言`);
+  partial.slice(0, 20).forEach((r) => console.log(`     ${r.name}: ${Object.keys(r.ids).join(', ')}`));
   console.log(`  图片: 新下载 ${imageStore.newCount}, 增量命中 ${imageStore.hitCount}, 超限跳过 ${imageStore.skipCount}, 失败 ${imageStore.failures.length}`);
   if (imageStore.failures.length) {
     console.log('  失败明细(前 20):');

@@ -29,6 +29,7 @@ assets/
   creators_{站点}_{语言}.json        # 创摄者数组
   book_{站点}_{语言}.json            # 书单(默认书)
   details/{站点}/{语言}/{方案id}.json # 方案详情快照(参数/文案/相机镜头信息)
+  recipes.json                       # 方案映射表(共用参数 + 各站点各语言的 id)
   img/<hash前2位>/<sha256>.<ext>     # 图片本体(内容哈希命名)
   img/manifest.json                  # 图片下载清单(增量用)
 ```
@@ -84,6 +85,24 @@ https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/<相对路径>
   ]
 }
 ```
+
+方案映射表 `recipes.json`(顶层数组,一个方案一条):
+
+```json
+[
+  {
+    "name": "色彩方案名称",
+    "camera": "机型",
+    "lens": "镜头",
+    "pictureControlName": "相机内显示名",
+    "pictureControl": { "baseName": "…", "contrast": "0" },
+    "exif": { "iso": ["1250", "0"] },
+    "ids": { "cn_zh": "方案 id", "intl_en": "方案 id", "intl_ja": "方案 id" }
+  }
+]
+```
+
+同一方案在各站点/语言只有 id 不同,参数一致。`ids` 的键与 `book_{键}.json` 后缀对应:用当前站点语言的键取 id,再到书单取封面和上架日期、到详情取说明文案;切换地区时用同一条记录换另一个键即可。新方案可能先在部分站点上架,此时 `ids` 只有已上架的键。同一站点内重名,或各站参数不一致时,爬虫直接报错。
 
 详情文件(接口原样快照,图片 URL 已重写为本地路径,剥离了随用户抖动的 `userLikeStatus`/`likeCount`),含 `pictureControl`(优化校准参数)、`exif`、`camera`/`lens`、`recipeDetail`(创作者说明,分语言)等字段。
 
