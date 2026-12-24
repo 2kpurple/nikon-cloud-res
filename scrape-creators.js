@@ -18,7 +18,7 @@
  * App 只需拼 CDN 前缀,彻底脱离尼康域名。
  *
  * 输出: assets/
- *   creators_{站点}_{语言}.json        创摄者(avatar -> 本地图片路径)
+ *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片的完整 CDN 网址)
  *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本地图片路径)
  *   details/{站点}/{语言}/{id}.json    方案详情快照(图片 URL 已重写为本地路径)
  *   img/<hash前2位>/<sha256>.<ext>     图片本体
@@ -37,6 +37,8 @@ const crypto = require('crypto');
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const IMG_DIR = path.join(ASSETS_DIR, 'img');
 const MANIFEST_FILE = path.join(IMG_DIR, 'manifest.json');
+// 已安装的 App 直接把 avatar 当网址下载,所以 avatar 必须是完整网址,不能是相对路径
+const CDN_BASE = 'https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/';
 
 const SITES = [
   {
@@ -334,7 +336,7 @@ async function scrapeSiteLang(site, lang, langCode) {
     name: c.name || '',
     position: c.position || null,
     bio: normalizeBio(c.profile),
-    avatar: urlMap.get(c.thumbnail) || null,
+    avatar: urlMap.get(c.thumbnail) ? CDN_BASE + urlMap.get(c.thumbnail) : null,
     recipes: (c.recipes || []).map((r) => {
       const id = recipeIdFromPath(r.path);
       return { name: r.name || '', id, detailUrl: `/recipe/release/detail/?id=${id}` };
@@ -385,7 +387,8 @@ function validateRefs() {
   const collectRefs = (obj, file) => {
     if (obj == null) return;
     if (typeof obj === 'string') {
-      if (/^img\//.test(obj) && !fs.existsSync(path.join(ASSETS_DIR, obj))) missing.push(`${file}: ${obj}`);
+      const ref = obj.startsWith(CDN_BASE) ? obj.slice(CDN_BASE.length) : obj;
+      if (/^img\//.test(ref) && !fs.existsSync(path.join(ASSETS_DIR, ref))) missing.push(`${file}: ${obj}`);
     } else if (Array.isArray(obj)) obj.forEach((v) => collectRefs(v, file));
     else if (typeof obj === 'object') for (const k in obj) collectRefs(obj[k], file);
   };

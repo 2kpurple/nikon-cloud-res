@@ -19,7 +19,7 @@
 说明:
 
 - **CN 站只输出简中**:其接口仅接受 `zh-cn`,其余语言返回空;完整多语言数据统一从国际站获取
-- 头像/封面不入仓库原图域名的引用:JSON 里所有图片字段都是仓库相对路径(见下)
+- 头像/封面不入仓库原图域名的引用:JSON 里所有图片字段都指向本仓库的图片(见下)
 - 图片下载带跨 CDN 主机回退(`.cn` ↔ `.com` 同路径对象互备)与体积护栏(单张 2MB / 总量 800MB)
 
 ## 输出
@@ -39,7 +39,9 @@ assets/
 
 ### 图片引用规则
 
-JSON 中所有图片字段(创摄者的 `avatar`、书单的 `cover`、详情内的 `thumbnail` 等)都是**仓库相对路径**(如 `img/ab/c3ab….jpg`),App 拼接 CDN 前缀即可:
+创摄者的 `avatar` 是**完整 CDN 网址**,可直接下载(已安装的 App 直接把它当网址用,不能改成相对路径)。
+
+其余图片字段(书单的 `cover`、详情内的 `thumbnail` 等)都是**仓库相对路径**(如 `img/ab/c3ab….jpg`),App 拼接 CDN 前缀即可:
 
 ```
 https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/<相对路径>
@@ -55,7 +57,7 @@ https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/<相对路径>
     "name": "创作者名称",
     "position": "职业",
     "bio": "简介",
-    "avatar": "img/01/0123….png",
+    "avatar": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/01/0123….png",
     "recipes": [
       { "name": "色彩方案名称", "id": "方案id", "detailUrl": "/recipe/release/detail/?id=xxx" }
     ]
