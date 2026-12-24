@@ -1,83 +1,526 @@
 {
-  "id": "01JAY8WHRQFGB7F1S4626H98VT",
-  "name": "Blue Mood by LUIZCLAS",
-  "bookId": "01HXDNNTHY1AZ6RVMMXSXY3BTK",
-  "bookName": "创意色彩灵感库",
-  "creatorName": "Nikon",
-  "createdBy": 2,
-  "created": "2024-10-24T11:24:54+08:00",
-  "updated": "2024-10-24T11:25:34+08:00",
-  "publicDate": "2024-10-24T11:25:34+08:00",
-  "recipeMemo": "",
-  "recipeOutline": "",
-  "recipeDetail": "创作者的说明\nBlue Mood色彩方案赋予一种俏皮风，增强温暖的橙色调，同时在阴影中注入一丝清爽的蓝色对比，营造出格外醒目的现代效果。它主要用于人像摄影，但它的多功能性使其能够应用于不同的场景和情形，为图像带来酷炫别致的氛围。\n无论是在室内还是室外，该色彩方案在应用于白天、日落或黄金时段拍摄的图像时，其效果最为神奇。",
-  "cameraRecipeName": "",
-  "pictureControlName": "BlueM_LUIZCLAS",
-  "pictureControl": {
-    "settingName": "Blue Mood",
-    "baseName": "FLEXIBLE COLOR",
-    "quickSharp": "-",
-    "sharpening": "+4.75",
-    "middleRangeSharp": "+1.00",
-    "clarity": "+0.50",
-    "contrast": "gamma",
-    "saturation": "0",
-    "highlight": "gamma",
-    "shadow": "gamma",
-    "whiteLevel": "gamma",
-    "blackLevel": "gamma"
+  "recipe": {
+    "created": "2024-10-24T11:24:54+08:00",
+    "public_date": "2024-10-24T11:25:34+08:00",
+    "bookName": "创意色彩灵感库",
+    "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/f4/f47581a2092447fa1ea646d1f1f6e7fe125311bf64a06498bf384329a77df356.jpg",
+    "name": "Blue Mood by LUIZCLAS",
+    "camera": "NIKON Z6_3",
+    "lens": "NIKKOR Z 50mm f/1.2 S",
+    "focal_length": "50mm",
+    "id": "01JAY8WHRQFGB7F1S4626H98VT",
+    "recipe_outline": "",
+    "recipe_detail": "创作者的说明\nBlue Mood色彩方案赋予一种俏皮风，增强温暖的橙色调，同时在阴影中注入一丝清爽的蓝色对比，营造出格外醒目的现代效果。它主要用于人像摄影，但它的多功能性使其能够应用于不同的场景和情形，为图像带来酷炫别致的氛围。\n无论是在室内还是室外，该色彩方案在应用于白天、日落或黄金时段拍摄的图像时，其效果最为神奇。",
+    "cameraRecipeName": "",
+    "camera_detail_url": "",
+    "camera_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=977604658125",
+    "lens_detail_url": "",
+    "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=627828785632",
+    "image_composition_settings": {
+      "picture_controll_information": {
+        "checked": true,
+        "disabled": false,
+        "pictureControlName": "BlueM_LUIZCLAS",
+        "settingName": "Blue Mood",
+        "baseName": "FLEXIBLE COLOR",
+        "fc_picture_controll_settings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_01",
+            "phys": "quickSharp",
+            "param": "-",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_02",
+            "phys": "sharpening",
+            "param": "+4.75",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_03",
+            "phys": "middleRangeSharp",
+            "param": "+1.00",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_04",
+            "phys": "clarity",
+            "param": "+0.50",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_05",
+            "phys": "contrast",
+            "param": "",
+            "value": "gamma"
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_06",
+            "phys": "highlight",
+            "param": "",
+            "value": "gamma"
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_07",
+            "phys": "shadow",
+            "param": "",
+            "value": "gamma"
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_08",
+            "phys": "whiteLevel",
+            "param": "",
+            "value": "gamma"
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_09",
+            "phys": "blackLevel",
+            "param": "",
+            "value": "gamma"
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_10",
+            "phys": "saturation",
+            "param": "0",
+            "value": ""
+          }
+        ]
+      },
+      "whiteBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_01",
+        "phys": "whiteBalance",
+        "param": "",
+        "value": "2",
+        "checked": false,
+        "disabled": true,
+        "whiteBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_00",
+            "phys": "fineAdjustmentAmount(A-B)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_01",
+            "phys": "fineAdjustmentAmount(G-M)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_02",
+            "phys": "colorTemperature",
+            "param": "---",
+            "value": ""
+          }
+        ]
+      },
+      "portraitImpressionBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_02",
+        "phys": "portraitImpressionBalance",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true,
+        "portraitImpressionBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_00",
+            "phys": "hueSettings",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_01",
+            "phys": "brightnessAdjustment",
+            "param": "---",
+            "value": ""
+          }
+        ]
+      },
+      "skinSoftening": {
+        "id": "ID-NC-VF0512_WID0010_00_03",
+        "phys": "skinSoftening",
+        "param": "",
+        "value": "3",
+        "checked": false,
+        "disabled": true
+      },
+      "vignetteControl": {
+        "id": "ID-NC-VF0512_WID0010_00_04",
+        "phys": "vignetteControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "highIsoNoiseReduction": {
+        "id": "ID-NC-VF0512_WID0010_00_05",
+        "phys": "highIsoNoiseReduction",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "activeDLighting": {
+        "id": "ID-NC-VF0512_WID0010_00_06",
+        "phys": "activeDLighting",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true
+      },
+      "diffractionCompensation": {
+        "id": "ID-NC-VF0512_WID0010_00_07",
+        "phys": "diffractionCompensation",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "autoDistortionControl": {
+        "id": "ID-NC-VF0512_WID0010_00_08",
+        "phys": "autoDistortionControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      }
+    },
+    "shooting_settings": {
+      "exposure": {
+        "id": "ID-NC-VF0512_WID0011_00",
+        "phys": "exposure",
+        "shootingMode": {
+          "id": "ID-NC-VF0512_WID0011_00_00",
+          "phys": "shootingMode",
+          "param": "",
+          "value": "M",
+          "checked": false,
+          "disabled": true
+        },
+        "shutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_01",
+          "phys": "shutterSpeed",
+          "param": "1/800",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "extendedShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_02",
+          "phys": "extendedShutterSpeed",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "aperture": {
+          "id": "ID-NC-VF0512_WID0011_00_03",
+          "phys": "aperture",
+          "param": "f/1.8",
+          "value": "",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureBiasValue": {
+          "id": "ID-NC-VF0512_WID0011_00_04",
+          "phys": "exposureBiasValue",
+          "param": "0.0",
+          "value": "EV",
+          "checked": false,
+          "disabled": true
+        },
+        "iso": {
+          "id": "ID-NC-VF0512_WID0011_00_05",
+          "phys": "iso",
+          "checked": false,
+          "disabled": true,
+          "isoSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_00",
+              "phys": "isoSensitivity",
+              "param": "100",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_01",
+              "phys": "sensitivityAutomaticControl",
+              "param": "",
+              "value": "0"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_02",
+              "phys": "controlUpperLimitSensitivity",
+              "param": "---",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_03",
+              "phys": "lowSpeedLimitSetting",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_05",
+              "phys": "maxSensitivityControlOnFlash",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photometryAndLightControl": {
+        "id": "ID-NC-VF0512_WID0011_01",
+        "phys": "photometryAndLightControl",
+        "meteringMode": {
+          "id": "ID-NC-VF0512_WID0011_01_00",
+          "phys": "meteringMode",
+          "param": "",
+          "value": "3",
+          "checked": false,
+          "disabled": true
+        },
+        "matrixMeteringFaceDetection": {
+          "id": "ID-NC-VF0512_WID0011_01_01",
+          "phys": "matrixMeteringFaceDetection",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "centerWeightedArea": {
+          "id": "ID-NC-VF0512_WID0011_01_02",
+          "phys": "centerWeightedArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "flashSyncSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_03",
+          "phys": "flashSyncSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "flashShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_04",
+          "phys": "flashShutterSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureCompForFlash": {
+          "id": "ID-NC-VF0512_WID0011_01_05",
+          "phys": "exposureCompForFlash",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "autoFlashIsoSensitivityControl": {
+          "id": "ID-NC-VF0512_WID0011_01_06",
+          "phys": "autoFlashIsoSensitivityControl",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "af": {
+        "id": "ID-NC-VF0512_WID0011_02",
+        "phys": "af",
+        "focusMode": {
+          "id": "ID-NC-VF0512_WID0011_02_00",
+          "phys": "focusMode",
+          "param": "",
+          "value": "AF-C",
+          "checked": false,
+          "disabled": true
+        },
+        "afAreaMode": {
+          "id": "ID-NC-VF0512_WID0011_02_01",
+          "phys": "afAreaMode",
+          "param": "",
+          "value": "c5",
+          "checked": false,
+          "disabled": true,
+          "afAreaModeSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_01_01",
+              "phys": "3D-Tracking",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "subjectDetection": {
+          "id": "ID-NC-VF0512_WID0011_02_02",
+          "phys": "subjectDetection",
+          "param": "",
+          "value": "3",
+          "checked": false,
+          "disabled": true
+        },
+        "afCPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_03",
+          "phys": "afCPrioritySelection",
+          "param": "",
+          "value": "1",
+          "checked": false,
+          "disabled": true
+        },
+        "afSPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_04",
+          "phys": "afSPrioritySelection",
+          "param": "",
+          "value": "2",
+          "checked": false,
+          "disabled": true
+        },
+        "mfSubjectDetectionArea": {
+          "id": "ID-NC-VF0512_WID0011_02_05",
+          "phys": "mfSubjectDetectionArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "focusTrackingWithLockOn": {
+          "id": "ID-NC-VF0512_WID0011_02_06",
+          "phys": "focusTrackingWithLockOn",
+          "checked": false,
+          "disabled": true,
+          "focusTrackingWithLockOnSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_00",
+              "phys": "reactionToCrossing",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_01",
+              "phys": "movementOfTheSubject",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      },
+      "antiVibration": {
+        "id": "ID-NC-VF0512_WID0011_03",
+        "phys": "antiVibration",
+        "vibrationReduction": {
+          "id": "ID-NC-VF0512_WID0011_03_00",
+          "phys": "vibrationReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "vibrationReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_03_00_00",
+              "phys": "compositionPriority",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "linkVrToFocusPoint": {
+          "id": "ID-NC-VF0512_WID0011_03_01",
+          "phys": "linkVrToFocusPoint",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "flicker": {
+        "id": "ID-NC-VF0512_WID0011_04",
+        "phys": "flicker",
+        "photoFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_00",
+          "phys": "photoFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "highFrequencyFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_01",
+          "phys": "highFrequencyFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "highFrequencyFlickerReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_04_01_00",
+              "phys": "frequencySetting",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photographyOthers": {
+        "id": "ID-NC-VF0512_WID0011_05",
+        "phys": "photographyOthers",
+        "releaseMode": {
+          "id": "ID-NC-VF0512_WID0011_05_00",
+          "phys": "releaseMode",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "longExposureNoiseReduction": {
+          "id": "ID-NC-VF0512_WID0011_05_01",
+          "phys": "longExposureNoiseReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "preReleaseCapture": {
+          "id": "ID-NC-VF0512_WID0011_05_02",
+          "phys": "preReleaseCapture",
+          "checked": false,
+          "disabled": true,
+          "preReleaseCaptureSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_00",
+              "phys": "preRecordingTime",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_01",
+              "phys": "recordingTimeAfterRelease",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      }
+    }
   },
-  "exif": {
-    "model": "NIKON Z6_3",
-    "dateTimeOriginal": "1705582139000",
-    "lensModel": "NIKKOR Z 50mm f/1.2 S",
-    "focalLength": "50mm",
-    "whiteBalance": [
-      "2",
-      null,
-      null,
-      null
-    ],
-    "portraitImpressionBalance": [
-      "0",
-      null,
-      null
-    ],
-    "skinSoftening": "3",
-    "activeDLighting": "0",
-    "shootingMode": "M",
-    "shutterSpeed": "1/800",
-    "aperture": "f/1.8",
-    "exposureBiasValue": "0.0",
-    "iso": [
-      "100",
-      "0",
-      null,
-      null,
-      null,
-      null
-    ],
-    "meteringMode": "3",
-    "focusMode": "AF-C",
-    "afAreaMode": [
-      "c5",
-      null,
-      null
-    ],
-    "subjectDetection": "3",
-    "afCPrioritySelection": "1",
-    "afSPrioritySelection": "2"
+  "creator": {
+    "creator": [
+      {
+        "id": "01M3NKJ8DJAEP5XCV418AERF2Z",
+        "name": "LUIZCLAS",
+        "position": "人像摄影师",
+        "profile": "Luiz是一位来自巴西的人像摄影师。他的个性风格及其独特的色彩运用仅在社媒平台上就获得了50多万的粉丝。从纽约到巴黎，他现在在世界各地举办研讨会。",
+        "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/b0/b0369d1e711e2de32323388c4f1277a72fa5e9020b8bad8ae8acae4cc2627fc4.png"
+      }
+    ]
   },
-  "cameraRecipeSettings": {
-    "pictureControl": 1
+  "previous_recipe": {
+    "id": "01JAY901PZW0C85DRB4AXXFA92"
   },
-  "camera": "NIKON Z6_3",
-  "lens": "NIKKOR Z 50mm f/1.2 S",
-  "camera_detail_url": "",
-  "camera_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=977604658125",
-  "lens_detail_url": "",
-  "lens_tmall_url": "https://detail.tmall.com/item.htm?spm=a21dvs.23580594.0.0.3f062c1bi4c7fU&id=627828785632",
-  "publicSetting": 1,
-  "tags": [],
-  "thumbnail": "img/f4/f47581a2092447fa1ea646d1f1f6e7fe125311bf64a06498bf384329a77df356.jpg"
+  "next_recipe": {
+    "id": "01JAY8RGR4X7W9JPY511DZ2E00"
+  }
 }

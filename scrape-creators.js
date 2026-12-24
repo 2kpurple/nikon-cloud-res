@@ -9,18 +9,18 @@
  * 2. 书单: POST https://api.user.cwp.imagingcloud.nikon.com{,.cn}/bff/recipe/release
  *    Body: { ownerUserId: "nikon", bookId: "", sortType: 0, lang_code, country }
  *    Header: access_token: null;空 bookId 返回该语言默认书(中国站"创意色彩灵感库"等)
- * 3. 方案详情: GET https://api.user.ir.imagingcloud.nikon.com{,.cn}<path>?sortType=0&isPagenation=false
- *    <path> 取自创摄者接口 recipes[].path(/publicrecipe/<路由bookId>/<recipeId>),
- *    路由 bookId 与 release 书 id 不同,不能用书 id 拼详情 URL(会 404/422)。
+ * 3. 方案详情: POST https://api.user.cwp.imagingcloud.nikon.com{,.cn}/bff/recipe/release/detail
+ *    Body: { recipeId, language, country, sortType: "0", isPagination: "false", isQueryLang: "false" }
+ *    两站返回同一种结构;不能带 access_token: null 头(会 400/503)。
  *
  * 图片(封面/头像/详情缩略图)是 CloudFront 类带过期签名的临时 URL,必须当场下载字节。
- * 所有图片按内容 sha256 存储(跨语言/跨站的同图自动去重),JSON 引用仓库相对路径,
- * App 只需拼 CDN 前缀,彻底脱离尼康域名。
+ * 所有图片按内容 sha256 存储(跨语言/跨站的同图自动去重),JSON 里写完整 CDN 网址,
+ * App 可直接下载,彻底脱离尼康域名。
  *
  * 输出: assets/
- *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片的完整 CDN 网址)
- *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本地图片路径)
- *   details/{站点}/{语言}/{id}.json    方案详情快照(图片 URL 已重写为本地路径)
+ *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片网址)
+ *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本库图片网址)
+ *   details/{站点}/{语言}/{id}.json    方案详情(图片 URL 已重写为本库图片网址)
  *   recipes.json                       方案映射表(一个方案一条:共用参数 + 各站点各语言的 id)
  *   img/<hash前2位>/<sha256>.<ext>     图片本体
  *   img/manifest.json                  下载清单(源对象 -> hash),支持增量跳过
@@ -39,7 +39,7 @@ const assert = require('assert');
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const IMG_DIR = path.join(ASSETS_DIR, 'img');
 const MANIFEST_FILE = path.join(IMG_DIR, 'manifest.json');
-// 已安装的 App 直接把 avatar 当网址下载,所以 avatar 必须是完整网址,不能是相对路径
+// 图片字段一律输出完整网址:已安装的 App 直接把它当网址下载,不能是相对路径
 const CDN_BASE = 'https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/';
 
 const SITES = [
@@ -229,7 +229,7 @@ const imageStore = {
     return list;
   },
 
-  // 批量确保可用(并发受控),返回 url -> 本地引用(或 null)的 Map
+  // 批量确保可用(并发受控),返回 url -> 本库图片网址(或 null)的 Map
   async ensureAll(urls) {
     const unique = [...new Set(urls)];
     const map = new Map();
@@ -237,7 +237,7 @@ const imageStore = {
       if (SKIP_IMAGES) { map.set(url, null); return; }
       try {
         const entry = await this.fetchEntry(url);
-        map.set(url, entry ? this.ref(entry) : null);
+        map.set(url, entry ? CDN_BASE + this.ref(entry) : null);
       } catch (e) {
         this.failures.push(`${url} -> ${e.message}`);
         map.set(url, null);
@@ -288,6 +288,12 @@ function recipeIdFromPath(p) {
   return id;
 }
 
+// 调色参数列表:FLEXIBLE COLOR 在 fc_ 开头的字段,其余优化校准在另一个字段
+function pictureParams(recipe) {
+  const info = recipe.image_composition_settings?.picture_controll_information;
+  return info?.fc_picture_controll_settings || info?.picture_controll_settings || [];
+}
+
 // --- 单站点单语言全量抓取 ---
 async function scrapeSiteLang(site, lang, langCode) {
   const tag = `${site.key}/${lang}`;
@@ -310,21 +316,24 @@ async function scrapeSiteLang(site, lang, langCode) {
     throw new Error(`book ${tag}: 接口未返回书单数据`);
   }
 
-  // 详情:逐方案按创摄者接口给出的 path 抓取
-  const recipePaths = creatorData.creators.flatMap((c) => c.recipes || []);
-  const details = await pooledMap(recipePaths, CONCURRENCY.api, async (r) => {
-    const d = await fetchJson(`https://${site.irHost}${r.path}?sortType=0&isPagenation=false`, {
-      headers: { 'Accept-Language': langCode },
+  // 详情:逐方案抓取,两站同一种结构
+  const details = await pooledMap(release.recipe, CONCURRENCY.api, async ({ id }) => {
+    const d = await fetchJson(`https://${site.cwpHost}/bff/recipe/release/detail`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: { recipeId: id, language: langCode, country: site.country, sortType: '0', isPagination: 'false', isQueryLang: 'false' },
     });
-    // 剥离随用户/时间抖动的字段,保证无变化时 diff 为空
-    delete d.userLikeStatus;
-    delete d.likeCount;
-    return d;
+    if (d.recipe?.id !== id || !pictureParams(d.recipe).length || !d.recipe.shooting_settings) {
+      throw new Error(`detail ${tag}: 方案 ${id} 的返回结构不认识`);
+    }
+    // 只留方案本身的内容;creator 的 recipes 与创摄者文件重复,is_new 会随时间自己变
+    const creator = d.creator.creator.map(({ recipes, is_new, ...c }) => c);
+    return { recipe: d.recipe, creator: { creator }, previous_recipe: d.previous_recipe, next_recipe: d.next_recipe };
   });
-  const detailById = new Map(details.map((d) => [d.id, d]));
-  for (const r of recipePaths) {
+  const detailIds = new Set(details.map((d) => d.recipe.id));
+  for (const r of creatorData.creators.flatMap((c) => c.recipes || [])) {
     const id = recipeIdFromPath(r.path);
-    if (!detailById.has(id)) throw new Error(`detail ${tag}: 缺少方案 ${id}`);
+    if (!detailIds.has(id)) throw new Error(`detail ${tag}: 缺少方案 ${id}`);
   }
 
   // 汇总本语言全部图片对象后统一下载(签名 URL 当场使用)
@@ -338,7 +347,7 @@ async function scrapeSiteLang(site, lang, langCode) {
     name: c.name || '',
     position: c.position || null,
     bio: normalizeBio(c.profile),
-    avatar: urlMap.get(c.thumbnail) ? CDN_BASE + urlMap.get(c.thumbnail) : null,
+    avatar: urlMap.get(c.thumbnail) || null,
     recipes: (c.recipes || []).map((r) => {
       const id = recipeIdFromPath(r.path);
       return { name: r.name || '', id, detailUrl: `/recipe/release/detail/?id=${id}` };
@@ -350,7 +359,7 @@ async function scrapeSiteLang(site, lang, langCode) {
     fs.writeFileSync(path.join(ASSETS_DIR, alias), JSON.stringify(creatorsOut, null, 2) + '\n', 'utf-8');
   }
 
-  // 输出书单(cover 引用本地图片)
+  // 输出书单
   const bookOut = {
     bookId: book.id,
     label: book.label || null,
@@ -366,11 +375,11 @@ async function scrapeSiteLang(site, lang, langCode) {
   };
   fs.writeFileSync(path.join(ASSETS_DIR, `book_${site.key}_${lang}.json`), JSON.stringify(bookOut, null, 2) + '\n', 'utf-8');
 
-  // 输出详情快照(图片 URL 全部重写为本地路径)
+  // 输出详情(图片 URL 全部重写)
   const detailDir = path.join(ASSETS_DIR, 'details', site.key, lang);
   fs.mkdirSync(detailDir, { recursive: true });
   for (const d of details) {
-    fs.writeFileSync(path.join(detailDir, `${d.id}.json`), JSON.stringify(rewriteImageUrls(d, urlMap), null, 2) + '\n', 'utf-8');
+    fs.writeFileSync(path.join(detailDir, `${d.recipe.id}.json`), JSON.stringify(rewriteImageUrls(d, urlMap), null, 2) + '\n', 'utf-8');
   }
 
   const recipes = creatorsOut.reduce((n, c) => n + c.recipes.length, 0);
@@ -382,9 +391,10 @@ async function scrapeSiteLang(site, lang, langCode) {
 // groups: [{ key: 'cn_zh', details: [...] }],key 与 book_{key}.json 后缀一致
 function buildRecipeMap(groups) {
   const byName = new Map();
-  const params = ({ settingName, ...rest }) => rest; // settingName 是站内标签,各站写法不同
-  for (const { key, details } of groups) {
-    for (const d of details) {
+  // 共用内容以国际站英文为准,所以排在最前
+  const ordered = [...groups].sort((a, b) => (b.key === 'intl_en') - (a.key === 'intl_en'));
+  for (const { key, details } of ordered) {
+    for (const { recipe: d } of details) {
       const name = d.name.replace(/\s+/g, ' ').trim(); // 个别站点名称里有多余空格
       let r = byName.get(name);
       if (!r) {
@@ -392,16 +402,16 @@ function buildRecipeMap(groups) {
           name,
           camera: d.camera,
           lens: d.lens,
-          pictureControlName: d.pictureControlName,
-          pictureControl: params(d.pictureControl),
-          exif: d.exif,
+          focal_length: d.focal_length,
+          image_composition_settings: d.image_composition_settings,
+          shooting_settings: d.shooting_settings,
           ids: {},
         };
         byName.set(name, r);
       }
       if (r.ids[key]) throw new Error(`映射 ${key}: 方案重名 "${name}"`);
       try {
-        assert.deepStrictEqual(params(d.pictureControl), r.pictureControl);
+        assert.deepStrictEqual(pictureParams(d), pictureParams(r));
       } catch {
         throw new Error(`映射 ${key}: "${name}" 的参数与其他站点不一致,不能归并`);
       }

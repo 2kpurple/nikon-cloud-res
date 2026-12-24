@@ -1,79 +1,522 @@
 {
-  "id": "01M79TVGD5475G774Y13BWQFXM",
-  "name": "La Mer by Lou Jasmine",
-  "bookId": "01HXDMHRNC6FVCT2FE4VEN20X2",
-  "bookName": "Ricette di imaging",
-  "creatorName": "Nikon",
-  "createdBy": 2,
-  "created": "2026-11-13T06:52:22+00:00",
-  "updated": "2026-11-27T00:47:43+00:00",
-  "publicDate": "2026-11-27T00:47:43+00:00",
-  "recipeMemo": "",
-  "recipeOutline": "",
-  "recipeDetail": "Commenti della creatrice\nLa Mer dona calore e morbidezza alle immagini mantenendo al contempo il carattere naturale della scena. Arricchisce delicatamente le tonalità dell'incarnato e bilancia i colori più freddi, creando una finitura rilassata e discreta. Adatta a ritratti all'aperto, viaggi e immagini di lifestyle, funziona sia in condizioni di luce intensa sia con cielo nuvoloso. Usarla per attenuare la luce aspra, aggiungere calore in condizioni di freddo o grigio, o per dare alle immagini di tutti i giorni un delicato senso di nostalgia.",
-  "cameraRecipeName": "",
-  "pictureControlName": "LaMer_LouJasmine",
-  "pictureControl": {
-    "settingName": "LaMer_LouJasmine",
-    "baseName": "FLEXIBLE COLOR",
-    "quickSharp": "0.00",
-    "sharpening": "+2.00",
-    "middleRangeSharp": "+1.00",
-    "clarity": "+0.50",
-    "contrast": "+3",
-    "saturation": "+17",
-    "highlight": "+7",
-    "shadow": "+23",
-    "whiteLevel": "+25",
-    "blackLevel": "-52"
+  "recipe": {
+    "created": "2026-11-13T06:52:22+00:00",
+    "public_date": "2026-11-27T00:47:43+00:00",
+    "bookName": "Ricette di imaging",
+    "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/80/803926d92ad35ec35d0b98f7e950ed4bc7b19d56139d9e7761dc991878987c3a.jpg",
+    "name": "La Mer by Lou Jasmine",
+    "camera": "NIKON Z6_3",
+    "lens": "NIKKOR Z 24-70mm f/2.8 S",
+    "focal_length": "43mm",
+    "id": "01M79TVGD5475G774Y13BWQFXM",
+    "recipe_outline": "",
+    "recipe_detail": "Commenti della creatrice\nLa Mer dona calore e morbidezza alle immagini mantenendo al contempo il carattere naturale della scena. Arricchisce delicatamente le tonalità dell'incarnato e bilancia i colori più freddi, creando una finitura rilassata e discreta. Adatta a ritratti all'aperto, viaggi e immagini di lifestyle, funziona sia in condizioni di luce intensa sia con cielo nuvoloso. Usarla per attenuare la luce aspra, aggiungere calore in condizioni di freddo o grigio, o per dare alle immagini di tutti i giorni un delicato senso di nostalgia.",
+    "cameraRecipeName": "",
+    "image_composition_settings": {
+      "picture_controll_information": {
+        "checked": true,
+        "disabled": false,
+        "pictureControlName": "LaMer_LouJasmine",
+        "settingName": "LaMer_LouJasmine",
+        "baseName": "FLEXIBLE COLOR",
+        "fc_picture_controll_settings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_01",
+            "phys": "quickSharp",
+            "param": "0.00",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_02",
+            "phys": "sharpening",
+            "param": "+2.00",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_03",
+            "phys": "middleRangeSharp",
+            "param": "+1.00",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_04",
+            "phys": "clarity",
+            "param": "+0.50",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_05",
+            "phys": "contrast",
+            "param": "+3",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_06",
+            "phys": "highlight",
+            "param": "+7",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_07",
+            "phys": "shadow",
+            "param": "+23",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_08",
+            "phys": "whiteLevel",
+            "param": "+25",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_09",
+            "phys": "blackLevel",
+            "param": "-52",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_10",
+            "phys": "saturation",
+            "param": "+17",
+            "value": ""
+          }
+        ]
+      },
+      "whiteBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_01",
+        "phys": "whiteBalance",
+        "param": "",
+        "value": "16",
+        "checked": false,
+        "disabled": true,
+        "whiteBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_00",
+            "phys": "fineAdjustmentAmount(A-B)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_01",
+            "phys": "fineAdjustmentAmount(G-M)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_02",
+            "phys": "colorTemperature",
+            "param": "---",
+            "value": ""
+          }
+        ]
+      },
+      "portraitImpressionBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_02",
+        "phys": "portraitImpressionBalance",
+        "param": "",
+        "value": "1",
+        "checked": false,
+        "disabled": true,
+        "portraitImpressionBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_00",
+            "phys": "hueSettings",
+            "param": "0.0",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_01",
+            "phys": "brightnessAdjustment",
+            "param": "0.0",
+            "value": ""
+          }
+        ]
+      },
+      "skinSoftening": {
+        "id": "ID-NC-VF0512_WID0010_00_03",
+        "phys": "skinSoftening",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true
+      },
+      "vignetteControl": {
+        "id": "ID-NC-VF0512_WID0010_00_04",
+        "phys": "vignetteControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "highIsoNoiseReduction": {
+        "id": "ID-NC-VF0512_WID0010_00_05",
+        "phys": "highIsoNoiseReduction",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "activeDLighting": {
+        "id": "ID-NC-VF0512_WID0010_00_06",
+        "phys": "activeDLighting",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true
+      },
+      "diffractionCompensation": {
+        "id": "ID-NC-VF0512_WID0010_00_07",
+        "phys": "diffractionCompensation",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "autoDistortionControl": {
+        "id": "ID-NC-VF0512_WID0010_00_08",
+        "phys": "autoDistortionControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      }
+    },
+    "shooting_settings": {
+      "exposure": {
+        "id": "ID-NC-VF0512_WID0011_00",
+        "phys": "exposure",
+        "shootingMode": {
+          "id": "ID-NC-VF0512_WID0011_00_00",
+          "phys": "shootingMode",
+          "param": "",
+          "value": "M",
+          "checked": false,
+          "disabled": true
+        },
+        "shutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_01",
+          "phys": "shutterSpeed",
+          "param": "1/250",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "extendedShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_02",
+          "phys": "extendedShutterSpeed",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "aperture": {
+          "id": "ID-NC-VF0512_WID0011_00_03",
+          "phys": "aperture",
+          "param": "f/8",
+          "value": "",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureBiasValue": {
+          "id": "ID-NC-VF0512_WID0011_00_04",
+          "phys": "exposureBiasValue",
+          "param": "0.0",
+          "value": "EV",
+          "checked": false,
+          "disabled": true
+        },
+        "iso": {
+          "id": "ID-NC-VF0512_WID0011_00_05",
+          "phys": "iso",
+          "checked": false,
+          "disabled": true,
+          "isoSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_00",
+              "phys": "isoSensitivity",
+              "param": "160",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_01",
+              "phys": "sensitivityAutomaticControl",
+              "param": "",
+              "value": "0"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_02",
+              "phys": "controlUpperLimitSensitivity",
+              "param": "---",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_03",
+              "phys": "lowSpeedLimitSetting",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_05",
+              "phys": "maxSensitivityControlOnFlash",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photometryAndLightControl": {
+        "id": "ID-NC-VF0512_WID0011_01",
+        "phys": "photometryAndLightControl",
+        "meteringMode": {
+          "id": "ID-NC-VF0512_WID0011_01_00",
+          "phys": "meteringMode",
+          "param": "",
+          "value": "2",
+          "checked": false,
+          "disabled": true
+        },
+        "matrixMeteringFaceDetection": {
+          "id": "ID-NC-VF0512_WID0011_01_01",
+          "phys": "matrixMeteringFaceDetection",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "centerWeightedArea": {
+          "id": "ID-NC-VF0512_WID0011_01_02",
+          "phys": "centerWeightedArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "flashSyncSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_03",
+          "phys": "flashSyncSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "flashShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_04",
+          "phys": "flashShutterSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureCompForFlash": {
+          "id": "ID-NC-VF0512_WID0011_01_05",
+          "phys": "exposureCompForFlash",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "autoFlashIsoSensitivityControl": {
+          "id": "ID-NC-VF0512_WID0011_01_06",
+          "phys": "autoFlashIsoSensitivityControl",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "af": {
+        "id": "ID-NC-VF0512_WID0011_02",
+        "phys": "af",
+        "focusMode": {
+          "id": "ID-NC-VF0512_WID0011_02_00",
+          "phys": "focusMode",
+          "param": "",
+          "value": "AF-C",
+          "checked": false,
+          "disabled": true
+        },
+        "afAreaMode": {
+          "id": "ID-NC-VF0512_WID0011_02_01",
+          "phys": "afAreaMode",
+          "param": "",
+          "value": "c4",
+          "checked": false,
+          "disabled": true,
+          "afAreaModeSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_01_01",
+              "phys": "3D-Tracking",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "subjectDetection": {
+          "id": "ID-NC-VF0512_WID0011_02_02",
+          "phys": "subjectDetection",
+          "param": "",
+          "value": "3",
+          "checked": false,
+          "disabled": true
+        },
+        "afCPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_03",
+          "phys": "afCPrioritySelection",
+          "param": "",
+          "value": "1",
+          "checked": false,
+          "disabled": true
+        },
+        "afSPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_04",
+          "phys": "afSPrioritySelection",
+          "param": "",
+          "value": "2",
+          "checked": false,
+          "disabled": true
+        },
+        "mfSubjectDetectionArea": {
+          "id": "ID-NC-VF0512_WID0011_02_05",
+          "phys": "mfSubjectDetectionArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "focusTrackingWithLockOn": {
+          "id": "ID-NC-VF0512_WID0011_02_06",
+          "phys": "focusTrackingWithLockOn",
+          "checked": false,
+          "disabled": true,
+          "focusTrackingWithLockOnSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_00",
+              "phys": "reactionToCrossing",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_01",
+              "phys": "movementOfTheSubject",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      },
+      "antiVibration": {
+        "id": "ID-NC-VF0512_WID0011_03",
+        "phys": "antiVibration",
+        "vibrationReduction": {
+          "id": "ID-NC-VF0512_WID0011_03_00",
+          "phys": "vibrationReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "vibrationReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_03_00_00",
+              "phys": "compositionPriority",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "linkVrToFocusPoint": {
+          "id": "ID-NC-VF0512_WID0011_03_01",
+          "phys": "linkVrToFocusPoint",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "flicker": {
+        "id": "ID-NC-VF0512_WID0011_04",
+        "phys": "flicker",
+        "photoFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_00",
+          "phys": "photoFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "highFrequencyFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_01",
+          "phys": "highFrequencyFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "highFrequencyFlickerReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_04_01_00",
+              "phys": "frequencySetting",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photographyOthers": {
+        "id": "ID-NC-VF0512_WID0011_05",
+        "phys": "photographyOthers",
+        "releaseMode": {
+          "id": "ID-NC-VF0512_WID0011_05_00",
+          "phys": "releaseMode",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "longExposureNoiseReduction": {
+          "id": "ID-NC-VF0512_WID0011_05_01",
+          "phys": "longExposureNoiseReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "preReleaseCapture": {
+          "id": "ID-NC-VF0512_WID0011_05_02",
+          "phys": "preReleaseCapture",
+          "checked": false,
+          "disabled": true,
+          "preReleaseCaptureSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_00",
+              "phys": "preRecordingTime",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_01",
+              "phys": "recordingTimeAfterRelease",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      }
+    }
   },
-  "exif": {
-    "model": "NIKON Z6_3",
-    "dateTimeOriginal": "1781978058000",
-    "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focalLength": "43mm",
-    "whiteBalance": [
-      "16",
-      null,
-      null,
-      null
-    ],
-    "portraitImpressionBalance": [
-      "1",
-      "0.0",
-      "0.0"
-    ],
-    "skinSoftening": "0",
-    "activeDLighting": "0",
-    "shootingMode": "M",
-    "shutterSpeed": "1/250",
-    "aperture": "f/8",
-    "exposureBiasValue": "0.0",
-    "iso": [
-      "160",
-      "0",
-      null,
-      null,
-      null,
-      null
-    ],
-    "meteringMode": "2",
-    "focusMode": "AF-C",
-    "afAreaMode": [
-      "c4",
-      null,
-      null
-    ],
-    "subjectDetection": "3",
-    "afCPrioritySelection": "1",
-    "afSPrioritySelection": "2"
+  "creator": {
+    "creator": [
+      {
+        "id": "01M8DBSYVP7BKZ5PRYPRNW2C7A",
+        "name": "Lou Jasmine",
+        "position": "Fotografa e regista",
+        "profile": "Lou Jasmine è una fotografa e regista con sede a Londra il cui lavoro affonda le radici nella gioia, nella connessione umana e nella bellezza della vita di tutti i giorni. Spaziando tra ritrattistica, campagne commerciali e progetti documentaristici, è attratta dai momenti che permettono alle persone di rivelarsi in modo naturale. Il suo lavoro l'ha portata in tutto il Regno Unito e a livello internazionale, dalle campagne globali ai progetti incentrati sulla comunità, e la sua lista di clienti include Nando’s, Dr. Martens, Google, The Sunday Times Style e Arsenal FC.\n\nLou condivide anche le sue conoscenze tecniche e la sua intuizione creativa attraverso conferenze e workshop, spinta dall'amore di aiutare gli altri a sviluppare nuove competenze e sicurezza creativa. Le sue opere sono state esposte anche alla National Portrait Gallery nell'ambito del Taylor Wessing Photographic Portrait Prize.",
+        "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/b8/b8adbdd7cd2184bac64d1eb5afa424bac672f556455cb80d608ff41da3a775e4.png"
+      }
+    ]
   },
-  "cameraRecipeSettings": {
-    "pictureControl": 1
+  "previous_recipe": {
+    "id": "01M79TVGR37MAX3Y8K2T46F8N9"
   },
-  "camera": "NIKON Z6_3",
-  "lens": "NIKKOR Z 24-70mm f/2.8 S",
-  "publicSetting": 1,
-  "tags": [],
-  "thumbnail": "img/80/803926d92ad35ec35d0b98f7e950ed4bc7b19d56139d9e7761dc991878987c3a.jpg"
+  "next_recipe": {
+    "id": "01M79TVGKAGMV2TWCRWYVVJYXB"
+  }
 }

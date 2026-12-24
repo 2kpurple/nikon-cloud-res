@@ -1,79 +1,522 @@
 {
-  "id": "01KBXWJNGN92HA2SJJB3F97PMX",
-  "name": "VINTAGE FILM by Ludwig Favre",
-  "bookId": "01HXE535KPW07SK75SZT0B5GJP",
-  "bookName": "이미징 레시피",
-  "creatorName": "Nikon",
-  "createdBy": 2,
-  "created": "2025-12-08T02:27:47+00:00",
-  "updated": "2025-12-10T00:38:26+00:00",
-  "publicDate": "2025-12-10T00:38:26+00:00",
-  "recipeMemo": "",
-  "recipeOutline": "",
-  "recipeDetail": "제작자의 설명\n이 사진 프리셋 레시피는 클래식 필름 사진의 시대를 초월한 느낌에서 영감을 받아 따뜻하고 향수를 불러일으키는 빈티지 효과를 이미지에 더합니다. 풍부한 황금빛 톤과 부드러운 하이라이트는 햇살 가득한 추억의 감성을 불러일으키고, 미묘한 그레인과 부드러운 대비는 과거의 아날로그 카메라를 연상시키는 복고풍의 매력을 선사합니다. 빨강, 노랑, 갈색이 두드러지게 보이도록 세심하게 조절되어 꿈결 같으면서도 진정성 있는 매력적인 분위기를 연출합니다. 인물 사진, 풍경 또는 일상의 순간에 완벽하게 어울리는 이 프리셋은 디지털 사진을 지나간 시대의 정신을 담은 인상적인 스냅 사진으로 바꿔줍니다. 영화 같은 분위기를 연출하거나 작업에 따뜻함과 향수를 더하고 싶을 때 이 효과는 이미지를 과거로 돌려 시간을 초월한 빈티지 필름 고유의 개성과 깊이를 선사합니다. 현대적인 느낌의 창의적이고 복고풍에서 영감을 받은 분위기를 찾는 모든 사람에게 이상적인 이 레시피는 모든 사진을 소중한 추억처럼 느껴지게 합니다.",
-  "cameraRecipeName": "",
-  "pictureControlName": "VINTAGE_FILM_Ludwig",
-  "pictureControl": {
-    "settingName": "VINTAGE_FILM_Ludwig",
-    "baseName": "FLEXIBLE COLOR",
-    "quickSharp": "-",
-    "sharpening": "+2.25",
-    "middleRangeSharp": "+1.00",
-    "clarity": "+0.75",
-    "contrast": "-16",
-    "saturation": "+12",
-    "highlight": "+56",
-    "shadow": "-23",
-    "whiteLevel": "+45",
-    "blackLevel": "+6"
+  "recipe": {
+    "created": "2025-12-08T02:27:47+00:00",
+    "public_date": "2025-12-10T00:38:26+00:00",
+    "bookName": "이미징 레시피",
+    "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/16/1652a0ed96cd222e1ed6a1608f42b33121ad54684ee4474ae86c6fbb2add7564.jpg",
+    "name": "VINTAGE FILM by Ludwig Favre",
+    "camera": "NIKON Z6_3",
+    "lens": "NIKKOR Z 24-70mm f/2.8 S",
+    "focal_length": "70mm",
+    "id": "01KBXWJNGN92HA2SJJB3F97PMX",
+    "recipe_outline": "",
+    "recipe_detail": "제작자의 설명\n이 사진 프리셋 레시피는 클래식 필름 사진의 시대를 초월한 느낌에서 영감을 받아 따뜻하고 향수를 불러일으키는 빈티지 효과를 이미지에 더합니다. 풍부한 황금빛 톤과 부드러운 하이라이트는 햇살 가득한 추억의 감성을 불러일으키고, 미묘한 그레인과 부드러운 대비는 과거의 아날로그 카메라를 연상시키는 복고풍의 매력을 선사합니다. 빨강, 노랑, 갈색이 두드러지게 보이도록 세심하게 조절되어 꿈결 같으면서도 진정성 있는 매력적인 분위기를 연출합니다. 인물 사진, 풍경 또는 일상의 순간에 완벽하게 어울리는 이 프리셋은 디지털 사진을 지나간 시대의 정신을 담은 인상적인 스냅 사진으로 바꿔줍니다. 영화 같은 분위기를 연출하거나 작업에 따뜻함과 향수를 더하고 싶을 때 이 효과는 이미지를 과거로 돌려 시간을 초월한 빈티지 필름 고유의 개성과 깊이를 선사합니다. 현대적인 느낌의 창의적이고 복고풍에서 영감을 받은 분위기를 찾는 모든 사람에게 이상적인 이 레시피는 모든 사진을 소중한 추억처럼 느껴지게 합니다.",
+    "cameraRecipeName": "",
+    "image_composition_settings": {
+      "picture_controll_information": {
+        "checked": true,
+        "disabled": false,
+        "pictureControlName": "VINTAGE_FILM_Ludwig",
+        "settingName": "VINTAGE_FILM_Ludwig",
+        "baseName": "FLEXIBLE COLOR",
+        "fc_picture_controll_settings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_01",
+            "phys": "quickSharp",
+            "param": "-",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_02",
+            "phys": "sharpening",
+            "param": "+2.25",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_03",
+            "phys": "middleRangeSharp",
+            "param": "+1.00",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_04",
+            "phys": "clarity",
+            "param": "+0.75",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_05",
+            "phys": "contrast",
+            "param": "-16",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_06",
+            "phys": "highlight",
+            "param": "+56",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_07",
+            "phys": "shadow",
+            "param": "-23",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_08",
+            "phys": "whiteLevel",
+            "param": "+45",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_09",
+            "phys": "blackLevel",
+            "param": "+6",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_00_10",
+            "phys": "saturation",
+            "param": "+12",
+            "value": ""
+          }
+        ]
+      },
+      "whiteBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_01",
+        "phys": "whiteBalance",
+        "param": "",
+        "value": "2",
+        "checked": false,
+        "disabled": true,
+        "whiteBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_00",
+            "phys": "fineAdjustmentAmount(A-B)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_01",
+            "phys": "fineAdjustmentAmount(G-M)",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_01_02",
+            "phys": "colorTemperature",
+            "param": "---",
+            "value": ""
+          }
+        ]
+      },
+      "portraitImpressionBalance": {
+        "id": "ID-NC-VF0512_WID0010_00_02",
+        "phys": "portraitImpressionBalance",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true,
+        "portraitImpressionBalanceSettings": [
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_00",
+            "phys": "hueSettings",
+            "param": "---",
+            "value": ""
+          },
+          {
+            "id": "ID-NC-VF0512_WID0010_00_02_01",
+            "phys": "brightnessAdjustment",
+            "param": "---",
+            "value": ""
+          }
+        ]
+      },
+      "skinSoftening": {
+        "id": "ID-NC-VF0512_WID0010_00_03",
+        "phys": "skinSoftening",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true
+      },
+      "vignetteControl": {
+        "id": "ID-NC-VF0512_WID0010_00_04",
+        "phys": "vignetteControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "highIsoNoiseReduction": {
+        "id": "ID-NC-VF0512_WID0010_00_05",
+        "phys": "highIsoNoiseReduction",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "activeDLighting": {
+        "id": "ID-NC-VF0512_WID0010_00_06",
+        "phys": "activeDLighting",
+        "param": "",
+        "value": "0",
+        "checked": false,
+        "disabled": true
+      },
+      "diffractionCompensation": {
+        "id": "ID-NC-VF0512_WID0010_00_07",
+        "phys": "diffractionCompensation",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      },
+      "autoDistortionControl": {
+        "id": "ID-NC-VF0512_WID0010_00_08",
+        "phys": "autoDistortionControl",
+        "param": "",
+        "value": "---",
+        "checked": false,
+        "disabled": true
+      }
+    },
+    "shooting_settings": {
+      "exposure": {
+        "id": "ID-NC-VF0512_WID0011_00",
+        "phys": "exposure",
+        "shootingMode": {
+          "id": "ID-NC-VF0512_WID0011_00_00",
+          "phys": "shootingMode",
+          "param": "",
+          "value": "A",
+          "checked": false,
+          "disabled": true
+        },
+        "shutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_01",
+          "phys": "shutterSpeed",
+          "param": "1/640",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "extendedShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_00_02",
+          "phys": "extendedShutterSpeed",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "aperture": {
+          "id": "ID-NC-VF0512_WID0011_00_03",
+          "phys": "aperture",
+          "param": "f/8",
+          "value": "",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureBiasValue": {
+          "id": "ID-NC-VF0512_WID0011_00_04",
+          "phys": "exposureBiasValue",
+          "param": "0.0",
+          "value": "EV",
+          "checked": false,
+          "disabled": true
+        },
+        "iso": {
+          "id": "ID-NC-VF0512_WID0011_00_05",
+          "phys": "iso",
+          "checked": false,
+          "disabled": true,
+          "isoSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_00",
+              "phys": "isoSensitivity",
+              "param": "100",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_01",
+              "phys": "sensitivityAutomaticControl",
+              "param": "",
+              "value": "1"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_02",
+              "phys": "controlUpperLimitSensitivity",
+              "param": "---",
+              "value": ""
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_03",
+              "phys": "lowSpeedLimitSetting",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_00_05_05",
+              "phys": "maxSensitivityControlOnFlash",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photometryAndLightControl": {
+        "id": "ID-NC-VF0512_WID0011_01",
+        "phys": "photometryAndLightControl",
+        "meteringMode": {
+          "id": "ID-NC-VF0512_WID0011_01_00",
+          "phys": "meteringMode",
+          "param": "",
+          "value": "3",
+          "checked": false,
+          "disabled": true
+        },
+        "matrixMeteringFaceDetection": {
+          "id": "ID-NC-VF0512_WID0011_01_01",
+          "phys": "matrixMeteringFaceDetection",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "centerWeightedArea": {
+          "id": "ID-NC-VF0512_WID0011_01_02",
+          "phys": "centerWeightedArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "flashSyncSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_03",
+          "phys": "flashSyncSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "flashShutterSpeed": {
+          "id": "ID-NC-VF0512_WID0011_01_04",
+          "phys": "flashShutterSpeed",
+          "param": "---",
+          "value": "s",
+          "checked": false,
+          "disabled": true
+        },
+        "exposureCompForFlash": {
+          "id": "ID-NC-VF0512_WID0011_01_05",
+          "phys": "exposureCompForFlash",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "autoFlashIsoSensitivityControl": {
+          "id": "ID-NC-VF0512_WID0011_01_06",
+          "phys": "autoFlashIsoSensitivityControl",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "af": {
+        "id": "ID-NC-VF0512_WID0011_02",
+        "phys": "af",
+        "focusMode": {
+          "id": "ID-NC-VF0512_WID0011_02_00",
+          "phys": "focusMode",
+          "param": "",
+          "value": "AF-S",
+          "checked": false,
+          "disabled": true
+        },
+        "afAreaMode": {
+          "id": "ID-NC-VF0512_WID0011_02_01",
+          "phys": "afAreaMode",
+          "param": "",
+          "value": "c1",
+          "checked": false,
+          "disabled": true,
+          "afAreaModeSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_01_01",
+              "phys": "3D-Tracking",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "subjectDetection": {
+          "id": "ID-NC-VF0512_WID0011_02_02",
+          "phys": "subjectDetection",
+          "param": "",
+          "value": "1",
+          "checked": false,
+          "disabled": true
+        },
+        "afCPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_03",
+          "phys": "afCPrioritySelection",
+          "param": "",
+          "value": "1",
+          "checked": false,
+          "disabled": true
+        },
+        "afSPrioritySelection": {
+          "id": "ID-NC-VF0512_WID0011_02_04",
+          "phys": "afSPrioritySelection",
+          "param": "",
+          "value": "2",
+          "checked": false,
+          "disabled": true
+        },
+        "mfSubjectDetectionArea": {
+          "id": "ID-NC-VF0512_WID0011_02_05",
+          "phys": "mfSubjectDetectionArea",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "focusTrackingWithLockOn": {
+          "id": "ID-NC-VF0512_WID0011_02_06",
+          "phys": "focusTrackingWithLockOn",
+          "checked": false,
+          "disabled": true,
+          "focusTrackingWithLockOnSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_00",
+              "phys": "reactionToCrossing",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_02_06_01",
+              "phys": "movementOfTheSubject",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      },
+      "antiVibration": {
+        "id": "ID-NC-VF0512_WID0011_03",
+        "phys": "antiVibration",
+        "vibrationReduction": {
+          "id": "ID-NC-VF0512_WID0011_03_00",
+          "phys": "vibrationReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "vibrationReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_03_00_00",
+              "phys": "compositionPriority",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        },
+        "linkVrToFocusPoint": {
+          "id": "ID-NC-VF0512_WID0011_03_01",
+          "phys": "linkVrToFocusPoint",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        }
+      },
+      "flicker": {
+        "id": "ID-NC-VF0512_WID0011_04",
+        "phys": "flicker",
+        "photoFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_00",
+          "phys": "photoFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "highFrequencyFlickerReduction": {
+          "id": "ID-NC-VF0512_WID0011_04_01",
+          "phys": "highFrequencyFlickerReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true,
+          "highFrequencyFlickerReductionSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_04_01_00",
+              "phys": "frequencySetting",
+              "param": "---",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "photographyOthers": {
+        "id": "ID-NC-VF0512_WID0011_05",
+        "phys": "photographyOthers",
+        "releaseMode": {
+          "id": "ID-NC-VF0512_WID0011_05_00",
+          "phys": "releaseMode",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "longExposureNoiseReduction": {
+          "id": "ID-NC-VF0512_WID0011_05_01",
+          "phys": "longExposureNoiseReduction",
+          "param": "",
+          "value": "---",
+          "checked": false,
+          "disabled": true
+        },
+        "preReleaseCapture": {
+          "id": "ID-NC-VF0512_WID0011_05_02",
+          "phys": "preReleaseCapture",
+          "checked": false,
+          "disabled": true,
+          "preReleaseCaptureSettings": [
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_00",
+              "phys": "preRecordingTime",
+              "param": "",
+              "value": "---"
+            },
+            {
+              "id": "ID-NC-VF0512_WID0011_05_02_01",
+              "phys": "recordingTimeAfterRelease",
+              "param": "",
+              "value": "---"
+            }
+          ]
+        }
+      }
+    }
   },
-  "exif": {
-    "model": "NIKON Z6_3",
-    "dateTimeOriginal": "1751551993000",
-    "lensModel": "NIKKOR Z 24-70mm f/2.8 S",
-    "focalLength": "70mm",
-    "whiteBalance": [
-      "2",
-      null,
-      null,
-      null
-    ],
-    "portraitImpressionBalance": [
-      "0",
-      null,
-      null
-    ],
-    "skinSoftening": "0",
-    "activeDLighting": "0",
-    "shootingMode": "A",
-    "shutterSpeed": "1/640",
-    "aperture": "f/8",
-    "exposureBiasValue": "0.0",
-    "iso": [
-      "100",
-      "1",
-      null,
-      null,
-      null,
-      null
-    ],
-    "meteringMode": "3",
-    "focusMode": "AF-S",
-    "afAreaMode": [
-      "c1",
-      null,
-      null
-    ],
-    "subjectDetection": "1",
-    "afCPrioritySelection": "1",
-    "afSPrioritySelection": "2"
+  "creator": {
+    "creator": [
+      {
+        "id": "01M4WC1RDCMVFGAC702C12435W",
+        "name": "Ludwig Favre",
+        "position": "사진작가",
+        "profile": "Ludwig Favre는 따뜻한 색감과 빈티지 필름의 향수를 불러일으키는 생동감 있고 영화 같은 이미지로 유명한 프랑스 사진작가입니다. 그는 자신의 작업을 통해 시적인 순간을 포착하고 일상적인 장면을 시간을 초월한 감성적인 구도로 바꾸어 사람들을 복고풍의 매력이 넘치는 세계로 초대합니다.",
+        "thumbnail": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/ff/ff89674cd765fcac4af28e62b3eccb610dbe15a9df716c2627b0d36b17db9819.png"
+      }
+    ]
   },
-  "cameraRecipeSettings": {
-    "pictureControl": 1
+  "previous_recipe": {
+    "id": "01KBXWJNPWMK4AMZ9H85QR978E"
   },
-  "camera": "NIKON Z6_3",
-  "lens": "NIKKOR Z 24-70mm f/2.8 S",
-  "publicSetting": 1,
-  "tags": [],
-  "thumbnail": "img/16/1652a0ed96cd222e1ed6a1608f42b33121ad54684ee4474ae86c6fbb2add7564.jpg"
+  "next_recipe": {
+    "id": "01KBXWJN7KKF2S64WMYK7DAWR2"
+  }
 }
