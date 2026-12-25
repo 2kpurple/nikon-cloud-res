@@ -31,7 +31,7 @@ assets/
   details/{站点}/{语言}/{方案id}.json # 方案详情(国际站结构:参数/文案/创作者/上一个下一个)
   recipes.json                       # 方案映射表(共用参数 + 各站点各语言的 id)
   img/<hash前2位>/<sha256>.<ext>     # 图片本体(内容哈希命名)
-  img/manifest.json                  # 图片下载清单(增量用)
+  img/manifest.json                  # 图片下载清单(增量用,含 sha256 与像素宽高)
 ```
 
 语言代码:`zh`(简中)、`zh_tw`(繁中)、`en`、`ja`、`ko`、`de`、`fr`、`es`、`it`、`nl`、`tr`、`ru`。站点:`cn`(中国站)、`intl`(国际站)。
@@ -72,6 +72,8 @@ assets/
       "name": "色彩方案名称",
       "id": "方案 id",
       "cover": "https://cdn.jsdelivr.net/gh/2kpurple/nikon-cloud-res@main/assets/img/ab/c3ab….jpg",
+      "coverWidth": 1620,
+      "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=xxx",
       "publicDate": "2026-10-14T09:54:49+08:00",
       "isNew": true
@@ -79,6 +81,8 @@ assets/
   ]
 }
 ```
+
+- `coverWidth` / `coverHeight`:封面图片实际显示像素宽高(整型,JPEG 已按 EXIF Orientation 5–8 对调),供客户端首帧占位锁高;`cover` 为 `null` 或 `NIKON_SKIP_IMAGES=1` 时为 `null`。个别方案在不同站点裁切尺寸不同(如中国站与国际站),因此仅放在 `book_{站点}_{语言}.json`,不写入跨站归并的 `recipes.json`。
 
 方案详情(顶层对象,**两站统一用国际站接口的结构**):
 
@@ -190,6 +194,6 @@ NIKON_SKIP_IMAGES=1 node scrape-creators.js   # 仅数据(图片字段输出 nul
 
 ## 自动更新
 
-通过 GitHub Actions 每天 18:00(北京时间)自动运行爬虫。任一文件有变化时,自动提交并创建 Release(附件仅含创摄者/书单汇总 JSON,详情快照与图片走 `@main` 分支);输出含 U+FFFD 乱码、图片下载失败或出现悬空图片引用时直接失败,防止脏数据入库。
+通过 GitHub Actions 每天 18:00(北京时间)自动运行爬虫。任一文件有变化时,自动提交并创建 Release(附件仅含创摄者/书单汇总 JSON,详情快照与图片走 `@main` 分支);输出含 U+FFFD 乱码、图片下载失败、出现悬空图片引用或书单非空封面缺失正整数宽高时直接失败,防止脏数据入库。
 
 也可在 GitHub → Actions → **Update Creators Data** → **Run workflow** 手动触发。

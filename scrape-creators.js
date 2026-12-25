@@ -19,11 +19,11 @@
  *
  * 输出: assets/
  *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片网址)
- *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本库图片网址)
+ *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本库图片网址,含 coverWidth/coverHeight)
  *   details/{站点}/{语言}/{id}.json    方案详情(图片 URL 已重写为本库图片网址)
  *   recipes.json                       方案映射表(一个方案一条:共用参数 + 各站点各语言的 id)
  *   img/<hash前2位>/<sha256>.<ext>     图片本体
- *   img/manifest.json                  下载清单(源对象 -> hash),支持增量跳过
+ *   img/manifest.json                  下载清单(源对象 -> hash/尺寸),支持增量跳过
  *
  * 环境变量: NIKON_SKIP_IMAGES=1 跳过图片下载(图片字段输出 null),用于无图网络下验证数据逻辑
  *
@@ -124,10 +124,113 @@ async function pooledMap(items, limit, fn) {
   return results;
 }
 
+// --- 二进制图片头尺寸解析(零依赖):JPEG(含 EXIF 方向对调)/ PNG / WebP ---
+function isPositiveInt(n) {
+  return Number.isInteger(n) && n > 0;
+}
+
+function readExifOrientation(buf, start, end) {
+  if (start + 14 > end) return null;
+  if (buf.toString('ascii', start, start + 6) !== 'Exif\0\0') return null;
+  const tiff = start + 6;
+  const byteOrder = buf.toString('ascii', tiff, tiff + 2);
+  if (byteOrder !== 'II' && byteOrder !== 'MM') return null;
+  const le = byteOrder === 'II';
+  const read16 = (off) => (le ? buf.readUInt16LE(off) : buf.readUInt16BE(off));
+  const read32 = (off) => (le ? buf.readUInt32LE(off) : buf.readUInt32BE(off));
+  if (read16(tiff + 2) !== 0x002a) return null;
+  const ifd0 = tiff + read32(tiff + 4);
+  if (ifd0 < tiff || ifd0 + 2 > end) return null;
+  const count = read16(ifd0);
+  for (let i = 0; i < count; i++) {
+    const entry = ifd0 + 2 + i * 12;
+    if (entry + 12 > end) break;
+    if (read16(entry) === 0x0112) {
+      const type = read16(entry + 2);
+      const valueCount = read32(entry + 4);
+      if (type === 3 && valueCount >= 1) return read16(entry + 8);
+      return null;
+    }
+  }
+  return null;
+}
+
+function parseJpegSize(buf) {
+  let offset = 2;
+  let width = null;
+  let height = null;
+  let orientation = null;
+  while (offset < buf.length) {
+    if (buf[offset] !== 0xff) return null;
+    while (offset < buf.length && buf[offset] === 0xff) offset++;
+    if (offset >= buf.length) break;
+    const marker = buf[offset++];
+    if (marker === 0xd9 || marker === 0xda) break; // EOI / SOS
+    if (marker === 0x00 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd8)) continue;
+    if (offset + 2 > buf.length) break;
+    const len = buf.readUInt16BE(offset);
+    if (len < 2 || offset + len > buf.length) break;
+    const segStart = offset + 2;
+    const segEnd = offset + len;
+    if (marker === 0xe1 && orientation === null) {
+      orientation = readExifOrientation(buf, segStart, segEnd);
+    } else if ((marker === 0xc0 || marker === 0xc1 || marker === 0xc2) && width === null && len >= 7) {
+      height = buf.readUInt16BE(segStart + 1);
+      width = buf.readUInt16BE(segStart + 3);
+    }
+    if (width !== null && height !== null && orientation !== null) break;
+    offset = segEnd;
+  }
+  if (!isPositiveInt(width) || !isPositiveInt(height)) return null;
+  return orientation >= 5 && orientation <= 8 ? { width: height, height: width } : { width, height };
+}
+
+function parseWebpSize(buf) {
+  if (buf.length < 16) return null;
+  const chunk = buf.toString('ascii', 12, 16);
+  let width = null;
+  let height = null;
+  if (chunk === 'VP8 ' && buf.length >= 30) {
+    // 关键帧标志位为 0,起始码 9d 01 2a
+    if ((buf[20] & 0x01) !== 0 || buf[23] !== 0x9d || buf[24] !== 0x01 || buf[25] !== 0x2a) return null;
+    width = buf.readUInt16LE(26) & 0x3fff;
+    height = buf.readUInt16LE(28) & 0x3fff;
+  } else if (chunk === 'VP8L' && buf.length >= 25) {
+    if (buf[20] !== 0x2f) return null;
+    const bits = buf.readUInt32LE(21);
+    width = (bits & 0x3fff) + 1;
+    height = ((bits >>> 14) & 0x3fff) + 1;
+  } else if (chunk === 'VP8X' && buf.length >= 30) {
+    width = 1 + buf.readUIntLE(24, 3);
+    height = 1 + buf.readUIntLE(27, 3);
+  }
+  return isPositiveInt(width) && isPositiveInt(height) ? { width, height } : null;
+}
+
+function parseImageSize(buf) {
+  if (!Buffer.isBuffer(buf) || buf.length < 12) return null;
+  if (buf[0] === 0xff && buf[1] === 0xd8) return parseJpegSize(buf);
+  if (
+    buf.length >= 24 &&
+    buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4e && buf[3] === 0x47 &&
+    buf[4] === 0x0d && buf[5] === 0x0a && buf[6] === 0x1a && buf[7] === 0x0a &&
+    buf.toString('ascii', 12, 16) === 'IHDR'
+  ) {
+    const width = buf.readUInt32BE(16);
+    const height = buf.readUInt32BE(20);
+    return isPositiveInt(width) && isPositiveInt(height) ? { width, height } : null;
+  }
+  if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+    return parseWebpSize(buf);
+  }
+  return null;
+}
+
 // --- 图片库:内容哈希存储 + manifest 增量 ---
 const imageStore = {
-  manifest: new Map(), // 源对象key(host+path) -> { hash, ext, bytes } | { skipped: 'oversize' }
+  manifest: new Map(), // 源对象key(host+path) -> { hash, ext, bytes, width, height } | { skipped: 'oversize', bytes }
   knownHashes: new Set(), // 已落盘的内容 hash(O(1) 去重判断;Map.values() 是迭代器,不能直接 some)
+  dimsByHash: new Map(), // hash -> { width, height },避免同图重复读文件头
   newCount: 0,
   skipCount: 0,
   hitCount: 0,
@@ -142,6 +245,9 @@ const imageStore = {
     }
     for (const v of this.manifest.values()) {
       if (v.hash && !this.knownHashes.has(v.hash)) { this.knownHashes.add(v.hash); this.totalBytes += v.bytes; }
+      if (!SKIP_IMAGES && v.hash && this.fileExists(v)) {
+        this.ensureDimensions(v);
+      }
     }
   },
 
@@ -166,6 +272,39 @@ const imageStore = {
     return ref && fs.existsSync(path.join(ASSETS_DIR, ref));
   },
 
+  hasValidDimensions(entry) {
+    return !!(entry && isPositiveInt(entry.width) && isPositiveInt(entry.height));
+  },
+
+  ensureDimensions(entry) {
+    if (!entry || !entry.hash) return null;
+    if (this.hasValidDimensions(entry)) {
+      const dims = { width: entry.width, height: entry.height };
+      this.dimsByHash.set(entry.hash, dims);
+      return dims;
+    }
+    let dims = this.dimsByHash.get(entry.hash);
+    if (!dims) {
+      const ref = this.ref(entry);
+      if (!ref) return null;
+      const file = path.join(ASSETS_DIR, ref);
+      if (!fs.existsSync(file)) return null;
+      dims = parseImageSize(fs.readFileSync(file));
+      if (!dims) throw new Error(`无法解析图片尺寸: ${ref}`);
+      this.dimsByHash.set(entry.hash, dims);
+    }
+    entry.width = dims.width;
+    entry.height = dims.height;
+    return dims;
+  },
+
+  dimensionsForUrl(url) {
+    if (!url || SKIP_IMAGES) return null;
+    const entry = this.manifest.get(this.key(url));
+    if (!entry || entry.skipped) return null;
+    return this.hasValidDimensions(entry) ? { width: entry.width, height: entry.height } : null;
+  },
+
   extOf(contentType, url) {
     if (contentType === 'image/jpeg') return '.jpg';
     if (contentType === 'image/png') return '.png';
@@ -179,6 +318,7 @@ const imageStore = {
     const key = this.key(url);
     const cached = this.manifest.get(key);
     if (cached && (cached.skipped || this.fileExists(cached))) {
+      if (!cached.skipped) this.ensureDimensions(cached);
       this.hitCount++;
       return cached.skipped ? null : cached;
     }
@@ -202,8 +342,13 @@ const imageStore = {
     }
 
     const hash = crypto.createHash('sha256').update(res.buf).digest('hex');
+    const dims = this.dimsByHash.get(hash) || parseImageSize(res.buf);
+    if (!dims) {
+      throw new Error(`无法解析图片尺寸: ${this.key(url)}`);
+    }
     const ext = this.extOf(res.contentType, url);
-    const entry = { hash, ext, bytes: res.buf.length };
+    const entry = { hash, ext, bytes: res.buf.length, width: dims.width, height: dims.height };
+    this.dimsByHash.set(hash, dims);
 
     if (!this.knownHashes.has(hash)) {
       if (this.totalBytes + res.buf.length > MAX_TOTAL_IMAGE_BYTES) {
@@ -364,14 +509,21 @@ async function scrapeSiteLang(site, lang, langCode) {
     bookId: book.id,
     label: book.label || null,
     isNew: !!book.is_new,
-    recipes: release.recipe.map((r) => ({
-      name: r.name || '',
-      id: r.id,
-      cover: urlMap.get(r.img && r.img.url) || null,
-      detailUrl: `/recipe/release/detail/?id=${r.id}`,
-      publicDate: r.public_date || null,
-      isNew: !!r.is_new,
-    })),
+    recipes: release.recipe.map((r) => {
+      const coverUrl = r.img && r.img.url;
+      const cover = (coverUrl && urlMap.get(coverUrl)) || null;
+      const dims = cover ? imageStore.dimensionsForUrl(coverUrl) : null;
+      return {
+        name: r.name || '',
+        id: r.id,
+        cover,
+        coverWidth: dims ? dims.width : null,
+        coverHeight: dims ? dims.height : null,
+        detailUrl: `/recipe/release/detail/?id=${r.id}`,
+        publicDate: r.public_date || null,
+        isNew: !!r.is_new,
+      };
+    }),
   };
   fs.writeFileSync(path.join(ASSETS_DIR, `book_${site.key}_${lang}.json`), JSON.stringify(bookOut, null, 2) + '\n', 'utf-8');
 
@@ -441,6 +593,27 @@ function validateRefs() {
   return missing;
 }
 
+// --- 终检:所有书单非空封面必须具备正整数宽高 ---
+function validateBookCoverDimensions() {
+  const invalid = [];
+  const bookFiles = fs.readdirSync(ASSETS_DIR).filter((f) => /^book_.*\.json$/.test(f)).sort();
+  for (const file of bookFiles) {
+    const book = JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, file), 'utf8'));
+    if (!Array.isArray(book.recipes)) {
+      invalid.push(`${file}: 缺少 recipes 数组`);
+      continue;
+    }
+    for (const r of book.recipes) {
+      if (r.cover != null && r.cover !== '') {
+        if (!isPositiveInt(r.coverWidth) || !isPositiveInt(r.coverHeight)) {
+          invalid.push(`${file} -> ${r.id} (${r.name}): coverWidth=${r.coverWidth}, coverHeight=${r.coverHeight}`);
+        }
+      }
+    }
+  }
+  return invalid;
+}
+
 async function main() {
   imageStore.load();
 
@@ -476,6 +649,14 @@ async function main() {
       process.exit(1);
     }
     console.log('  引用校验: 全部 img/ 引用均存在 ✓');
+
+    const badDims = validateBookCoverDimensions();
+    if (badDims.length) {
+      console.error(`\n校验失败: ${badDims.length} 条书单封面缺失合法宽高(前 20):`);
+      badDims.slice(0, 20).forEach((m) => console.error('  ', m));
+      process.exit(1);
+    }
+    console.log('  尺寸校验: 全部书单非空封面宽高均为正整数 ✓');
   }
 
   if (imageStore.failures.length && !SKIP_IMAGES) {
@@ -485,7 +666,17 @@ async function main() {
   console.log('\n全部站点处理完成');
 }
 
-main().catch((err) => {
-  console.error('ERROR:', err.message);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((err) => {
+    console.error('ERROR:', err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = {
+  CDN_BASE,
+  parseImageSize,
+  imageStore,
+  validateRefs,
+  validateBookCoverDimensions,
+};
