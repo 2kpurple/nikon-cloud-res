@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "CineBiasOffset",
+    "creator": "Nikon | RED"
   },
   "creator": {
     "creator": [

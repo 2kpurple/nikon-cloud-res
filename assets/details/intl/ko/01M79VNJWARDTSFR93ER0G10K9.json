@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "Satoyama",
+    "creator": "Hiroshi Kikumoto"
   },
   "creator": {
     "creator": [

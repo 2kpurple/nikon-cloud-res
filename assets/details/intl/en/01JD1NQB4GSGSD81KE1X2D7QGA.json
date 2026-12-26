@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "Primary Pop",
+    "creator": "Gilmar Smith"
   },
   "creator": {
     "creator": [

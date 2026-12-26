@@ -18,10 +18,10 @@
  * App 可直接下载,彻底脱离尼康域名。
  *
  * 输出: assets/
- *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片网址)
- *   book_{站点}_{语言}.json            书单(recipes[].cover -> 本库图片网址,含 coverWidth/coverHeight)
- *   details/{站点}/{语言}/{id}.json    方案详情(图片 URL 已重写为本库图片网址)
- *   recipes.json                       方案映射表(一个方案一条:共用参数 + 各站点各语言的 id)
+ *   creators_{站点}_{语言}.json        创摄者(avatar -> 本库图片网址, recipes[] 含 displayName)
+ *   book_{站点}_{语言}.json            书单(recipes[] 含 displayName/creator/cover/coverWidth/coverHeight)
+ *   details/{站点}/{语言}/{id}.json    方案详情(recipe 含 displayName/creator, 图片 URL 已重写为本库图片网址)
+ *   recipes.json                       方案映射表(一个方案一条:displayName/creator + 共用参数 + 各站点各语言的 id)
  *   img/<hash前2位>/<sha256>.<ext>     图片本体
  *   img/manifest.json                  下载清单(源对象 -> hash/尺寸),支持增量跳过
  *
@@ -425,6 +425,29 @@ function normalizeBio(s) {
   return (s || '').replace(/<br\/?>/gi, '\n').replace(/<[^>]+>/g, '') || null;
 }
 
+// 从尼康原始方案名（如 "Textured Documentary by MediaStorm"）提取不含 " by <Author>" 的展示名
+function extractDisplayName(rawName) {
+  const cleaned = (rawName || '').replace(/\s+/g, ' ').trim();
+  const match = cleaned.match(/^(.+)\s+by\s+(.+)$/i);
+  if (match) {
+    const title = match[1].trim();
+    const author = match[2].trim();
+    if (title && author) return title;
+  }
+  return cleaned;
+}
+
+// 权威创作者名称解析：优先详情/创摄者清单中的作者全名（保留各语言本地化名），缺省时回退 " by " 后缀或 "Nikon"
+function resolveCreatorName(detailCreatorName, fallbackCreatorName, rawName) {
+  const primary = (detailCreatorName || '').trim();
+  if (primary) return primary;
+  const secondary = (fallbackCreatorName || '').trim();
+  if (secondary) return secondary;
+  const match = (rawName || '').replace(/\s+/g, ' ').trim().match(/^(.+)\s+by\s+(.+)$/i);
+  if (match && match[2].trim()) return match[2].trim();
+  return 'Nikon';
+}
+
 function recipeIdFromPath(p) {
   const id = (p || '').split('/').filter(Boolean).pop() || '';
   if (!/^[A-Z0-9]+$/.test(id)) {
@@ -488,6 +511,7 @@ async function scrapeSiteLang(site, lang, langCode) {
   const urlMap = await imageStore.ensureAll([...avatarUrls, ...coverUrls, ...detailImgUrls]);
 
   // 输出创摄者
+  const creatorByRecipeId = new Map();
   const creatorsOut = creatorData.creators.map((c) => ({
     name: c.name || '',
     position: c.position || null,
@@ -495,7 +519,14 @@ async function scrapeSiteLang(site, lang, langCode) {
     avatar: urlMap.get(c.thumbnail) || null,
     recipes: (c.recipes || []).map((r) => {
       const id = recipeIdFromPath(r.path);
-      return { name: r.name || '', id, detailUrl: `/recipe/release/detail/?id=${id}` };
+      const rawName = r.name || '';
+      if (c.name && !creatorByRecipeId.has(id)) creatorByRecipeId.set(id, c.name);
+      return {
+        name: rawName,
+        displayName: extractDisplayName(rawName),
+        id,
+        detailUrl: `/recipe/release/detail/?id=${id}`,
+      };
     }),
   }));
   fs.writeFileSync(path.join(ASSETS_DIR, `creators_${site.key}_${lang}.json`), JSON.stringify(creatorsOut, null, 2) + '\n', 'utf-8');
@@ -503,6 +534,23 @@ async function scrapeSiteLang(site, lang, langCode) {
   if (alias) {
     fs.writeFileSync(path.join(ASSETS_DIR, alias), JSON.stringify(creatorsOut, null, 2) + '\n', 'utf-8');
   }
+
+  // 建立 id -> 权威创作者名映射（详情优先，创摄者清单兜底），并补全详情内的 displayName / creator
+  const detailCreatorById = new Map();
+  const enrichedDetails = details.map((d) => {
+    const rawName = d.recipe.name || '';
+    const detailCreatorName = d.creator?.creator?.[0]?.name || '';
+    const creatorName = resolveCreatorName(detailCreatorName, creatorByRecipeId.get(d.recipe.id), rawName);
+    detailCreatorById.set(d.recipe.id, creatorName);
+    return {
+      ...d,
+      recipe: {
+        ...d.recipe,
+        displayName: extractDisplayName(rawName),
+        creator: creatorName,
+      },
+    };
+  });
 
   // 输出书单
   const bookOut = {
@@ -513,8 +561,11 @@ async function scrapeSiteLang(site, lang, langCode) {
       const coverUrl = r.img && r.img.url;
       const cover = (coverUrl && urlMap.get(coverUrl)) || null;
       const dims = cover ? imageStore.dimensionsForUrl(coverUrl) : null;
+      const rawName = r.name || '';
       return {
-        name: r.name || '',
+        name: rawName,
+        displayName: extractDisplayName(rawName),
+        creator: resolveCreatorName(detailCreatorById.get(r.id), creatorByRecipeId.get(r.id), rawName),
         id: r.id,
         cover,
         coverWidth: dims ? dims.width : null,
@@ -530,13 +581,13 @@ async function scrapeSiteLang(site, lang, langCode) {
   // 输出详情(图片 URL 全部重写)
   const detailDir = path.join(ASSETS_DIR, 'details', site.key, lang);
   fs.mkdirSync(detailDir, { recursive: true });
-  for (const d of details) {
+  for (const d of enrichedDetails) {
     fs.writeFileSync(path.join(detailDir, `${d.recipe.id}.json`), JSON.stringify(rewriteImageUrls(d, urlMap), null, 2) + '\n', 'utf-8');
   }
 
   const recipes = creatorsOut.reduce((n, c) => n + c.recipes.length, 0);
-  console.log(`     创摄者 ${creatorsOut.length}/${recipes} 方案 | 书 "${bookOut.label}" ${bookOut.recipes.length} | 详情 ${details.length}`);
-  return { creators: creatorsOut.length, recipes, details: details.length, rawDetails: details };
+  console.log(`     创摄者 ${creatorsOut.length}/${recipes} 方案 | 书 "${bookOut.label}" ${bookOut.recipes.length} | 详情 ${enrichedDetails.length}`);
+  return { creators: creatorsOut.length, recipes, details: enrichedDetails.length, rawDetails: enrichedDetails };
 }
 
 // --- 方案映射表:同一方案在各站点/语言只有 id 不同,按名称归并成一条 ---
@@ -546,12 +597,16 @@ function buildRecipeMap(groups) {
   // 共用内容以国际站英文为准,所以排在最前
   const ordered = [...groups].sort((a, b) => (b.key === 'intl_en') - (a.key === 'intl_en'));
   for (const { key, details } of ordered) {
-    for (const { recipe: d } of details) {
+    for (const entry of details) {
+      const d = entry.recipe;
       const name = d.name.replace(/\s+/g, ' ').trim(); // 个别站点名称里有多余空格
       let r = byName.get(name);
       if (!r) {
+        const detailCreatorName = d.creator || entry.creator?.creator?.[0]?.name || '';
         r = {
           name,
+          displayName: extractDisplayName(name),
+          creator: resolveCreatorName(detailCreatorName, '', name),
           camera: d.camera,
           lens: d.lens,
           focal_length: d.focal_length,
@@ -614,6 +669,70 @@ function validateBookCoverDimensions() {
   return invalid;
 }
 
+// --- 终检:所有书单/详情/创摄者/映射表必须具备干净的 displayName 与非空 creator ---
+function validateRecipeMetadata() {
+  const invalid = [];
+  const hasNonEmptyString = (v) => typeof v === 'string' && v.trim().length > 0;
+  const hasBySuffix = (v) => /\s+by\s+\S/i.test(v || '');
+
+  const bookFiles = fs.readdirSync(ASSETS_DIR).filter((f) => /^book_.*\.json$/.test(f)).sort();
+  for (const file of bookFiles) {
+    const book = JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, file), 'utf8'));
+    for (const r of book.recipes || []) {
+      if (!hasNonEmptyString(r.displayName) || hasBySuffix(r.displayName)) {
+        invalid.push(`${file} -> ${r.id}: invalid displayName=${JSON.stringify(r.displayName)}`);
+      }
+      if (!hasNonEmptyString(r.creator)) {
+        invalid.push(`${file} -> ${r.id}: missing creator`);
+      }
+    }
+  }
+
+  const creatorFiles = fs.readdirSync(ASSETS_DIR).filter((f) => /^creators_.*\.json$/.test(f)).sort();
+  for (const file of creatorFiles) {
+    const creators = JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, file), 'utf8'));
+    for (const c of creators) {
+      for (const r of c.recipes || []) {
+        if (!hasNonEmptyString(r.displayName) || hasBySuffix(r.displayName)) {
+          invalid.push(`${file} -> ${r.id}: invalid displayName=${JSON.stringify(r.displayName)}`);
+        }
+      }
+    }
+  }
+
+  const detailsRoot = path.join(ASSETS_DIR, 'details');
+  if (fs.existsSync(detailsRoot)) {
+    const walkDetails = (p) => {
+      if (fs.statSync(p).isDirectory()) { fs.readdirSync(p).forEach((f) => walkDetails(path.join(p, f))); return; }
+      if (!p.endsWith('.json')) return;
+      const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+      const r = d.recipe || {};
+      if (!hasNonEmptyString(r.displayName) || hasBySuffix(r.displayName)) {
+        invalid.push(`${path.relative(ASSETS_DIR, p)}: invalid displayName=${JSON.stringify(r.displayName)}`);
+      }
+      if (!hasNonEmptyString(r.creator)) {
+        invalid.push(`${path.relative(ASSETS_DIR, p)}: missing creator`);
+      }
+    };
+    walkDetails(detailsRoot);
+  }
+
+  const recipesFile = path.join(ASSETS_DIR, 'recipes.json');
+  if (fs.existsSync(recipesFile)) {
+    const map = JSON.parse(fs.readFileSync(recipesFile, 'utf8'));
+    for (const r of map) {
+      if (!hasNonEmptyString(r.displayName) || hasBySuffix(r.displayName)) {
+        invalid.push(`recipes.json -> ${r.name}: invalid displayName=${JSON.stringify(r.displayName)}`);
+      }
+      if (!hasNonEmptyString(r.creator)) {
+        invalid.push(`recipes.json -> ${r.name}: missing creator`);
+      }
+    }
+  }
+
+  return invalid;
+}
+
 async function main() {
   imageStore.load();
 
@@ -659,6 +778,14 @@ async function main() {
     console.log('  尺寸校验: 全部书单非空封面宽高均为正整数 ✓');
   }
 
+  const badMeta = validateRecipeMetadata();
+  if (badMeta.length) {
+    console.error(`\n校验失败: ${badMeta.length} 条方案缺失合法 displayName/creator(前 20):`);
+    badMeta.slice(0, 20).forEach((m) => console.error('  ', m));
+    process.exit(1);
+  }
+  console.log('  元数据校验: 全部方案 displayName(无 by)与 creator 均完整 ✓');
+
   if (imageStore.failures.length && !SKIP_IMAGES) {
     console.error(`\n存在 ${imageStore.failures.length} 个图片下载失败,以失败退出`);
     process.exit(1);
@@ -676,7 +803,10 @@ if (require.main === module) {
 module.exports = {
   CDN_BASE,
   parseImageSize,
+  extractDisplayName,
+  resolveCreatorName,
   imageStore,
   validateRefs,
   validateBookCoverDimensions,
+  validateRecipeMetadata,
 };

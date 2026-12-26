@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "Golden Grid",
+    "creator": "Kyungjun Lee"
   },
   "creator": {
     "creator": [

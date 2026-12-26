@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "Café Cat",
+    "creator": "yomowasa"
   },
   "creator": {
     "creator": [

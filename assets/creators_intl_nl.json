@@ -7,6 +7,7 @@
     "recipes": [
       {
         "name": "Mellow Glow by Monamin",
+        "displayName": "Mellow Glow",
         "id": "01M79WFR2ADBJQV0AN4NYS3ZPG",
         "detailUrl": "/recipe/release/detail/?id=01M79WFR2ADBJQV0AN4NYS3ZPG"
       }
@@ -20,6 +21,7 @@
     "recipes": [
       {
         "name": "La Mer by Lou Jasmine",
+        "displayName": "La Mer",
         "id": "01M79WFQR8KCHZFY9P7WCPQDVT",
         "detailUrl": "/recipe/release/detail/?id=01M79WFQR8KCHZFY9P7WCPQDVT"
       }
@@ -33,6 +35,7 @@
     "recipes": [
       {
         "name": "Satoyama by Hiroshi Kikumoto",
+        "displayName": "Satoyama",
         "id": "01M79WFRECK89JHE7V0HG8G77E",
         "detailUrl": "/recipe/release/detail/?id=01M79WFRECK89JHE7V0HG8G77E"
       }
@@ -46,6 +49,7 @@
     "recipes": [
       {
         "name": "Blue Hour by Rafaelle",
+        "displayName": "Blue Hour",
         "id": "01M79WFQYBVEB3JFQZEJFPNEQH",
         "detailUrl": "/recipe/release/detail/?id=01M79WFQYBVEB3JFQZEJFPNEQH"
       }
@@ -59,6 +63,7 @@
     "recipes": [
       {
         "name": "Memory Reverie by hiromin",
+        "displayName": "Memory Reverie",
         "id": "01M79WFR6P7M2PZ9PAM695AJ19",
         "detailUrl": "/recipe/release/detail/?id=01M79WFR6P7M2PZ9PAM695AJ19"
       }
@@ -72,6 +77,7 @@
     "recipes": [
       {
         "name": "Yoin by asami",
+        "displayName": "Yoin",
         "id": "01M79WFRJE145PXA8571267N8T",
         "detailUrl": "/recipe/release/detail/?id=01M79WFRJE145PXA8571267N8T"
       }
@@ -85,11 +91,13 @@
     "recipes": [
       {
         "name": "Bluegrain by jyota tomonori",
+        "displayName": "Bluegrain",
         "id": "01KHT3D9R71Q9BA4DFM5CMYBAE",
         "detailUrl": "/recipe/release/detail/?id=01KHT3D9R71Q9BA4DFM5CMYBAE"
       },
       {
         "name": "Pure Pale by jyota tomonori",
+        "displayName": "Pure Pale",
         "id": "01M79WFRABJFCD76WA99YTEGWR",
         "detailUrl": "/recipe/release/detail/?id=01M79WFRABJFCD76WA99YTEGWR"
       }
@@ -103,6 +111,7 @@
     "recipes": [
       {
         "name": "Mate Film by Choi matae",
+        "displayName": "Mate Film",
         "id": "01M4SE713JTKJEW4H938KHQJNZ",
         "detailUrl": "/recipe/release/detail/?id=01M4SE713JTKJEW4H938KHQJNZ"
       }
@@ -116,6 +125,7 @@
     "recipes": [
       {
         "name": "Mid-Spring by Yinukhi",
+        "displayName": "Mid-Spring",
         "id": "01M4SE71AR4VCEW1X87M48EC18",
         "detailUrl": "/recipe/release/detail/?id=01M4SE71AR4VCEW1X87M48EC18"
       }
@@ -129,6 +139,7 @@
     "recipes": [
       {
         "name": "Vintage Touch by Amy Shore",
+        "displayName": "Vintage Touch",
         "id": "01KVCGHPDZ2EC68SKRA0NNJZBC",
         "detailUrl": "/recipe/release/detail/?id=01KVCGHPDZ2EC68SKRA0NNJZBC"
       }
@@ -142,6 +153,7 @@
     "recipes": [
       {
         "name": "Honey Tale by MASAYA",
+        "displayName": "Honey Tale",
         "id": "01KVCGHP44Q2M6TA5J2YBZ5VRE",
         "detailUrl": "/recipe/release/detail/?id=01KVCGHP44Q2M6TA5J2YBZ5VRE"
       }
@@ -155,11 +167,13 @@
     "recipes": [
       {
         "name": "QUIET by Nagisa Ichikawa",
+        "displayName": "QUIET",
         "id": "01KHT3D9CWJ9JVJEM9T2QSSPE9",
         "detailUrl": "/recipe/release/detail/?id=01KHT3D9CWJ9JVJEM9T2QSSPE9"
       },
       {
         "name": "MOSS by Nagisa Ichikawa",
+        "displayName": "MOSS",
         "id": "01KHT3D9K5XN8CZM40YVDDPCAF",
         "detailUrl": "/recipe/release/detail/?id=01KHT3D9K5XN8CZM40YVDDPCAF"
       }
@@ -173,6 +187,7 @@
     "recipes": [
       {
         "name": "Pink Watercolor by HYEYA",
+        "displayName": "Pink Watercolor",
         "id": "01KHT3D9X0XQRCY69R0M8Y8R21",
         "detailUrl": "/recipe/release/detail/?id=01KHT3D9X0XQRCY69R0M8Y8R21"
       }
@@ -186,6 +201,7 @@
     "recipes": [
       {
         "name": "Golden Grid by Kyungjun Lee",
+        "displayName": "Golden Grid",
         "id": "01KHT3DA17QR1VF678XD2ETDXW",
         "detailUrl": "/recipe/release/detail/?id=01KHT3DA17QR1VF678XD2ETDXW"
       }
@@ -199,46 +215,55 @@
     "recipes": [
       {
         "name": "CineBias by RED",
+        "displayName": "CineBias",
         "id": "01KBXY9F1P9QQDHHCVYCTRP7F9",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9F1P9QQDHHCVYCTRP7F9"
       },
       {
         "name": "CineBias-T - Cool Atmosphere by RED",
+        "displayName": "CineBias-T - Cool Atmosphere",
         "id": "01KBXY9F7FW6C41KJJEWRXAQYW",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9F7FW6C41KJJEWRXAQYW"
       },
       {
         "name": "CineBias-C - Crisp Teal Contrast by RED",
+        "displayName": "CineBias-C - Crisp Teal Contrast",
         "id": "01KBXY9FCFQYCKKRRE0G02F4X9",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9FCFQYCKKRRE0G02F4X9"
       },
       {
         "name": "CineBias-CC - Noir Vibes by RED",
+        "displayName": "CineBias-CC - Noir Vibes",
         "id": "01KBXY9FH1WRZWBE760TWCVRS4",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9FH1WRZWBE760TWCVRS4"
       },
       {
         "name": "CineBias WC - Grit & Glow by RED",
+        "displayName": "CineBias WC - Grit & Glow",
         "id": "01KBXY9FPSQSGGEQCPPTPCP01H",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9FPSQSGGEQCPPTPCP01H"
       },
       {
         "name": "CineBias-TC - Green Edge Experimental by RED",
+        "displayName": "CineBias-TC - Green Edge Experimental",
         "id": "01KBXY9FW5XM9PE8Z37PTPTZAW",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9FW5XM9PE8Z37PTPTZAW"
       },
       {
         "name": "CineBiasOffset by RED",
+        "displayName": "CineBiasOffset",
         "id": "01KBXY9G1HP40NBF6ZZG5YM5T9",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9G1HP40NBF6ZZG5YM5T9"
       },
       {
         "name": "CineBias Achromic by RED",
+        "displayName": "CineBias Achromic",
         "id": "01KBXY9G5K9KTVGB34FB2FVM1S",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9G5K9KTVGB34FB2FVM1S"
       },
       {
         "name": "CineBias BleachBypass by RED",
+        "displayName": "CineBias BleachBypass",
         "id": "01KBXY9GA6RW0YX4DM99C7Y7YN",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9GA6RW0YX4DM99C7Y7YN"
       }
@@ -252,6 +277,7 @@
     "recipes": [
       {
         "name": "Movie Green Orange by Instant Film Studio",
+        "displayName": "Movie Green Orange",
         "id": "01KBXY9EV75FB0TVWNXGKR4T8K",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9EV75FB0TVWNXGKR4T8K"
       }
@@ -265,6 +291,7 @@
     "recipes": [
       {
         "name": "VINTAGE FILM by Ludwig Favre",
+        "displayName": "VINTAGE FILM",
         "id": "01KBXY9ENDQM1KBC3NAHNXEFN5",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9ENDQM1KBC3NAHNXEFN5"
       }
@@ -278,6 +305,7 @@
     "recipes": [
       {
         "name": "Golden Brown by Siinapse",
+        "displayName": "Golden Brown",
         "id": "01KBXY9ECMCCP5A44ADDWF8NJ3",
         "detailUrl": "/recipe/release/detail/?id=01KBXY9ECMCCP5A44ADDWF8NJ3"
       }
@@ -291,11 +319,13 @@
     "recipes": [
       {
         "name": "Café Cat by yomowasa",
+        "displayName": "Café Cat",
         "id": "01K7JQQ9SAKFYDJHP66C40DXP3",
         "detailUrl": "/recipe/release/detail/?id=01K7JQQ9SAKFYDJHP66C40DXP3"
       },
       {
         "name": "Catgrain by yomowasa",
+        "displayName": "Catgrain",
         "id": "01K7JQQ9YVRR68VMG09Q1VAQC8",
         "detailUrl": "/recipe/release/detail/?id=01K7JQQ9YVRR68VMG09Q1VAQC8"
       }
@@ -309,6 +339,7 @@
     "recipes": [
       {
         "name": "24Look by 24Frames",
+        "displayName": "24Look",
         "id": "01K7JQQA414CQWSQBZX2RQGA3D",
         "detailUrl": "/recipe/release/detail/?id=01K7JQQA414CQWSQBZX2RQGA3D"
       }
@@ -322,6 +353,7 @@
     "recipes": [
       {
         "name": "Winter Hues by Eeva",
+        "displayName": "Winter Hues",
         "id": "01K5QHW69NHFG5BRDXGETN94D1",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW69NHFG5BRDXGETN94D1"
       }
@@ -335,6 +367,7 @@
     "recipes": [
       {
         "name": "Cyanora by Eyes Of Belga",
+        "displayName": "Cyanora",
         "id": "01K5QHW6J987FJ0KYJ3V2074D3",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW6J987FJ0KYJ3V2074D3"
       }
@@ -348,6 +381,7 @@
     "recipes": [
       {
         "name": "Summertime by Marcello Zerletti",
+        "displayName": "Summertime",
         "id": "01K5QHW6PZABAE2XBZ4ERYT1B7",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW6PZABAE2XBZ4ERYT1B7"
       }
@@ -361,6 +395,7 @@
     "recipes": [
       {
         "name": "Vibrant 2383 by Francois Lamoureux",
+        "displayName": "Vibrant 2383",
         "id": "01K5QHW6X27W13ZCQ47R3642EE",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW6X27W13ZCQ47R3642EE"
       }
@@ -374,11 +409,13 @@
     "recipes": [
       {
         "name": "Faded Blue Film by Kimura Hinami",
+        "displayName": "Faded Blue Film",
         "id": "01K5QHW736VZXY24QVFPNV5CXD",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW736VZXY24QVFPNV5CXD"
       },
       {
         "name": "Yuragi by Kimura Hinami",
+        "displayName": "Yuragi",
         "id": "01K7JQQ9H7VZ7ZDVGZNZW4CNPB",
         "detailUrl": "/recipe/release/detail/?id=01K7JQQ9H7VZ7ZDVGZNZW4CNPB"
       }
@@ -392,16 +429,19 @@
     "recipes": [
       {
         "name": "Vintage Portrait by Kazu Fujisawa",
+        "displayName": "Vintage Portrait",
         "id": "01K5QHW77NCT00VEJC72ZSZE7N",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW77NCT00VEJC72ZSZE7N"
       },
       {
         "name": "Vintage Flash by Kazu Fujisawa",
+        "displayName": "Vintage Flash",
         "id": "01K5QHW7BTE5PE4SDWJK5QTHSK",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW7BTE5PE4SDWJK5QTHSK"
       },
       {
         "name": "Cinematic Night-Red by Kazu Fujisawa",
+        "displayName": "Cinematic Night-Red",
         "id": "01K5QHW7NS6JV37WEK6B6F60H6",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW7NS6JV37WEK6B6F60H6"
       }
@@ -415,6 +455,7 @@
     "recipes": [
       {
         "name": "Green Soul By Wong",
+        "displayName": "Green Soul",
         "id": "01K5QHW7SD3N51K0JVRJ4DVTVQ",
         "detailUrl": "/recipe/release/detail/?id=01K5QHW7SD3N51K0JVRJ4DVTVQ"
       }
@@ -428,6 +469,7 @@
     "recipes": [
       {
         "name": "Crystal Clear by Eisuke Ishibashi",
+        "displayName": "Crystal Clear",
         "id": "01JZH80SAAMBWC1Z8PHKP2JMXR",
         "detailUrl": "/recipe/release/detail/?id=01JZH80SAAMBWC1Z8PHKP2JMXR"
       }
@@ -441,6 +483,7 @@
     "recipes": [
       {
         "name": "Pale Tale by Yuri",
+        "displayName": "Pale Tale",
         "id": "01JZH80SK7QFCEZNCS7GM6DDB3",
         "detailUrl": "/recipe/release/detail/?id=01JZH80SK7QFCEZNCS7GM6DDB3"
       }
@@ -454,6 +497,7 @@
     "recipes": [
       {
         "name": "Heartwarming by Yohei Sawamura",
+        "displayName": "Heartwarming",
         "id": "01JSBMCX415P7HSNBVNNVVPVZX",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCX415P7HSNBVNNVVPVZX"
       }
@@ -467,6 +511,7 @@
     "recipes": [
       {
         "name": "Call It Love by Faloo Mi",
+        "displayName": "Call It Love",
         "id": "01JSBMCXH41FPBK8WNQMFG3WXM",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCXH41FPBK8WNQMFG3WXM"
       }
@@ -480,6 +525,7 @@
     "recipes": [
       {
         "name": "Filmic by Fabio Oliveira",
+        "displayName": "Filmic",
         "id": "01JSBMCXBQRETBA9KSBW38A9M6",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCXBQRETBA9KSBW38A9M6"
       }
@@ -493,11 +539,13 @@
     "recipes": [
       {
         "name": "Rose Old Film by Fujikawa hinano",
+        "displayName": "Rose Old Film",
         "id": "01JSBMCWH4WWFNYXHSEE0WAQGG",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCWH4WWFNYXHSEE0WAQGG"
       },
       {
         "name": "Sky Mist Film by Fujikawa hinano",
+        "displayName": "Sky Mist Film",
         "id": "01JSBMCWS83SJY9Q8MENRAZ50R",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCWS83SJY9Q8MENRAZ50R"
       }
@@ -511,6 +559,7 @@
     "recipes": [
       {
         "name": "Japanesque Film by Taishi Arashida",
+        "displayName": "Japanesque Film",
         "id": "01JSBMCWXS2VNENJN8ZDF7P0FV",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCWXS2VNENJN8ZDF7P0FV"
       }
@@ -524,6 +573,7 @@
     "recipes": [
       {
         "name": "Coastal Glow by Najmuddin Muif",
+        "displayName": "Coastal Glow",
         "id": "01JSBMCY27GYAR9F0J33B081TF",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCY27GYAR9F0J33B081TF"
       }
@@ -537,6 +587,7 @@
     "recipes": [
       {
         "name": "HK Reminiscence by Hiuman Lam",
+        "displayName": "HK Reminiscence",
         "id": "01JSBMCXT3V3M625X2P4F9WDQQ",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCXT3V3M625X2P4F9WDQQ"
       }
@@ -550,6 +601,7 @@
     "recipes": [
       {
         "name": "The SOFT GLOW AURA by Harpreet Singh",
+        "displayName": "The SOFT GLOW AURA",
         "id": "01JSBMCXNQV5FRTY6JT5CGCYVE",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCXNQV5FRTY6JT5CGCYVE"
       }
@@ -563,6 +615,7 @@
     "recipes": [
       {
         "name": "Warm Street by Ben",
+        "displayName": "Warm Street",
         "id": "01JSBMCY7N1GPXR0S71T1XNTN2",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCY7N1GPXR0S71T1XNTN2"
       }
@@ -576,6 +629,7 @@
     "recipes": [
       {
         "name": "Soft Vivid by Vijay Eesam",
+        "displayName": "Soft Vivid",
         "id": "01JSBMCYFSM6HYBZSW6SMM20Q8",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCYFSM6HYBZSW6SMM20Q8"
       }
@@ -589,6 +643,7 @@
     "recipes": [
       {
         "name": "Sunset Film Portrait by Jatenipat Ketpradit (JKBoy)",
+        "displayName": "Sunset Film Portrait",
         "id": "01JSBMCXYNY25C87XQ5S4AR533",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCXYNY25C87XQ5S4AR533"
       }
@@ -602,6 +657,7 @@
     "recipes": [
       {
         "name": "Vitality Film by Peng Mango",
+        "displayName": "Vitality Film",
         "id": "01JSBMCYC07RKCA25CXTNTZJMQ",
         "detailUrl": "/recipe/release/detail/?id=01JSBMCYC07RKCA25CXTNTZJMQ"
       }
@@ -615,11 +671,13 @@
     "recipes": [
       {
         "name": "Movie Green Orange by Noise Woo",
+        "displayName": "Movie Green Orange",
         "id": "01JMBA762DR6DND9W201WZ5ZW4",
         "detailUrl": "/recipe/release/detail/?id=01JMBA762DR6DND9W201WZ5ZW4"
       },
       {
         "name": "At Dusk by Noise Woo",
+        "displayName": "At Dusk",
         "id": "01JMBA766RWFHX1PBNVCVJVMXA",
         "detailUrl": "/recipe/release/detail/?id=01JMBA766RWFHX1PBNVCVJVMXA"
       }
@@ -633,11 +691,13 @@
     "recipes": [
       {
         "name": "Warm-toned Portrait by Wazika",
+        "displayName": "Warm-toned Portrait",
         "id": "01JMBA76AKV5DFQJWJZKE708WD",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76AKV5DFQJWJZKE708WD"
       },
       {
         "name": "Emotional Black-and-White by Wazika",
+        "displayName": "Emotional Black-and-White",
         "id": "01JMBA76EB31QQ8C9BPANBD6N1",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76EB31QQ8C9BPANBD6N1"
       }
@@ -651,6 +711,7 @@
     "recipes": [
       {
         "name": "Air Green by Takumi Gunji",
+        "displayName": "Air Green",
         "id": "01JMBA75TDXSWH2HJ6F0MZRNGK",
         "detailUrl": "/recipe/release/detail/?id=01JMBA75TDXSWH2HJ6F0MZRNGK"
       }
@@ -664,16 +725,19 @@
     "recipes": [
       {
         "name": "Moody Greens by Brittany Eliza Kunkel",
+        "displayName": "Moody Greens",
         "id": "01JMBA76HESJ1PZG9D4FQY0H9F",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76HESJ1PZG9D4FQY0H9F"
       },
       {
         "name": "Shades of Fall by Brittany Eliza Kunkel",
+        "displayName": "Shades of Fall",
         "id": "01JMBA76NTC4ZD6SQ0MV2HY0JD",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76NTC4ZD6SQ0MV2HY0JD"
       },
       {
         "name": "Vintage Autumn by Brittany Eliza Kunkel",
+        "displayName": "Vintage Autumn",
         "id": "01JMBA76RQAHNG8KM2FTEVMZ8P",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76RQAHNG8KM2FTEVMZ8P"
       }
@@ -687,16 +751,19 @@
     "recipes": [
       {
         "name": "Vintage Vibes by Preston Luke",
+        "displayName": "Vintage Vibes",
         "id": "01JMBA776GKG7XSKSZW0AVJRXE",
         "detailUrl": "/recipe/release/detail/?id=01JMBA776GKG7XSKSZW0AVJRXE"
       },
       {
         "name": "Glow Up by Preston Luke",
+        "displayName": "Glow Up",
         "id": "01JMBA779SNACJV4J8D1V7GQ8Z",
         "detailUrl": "/recipe/release/detail/?id=01JMBA779SNACJV4J8D1V7GQ8Z"
       },
       {
         "name": "Midnight Blush by Preston Luke",
+        "displayName": "Midnight Blush",
         "id": "01JMBA77DRJA0W9049DEB8HD5Q",
         "detailUrl": "/recipe/release/detail/?id=01JMBA77DRJA0W9049DEB8HD5Q"
       }
@@ -710,16 +777,19 @@
     "recipes": [
       {
         "name": "British Film Black and White by Vincent Versace",
+        "displayName": "British Film Black and White",
         "id": "01JMBA75CHX2BRR9BY3FH07V1P",
         "detailUrl": "/recipe/release/detail/?id=01JMBA75CHX2BRR9BY3FH07V1P"
       },
       {
         "name": "Euro Film Black and White by Vincent Versace",
+        "displayName": "Euro Film Black and White",
         "id": "01JMBA75JN8FBBV2DPW77J90XM",
         "detailUrl": "/recipe/release/detail/?id=01JMBA75JN8FBBV2DPW77J90XM"
       },
       {
         "name": "USA Film Black and White by Vincent Versace",
+        "displayName": "USA Film Black and White",
         "id": "01JMBA75P8JQ7KB0FJC1N57VWS",
         "detailUrl": "/recipe/release/detail/?id=01JMBA75P8JQ7KB0FJC1N57VWS"
       }
@@ -733,16 +803,19 @@
     "recipes": [
       {
         "name": "Honey by Ian Harland",
+        "displayName": "Honey",
         "id": "01JMBA76VKQZC6RG7TDE9VB76F",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76VKQZC6RG7TDE9VB76F"
       },
       {
         "name": "Fern by Ian Harland",
+        "displayName": "Fern",
         "id": "01JMBA76YXFEZA4WXBGQ2P5MTF",
         "detailUrl": "/recipe/release/detail/?id=01JMBA76YXFEZA4WXBGQ2P5MTF"
       },
       {
         "name": "Glow by Ian Harland",
+        "displayName": "Glow",
         "id": "01JMBA772TMWEB1NN8PAR9FYBW",
         "detailUrl": "/recipe/release/detail/?id=01JMBA772TMWEB1NN8PAR9FYBW"
       }
@@ -756,21 +829,25 @@
     "recipes": [
       {
         "name": "Sunkissed Warmth by Julia Nimke",
+        "displayName": "Sunkissed Warmth",
         "id": "01JD1W69PTE0PDMD7Z38KC9FBT",
         "detailUrl": "/recipe/release/detail/?id=01JD1W69PTE0PDMD7Z38KC9FBT"
       },
       {
         "name": "Sunkissed Cool by Julia Nimke",
+        "displayName": "Sunkissed Cool",
         "id": "01JD1W6A5C2TN8MBS6KX9MK14J",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6A5C2TN8MBS6KX9MK14J"
       },
       {
         "name": "Hazy Memories by Julia Nimke",
+        "displayName": "Hazy Memories",
         "id": "01JD1W6A7V6HNE0ZGBHCYNGY8M",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6A7V6HNE0ZGBHCYNGY8M"
       },
       {
         "name": "Indoor Harmony by Julia Nimke",
+        "displayName": "Indoor Harmony",
         "id": "01JD1W6ABNESKSVV7XHZ3X798P",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6ABNESKSVV7XHZ3X798P"
       }
@@ -784,6 +861,7 @@
     "recipes": [
       {
         "name": "Tender Clear by Fuka Kamata",
+        "displayName": "Tender Clear",
         "id": "01JD1W6D7E5Z35V9XX2HXS5JW5",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6D7E5Z35V9XX2HXS5JW5"
       }
@@ -797,16 +875,19 @@
     "recipes": [
       {
         "name": "Summertime Shine by Dondre Green",
+        "displayName": "Summertime Shine",
         "id": "01JD1W6AEP16CCK5HXMSFXHEZ7",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6AEP16CCK5HXMSFXHEZ7"
       },
       {
         "name": "Calm Breeze by Dondre Green",
+        "displayName": "Calm Breeze",
         "id": "01JD1W6AMBSY89GQWVMQXZ4H31",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6AMBSY89GQWVMQXZ4H31"
       },
       {
         "name": "Nights Like This by Dondre Green",
+        "displayName": "Nights Like This",
         "id": "01JD1W6AWXTN4C5GCX1T1Q3E32",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6AWXTN4C5GCX1T1Q3E32"
       }
@@ -820,16 +901,19 @@
     "recipes": [
       {
         "name": "Golden Hour Glow by D'Ann Boal",
+        "displayName": "Golden Hour Glow",
         "id": "01JD1W6BSCPFJ0SJAQ3SB8HK6M",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6BSCPFJ0SJAQ3SB8HK6M"
       },
       {
         "name": "Painterly Light by D'Ann Boal",
+        "displayName": "Painterly Light",
         "id": "01JD1W6BXD2YCAGBQCKB2PRNH0",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6BXD2YCAGBQCKB2PRNH0"
       },
       {
         "name": "Sunlight & Happiness by D'Ann Boal",
+        "displayName": "Sunlight & Happiness",
         "id": "01JD1W6C48QTJ3ZM9C8GHVRSZN",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6C48QTJ3ZM9C8GHVRSZN"
       }
@@ -843,6 +927,7 @@
     "recipes": [
       {
         "name": "Kota-Green by TAKASU TILE",
+        "displayName": "Kota-Green",
         "id": "01JD1W6CNPKE1HHDPYQQC8JAVX",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6CNPKE1HHDPYQQC8JAVX"
       }
@@ -856,6 +941,7 @@
     "recipes": [
       {
         "name": "Matte Blue Gray by tanco",
+        "displayName": "Matte Blue Gray",
         "id": "01JD1W6D0SFYMPES07CAEJ97NQ",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6D0SFYMPES07CAEJ97NQ"
       }
@@ -869,16 +955,19 @@
     "recipes": [
       {
         "name": "Color Splash by Gilmar Smith",
+        "displayName": "Color Splash",
         "id": "01JD1W6CA5D852KWV6VXPKD8X1",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6CA5D852KWV6VXPKD8X1"
       },
       {
         "name": "Moody Shadows by Gilmar Smith",
+        "displayName": "Moody Shadows",
         "id": "01JD1W6CEHR1E8Z9P0H63QTFEY",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6CEHR1E8Z9P0H63QTFEY"
       },
       {
         "name": "Primary Pop by Gilmar Smith",
+        "displayName": "Primary Pop",
         "id": "01JD1W6CHDVDYBWJZADHP9SAC2",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6CHDVDYBWJZADHP9SAC2"
       }
@@ -892,11 +981,13 @@
     "recipes": [
       {
         "name": "Turquoise Blue by Yuki Hirotani",
+        "displayName": "Turquoise Blue",
         "id": "01JD1W6DBAMWAH6RQ9KQAJDCV3",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6DBAMWAH6RQ9KQAJDCV3"
       },
       {
         "name": "Pastelpink Portrait by Yuki Hirotani",
+        "displayName": "Pastelpink Portrait",
         "id": "01JMBA75Z6J3X7VECAFH9HASY4",
         "detailUrl": "/recipe/release/detail/?id=01JMBA75Z6J3X7VECAFH9HASY4"
       }
@@ -910,6 +1001,7 @@
     "recipes": [
       {
         "name": "Sunset Glow by Amanatsu Mikan",
+        "displayName": "Sunset Glow",
         "id": "01JD1W6D423DV53HEFE86EQ87C",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6D423DV53HEFE86EQ87C"
       }
@@ -923,21 +1015,25 @@
     "recipes": [
       {
         "name": "Soft Film by Leno Cainelli",
+        "displayName": "Soft Film",
         "id": "01JD1W6B18YZD0GATZ90NQRA6G",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6B18YZD0GATZ90NQRA6G"
       },
       {
         "name": "Film Pop by Leno Cainelli",
+        "displayName": "Film Pop",
         "id": "01JD1W6B9A3YG41GSFHPH3B77T",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6B9A3YG41GSFHPH3B77T"
       },
       {
         "name": "Cozy Autumn by Leno Cainelli",
+        "displayName": "Cozy Autumn",
         "id": "01JD1W6BCP9RW6T31XY8SWGG90",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6BCP9RW6T31XY8SWGG90"
       },
       {
         "name": "Dawn Hues by Leno Cainelli",
+        "displayName": "Dawn Hues",
         "id": "01JD1W6BGNYE4K0Y097E6J4MHG",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6BGNYE4K0Y097E6J4MHG"
       }
@@ -951,6 +1047,7 @@
     "recipes": [
       {
         "name": "Hidamari Color by Haruka Koharu",
+        "displayName": "Hidamari Color",
         "id": "01JD1W6CW06X10XW4CYZJN4J2M",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6CW06X10XW4CYZJN4J2M"
       }
@@ -964,6 +1061,7 @@
     "recipes": [
       {
         "name": "Sunset Reset by Baek Jaekwang",
+        "displayName": "Sunset Reset",
         "id": "01JD1W6BNHHTB9257CWDZMX9EV",
         "detailUrl": "/recipe/release/detail/?id=01JD1W6BNHHTB9257CWDZMX9EV"
       }
@@ -977,11 +1075,13 @@
     "recipes": [
       {
         "name": "Blue Hour by Luna",
+        "displayName": "Blue Hour",
         "id": "01JAW7HAVRXJPTZCT18FAHGEYR",
         "detailUrl": "/recipe/release/detail/?id=01JAW7HAVRXJPTZCT18FAHGEYR"
       },
       {
         "name": "Warm-toned dim lighting by Luna",
+        "displayName": "Warm-toned dim lighting",
         "id": "01JAW7HAPQCCXKBAWTKAA0HAK3",
         "detailUrl": "/recipe/release/detail/?id=01JAW7HAPQCCXKBAWTKAA0HAK3"
       }
@@ -995,6 +1095,7 @@
     "recipes": [
       {
         "name": "Nature by Links",
+        "displayName": "Nature",
         "id": "01JAW7HB49S5FE1CVYBFJ9B0FK",
         "detailUrl": "/recipe/release/detail/?id=01JAW7HB49S5FE1CVYBFJ9B0FK"
       }
@@ -1008,6 +1109,7 @@
     "recipes": [
       {
         "name": "Textured Documentary by MediaStorm",
+        "displayName": "Textured Documentary",
         "id": "01JAW7HAZP8R0HA8NQACYWGVSC",
         "detailUrl": "/recipe/release/detail/?id=01JAW7HAZP8R0HA8NQACYWGVSC"
       }
@@ -1021,6 +1123,7 @@
     "recipes": [
       {
         "name": "HT Harmony by Hanaa Turkistani",
+        "displayName": "HT Harmony",
         "id": "01JAW7HB8SGKBDW1CGDNA1K0DB",
         "detailUrl": "/recipe/release/detail/?id=01JAW7HB8SGKBDW1CGDNA1K0DB"
       }
@@ -1034,11 +1137,13 @@
     "recipes": [
       {
         "name": "Cloudy Forest by Y2",
+        "displayName": "Cloudy Forest",
         "id": "01J6VDZWNWWK94BKGE7DGX1QWN",
         "detailUrl": "/recipe/release/detail/?id=01J6VDZWNWWK94BKGE7DGX1QWN"
       },
       {
         "name": "Warm Portrait by Y2",
+        "displayName": "Warm Portrait",
         "id": "01J6VDZWFHW8D8K49YYMMXWKPY",
         "detailUrl": "/recipe/release/detail/?id=01J6VDZWFHW8D8K49YYMMXWKPY"
       }
@@ -1052,6 +1157,7 @@
     "recipes": [
       {
         "name": "Setouchi Blue by Noci Kosho",
+        "displayName": "Setouchi Blue",
         "id": "01J6VDZX569QGK5898PXHN2E92",
         "detailUrl": "/recipe/release/detail/?id=01J6VDZX569QGK5898PXHN2E92"
       }
@@ -1065,6 +1171,7 @@
     "recipes": [
       {
         "name": "Moisture Green by Hiroki Nose",
+        "displayName": "Moisture Green",
         "id": "01J6VDZWZG75T9BXET4GEV3K74",
         "detailUrl": "/recipe/release/detail/?id=01J6VDZWZG75T9BXET4GEV3K74"
       }
@@ -1078,16 +1185,19 @@
     "recipes": [
       {
         "name": "Pastel Nostalgia by Takahiro Sakai",
+        "displayName": "Pastel Nostalgia",
         "id": "01HXDHJKQNA28AKTW9D91XXDJZ",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJKQNA28AKTW9D91XXDJZ"
       },
       {
         "name": "Vintage Mellow by Takahiro Sakai",
+        "displayName": "Vintage Mellow",
         "id": "01HXDHJKVG5AMSB1Z95Q96V2W3",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJKVG5AMSB1Z95Q96V2W3"
       },
       {
         "name": "Clear Portrait by Takahiro Sakai",
+        "displayName": "Clear Portrait",
         "id": "01J6VDZWTE3KYWMKG10GFBFRBS",
         "detailUrl": "/recipe/release/detail/?id=01J6VDZWTE3KYWMKG10GFBFRBS"
       }
@@ -1101,16 +1211,19 @@
     "recipes": [
       {
         "name": "Cinematic Blue by Brandon Woelfel",
+        "displayName": "Cinematic Blue",
         "id": "01HXDHJJC5ADHMFDD27SWE4N9N",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJC5ADHMFDD27SWE4N9N"
       },
       {
         "name": "Neon Glow by Brandon Woelfel",
+        "displayName": "Neon Glow",
         "id": "01HXDHJJH87K1EZFGGWTAMWE8Y",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJH87K1EZFGGWTAMWE8Y"
       },
       {
         "name": "Teal & Orange by Brandon Woelfel",
+        "displayName": "Teal & Orange",
         "id": "01HXDHJJMGARG0FSRBDSSP44SZ",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJMGARG0FSRBDSSP44SZ"
       }
@@ -1124,11 +1237,13 @@
     "recipes": [
       {
         "name": "Boho Look by Emilie Hill",
+        "displayName": "Boho Look",
         "id": "01HXDHJJWQPCD37JSH1X0XPXTS",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJWQPCD37JSH1X0XPXTS"
       },
       {
         "name": "Golden Dusk by Emilie Hill",
+        "displayName": "Golden Dusk",
         "id": "01HXDHJK0RX9YD6CF774MXG7RR",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJK0RX9YD6CF774MXG7RR"
       }
@@ -1142,21 +1257,25 @@
     "recipes": [
       {
         "name": "Red Mood by LUIZCLAS",
+        "displayName": "Red Mood",
         "id": "01HXDHJKJQ26TG5K4127BNDE6V",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJKJQ26TG5K4127BNDE6V"
       },
       {
         "name": "Purple Mood by LUIZCLAS",
+        "displayName": "Purple Mood",
         "id": "01HXDHJKEPGANYD1B8Y34EPR14",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJKEPGANYD1B8Y34EPR14"
       },
       {
         "name": "Cine Mood by LUIZCLAS",
+        "displayName": "Cine Mood",
         "id": "01HXDHJKAP3NGME7YBWE6ZJECQ",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJKAP3NGME7YBWE6ZJECQ"
       },
       {
         "name": "Blue Mood by LUIZCLAS",
+        "displayName": "Blue Mood",
         "id": "01HXDHJK5W6C786P1MATXQBQ6H",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJK5W6C786P1MATXQBQ6H"
       }
@@ -1170,6 +1289,7 @@
     "recipes": [
       {
         "name": "Bleach Blue by Aparupa Dey",
+        "displayName": "Bleach Blue",
         "id": "01HXDHJJ5RMZ8JGKE1Q05966S7",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJ5RMZ8JGKE1Q05966S7"
       }
@@ -1183,6 +1303,7 @@
     "recipes": [
       {
         "name": "DG Film Look by Danny Gevirtz",
+        "displayName": "DG Film Look",
         "id": "01HXDHJJS8J7JGWNYZSD0MY6QH",
         "detailUrl": "/recipe/release/detail/?id=01HXDHJJS8J7JGWNYZSD0MY6QH"
       }
@@ -1196,151 +1317,181 @@
     "recipes": [
       {
         "name": "Negative Film Yellow 01a",
+        "displayName": "Negative Film Yellow 01a",
         "id": "01HXE29Y0GECX5JJR403GVV2JP",
         "detailUrl": "/recipe/release/detail/?id=01HXE29Y0GECX5JJR403GVV2JP"
       },
       {
         "name": "Negative Film Yellow 01b",
+        "displayName": "Negative Film Yellow 01b",
         "id": "01HXE29Y7M0E3R3C4AZEDCH8B2",
         "detailUrl": "/recipe/release/detail/?id=01HXE29Y7M0E3R3C4AZEDCH8B2"
       },
       {
         "name": "Negative Film Blue 01a",
+        "displayName": "Negative Film Blue 01a",
         "id": "01HXE29YCRGDVJ408XGADJXXF8",
         "detailUrl": "/recipe/release/detail/?id=01HXE29YCRGDVJ408XGADJXXF8"
       },
       {
         "name": "Negative Film Blue 01b",
+        "displayName": "Negative Film Blue 01b",
         "id": "01HXE29YJQ33F4X0753SBCMM6H",
         "detailUrl": "/recipe/release/detail/?id=01HXE29YJQ33F4X0753SBCMM6H"
       },
       {
         "name": "Negative Film Green&Cyan 01a",
+        "displayName": "Negative Film Green&Cyan 01a",
         "id": "01HXE29YQQ6G6AC8K23JX5ZPF8",
         "detailUrl": "/recipe/release/detail/?id=01HXE29YQQ6G6AC8K23JX5ZPF8"
       },
       {
         "name": "NegativeFilm Green&Cyan 01b",
+        "displayName": "NegativeFilm Green&Cyan 01b",
         "id": "01HXE29YZJM90ZMW80R350Y0MN",
         "detailUrl": "/recipe/release/detail/?id=01HXE29YZJM90ZMW80R350Y0MN"
       },
       {
         "name": "NegativeFilm Cyan&Blue 01a",
+        "displayName": "NegativeFilm Cyan&Blue 01a",
         "id": "01HXE29Z3H5WHVBF23F4ADC2QE",
         "detailUrl": "/recipe/release/detail/?id=01HXE29Z3H5WHVBF23F4ADC2QE"
       },
       {
         "name": "NegativeFilm Cyan&Blue 01b",
+        "displayName": "NegativeFilm Cyan&Blue 01b",
         "id": "01HXE29ZBBTNJE00PMHA0PKTH6",
         "detailUrl": "/recipe/release/detail/?id=01HXE29ZBBTNJE00PMHA0PKTH6"
       },
       {
         "name": "NegativeFilm Red&Cyan 01a",
+        "displayName": "NegativeFilm Red&Cyan 01a",
         "id": "01HXE29ZG7HHP7M2GZ0YGWVB3J",
         "detailUrl": "/recipe/release/detail/?id=01HXE29ZG7HHP7M2GZ0YGWVB3J"
       },
       {
         "name": "NegativeFilm Red&Cyan 01b",
+        "displayName": "NegativeFilm Red&Cyan 01b",
         "id": "01HXE29ZQQ89Y8EGX6NR37ZS11",
         "detailUrl": "/recipe/release/detail/?id=01HXE29ZQQ89Y8EGX6NR37ZS11"
       },
       {
         "name": "Negative Film Yellow 02a",
+        "displayName": "Negative Film Yellow 02a",
         "id": "01HXE2A00E3TNHPSWXPNZCXYK2",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A00E3TNHPSWXPNZCXYK2"
       },
       {
         "name": "Negative Film Yellow 02b",
+        "displayName": "Negative Film Yellow 02b",
         "id": "01HXE2A05X6Z7KV8ESQBK9GFPE",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A05X6Z7KV8ESQBK9GFPE"
       },
       {
         "name": "Negative Film Yellow 03a",
+        "displayName": "Negative Film Yellow 03a",
         "id": "01HXE2A0B2QYEWBD81KV5FB8ZA",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A0B2QYEWBD81KV5FB8ZA"
       },
       {
         "name": "Negative Film Yellow 03b",
+        "displayName": "Negative Film Yellow 03b",
         "id": "01HXE2A0HXVV932VVGSM8125R0",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A0HXVV932VVGSM8125R0"
       },
       {
         "name": "Negative Film Yellow&Green 01a",
+        "displayName": "Negative Film Yellow&Green 01a",
         "id": "01HXE2A0QP0R48WMXWVC37MTRF",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A0QP0R48WMXWVC37MTRF"
       },
       {
         "name": "NegativeFilm Yellow&Green 01b",
+        "displayName": "NegativeFilm Yellow&Green 01b",
         "id": "01HXE2A0Y419N5AAZ8ZC960RAK",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A0Y419N5AAZ8ZC960RAK"
       },
       {
         "name": "Negative Film Tungsten Color 01a",
+        "displayName": "Negative Film Tungsten Color 01a",
         "id": "01HXE2A14N2X54CANDGATSBTX0",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A14N2X54CANDGATSBTX0"
       },
       {
         "name": "Negative Film Tungsten Color 01b",
+        "displayName": "Negative Film Tungsten Color 01b",
         "id": "01HXE2A1BWP3HMAM206C436780",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A1BWP3HMAM206C436780"
       },
       {
         "name": "Color Mode Teal&Orange 01a",
+        "displayName": "Color Mode Teal&Orange 01a",
         "id": "01HXE2A1HZ8J46AWP3K03QVAN8",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A1HZ8J46AWP3K03QVAN8"
       },
       {
         "name": "Color Mode Teal&Orange 01b",
+        "displayName": "Color Mode Teal&Orange 01b",
         "id": "01HXE2A1RWXDFMC7GE4AWTDRGT",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A1RWXDFMC7GE4AWTDRGT"
       },
       {
         "name": "Color Mode Blue 01a",
+        "displayName": "Color Mode Blue 01a",
         "id": "01HXE2A1YBKVDNN5WPQF35RG7A",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A1YBKVDNN5WPQF35RG7A"
       },
       {
         "name": "Color Mode Blue 01b",
+        "displayName": "Color Mode Blue 01b",
         "id": "01HXE2A241CPRVFSHZCFNX5W0Y",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A241CPRVFSHZCFNX5W0Y"
       },
       {
         "name": "Color Mode Green 01a",
+        "displayName": "Color Mode Green 01a",
         "id": "01HXE2A2ACDT7MJ884PK7B03BV",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A2ACDT7MJ884PK7B03BV"
       },
       {
         "name": "Color Mode Green 01b",
+        "displayName": "Color Mode Green 01b",
         "id": "01HXE2A2H50MAPVNV4HA17ARDA",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A2H50MAPVNV4HA17ARDA"
       },
       {
         "name": "Color Mode Yellow 01a",
+        "displayName": "Color Mode Yellow 01a",
         "id": "01HXE2A2Q4CJJ6CR1D99YY688B",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A2Q4CJJ6CR1D99YY688B"
       },
       {
         "name": "Color Mode Yellow 01b",
+        "displayName": "Color Mode Yellow 01b",
         "id": "01HXE2A2Z8BV2Q8PHN5KMQ2H4F",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A2Z8BV2Q8PHN5KMQ2H4F"
       },
       {
         "name": "Bleach Bypass 01a",
+        "displayName": "Bleach Bypass 01a",
         "id": "01HXE2A351ERJ4NK8BVD5V3MEW",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A351ERJ4NK8BVD5V3MEW"
       },
       {
         "name": "Negative Film Yellow&Cyan 01a",
+        "displayName": "Negative Film Yellow&Cyan 01a",
         "id": "01HXE2A3BC36T1ESJZF9AN8KD7",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A3BC36T1ESJZF9AN8KD7"
       },
       {
         "name": "Negative Film Yellow&Cyan 02a",
+        "displayName": "Negative Film Yellow&Cyan 02a",
         "id": "01HXE2A3G1W6TE4STNW659CZTX",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A3G1W6TE4STNW659CZTX"
       },
       {
         "name": "Negative Film Cyan 01a",
+        "displayName": "Negative Film Cyan 01a",
         "id": "01HXE2A3M6GX81NCEV2YHN1862",
         "detailUrl": "/recipe/release/detail/?id=01HXE2A3M6GX81NCEV2YHN1862"
       }

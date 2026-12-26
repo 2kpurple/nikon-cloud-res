@@ -500,7 +500,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "Yoin",
+    "creator": "asami"
   },
   "creator": {
     "creator": [

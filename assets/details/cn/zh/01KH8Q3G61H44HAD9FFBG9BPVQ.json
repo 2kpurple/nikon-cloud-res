@@ -504,7 +504,9 @@
           ]
         }
       }
-    }
+    },
+    "displayName": "MOSS",
+    "creator": "Nagisa Ichikawa"
   },
   "creator": {
     "creator": [

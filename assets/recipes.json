@@ -1,6 +1,8 @@
 [
   {
     "name": "24Look by 24Frames",
+    "displayName": "24Look",
+    "creator": "24Frames",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -511,6 +513,8 @@
   },
   {
     "name": "Air Green by Takumi Gunji",
+    "displayName": "Air Green",
+    "creator": "Takumi Gunji",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -1021,6 +1025,8 @@
   },
   {
     "name": "At Dusk by Noise Woo",
+    "displayName": "At Dusk",
+    "creator": "Noise Woo",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 100-400mm f/4.5-5.6 VR S",
     "focal_length": "135mm",
@@ -1531,6 +1537,8 @@
   },
   {
     "name": "Bleach Blue by Aparupa Dey",
+    "displayName": "Bleach Blue",
+    "creator": "Aparupa Dey​",
     "camera": "NIKON Z 9",
     "lens": "VR 400mm f/2.8E",
     "focal_length": "400mm",
@@ -2041,6 +2049,8 @@
   },
   {
     "name": "Bleach Bypass 01a",
+    "displayName": "Bleach Bypass 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "38mm",
@@ -2551,6 +2561,8 @@
   },
   {
     "name": "Blue Hour by Luna",
+    "displayName": "Blue Hour",
+    "creator": "Luna Atlantis",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "70mm",
@@ -3061,6 +3073,8 @@
   },
   {
     "name": "Blue Hour by Rafaelle",
+    "displayName": "Blue Hour",
+    "creator": "Rafaelle Lorgeril",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 14-24mm f/2.8 S",
     "focal_length": "14mm",
@@ -3571,6 +3585,8 @@
   },
   {
     "name": "Blue Mood by LUIZCLAS",
+    "displayName": "Blue Mood",
+    "creator": "LUIZCLAS​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -4081,6 +4097,8 @@
   },
   {
     "name": "Bluegrain by jyota tomonori",
+    "displayName": "Bluegrain",
+    "creator": "jyota tomonori",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
     "focal_length": "26.5mm",
@@ -4597,6 +4615,8 @@
   },
   {
     "name": "Boho Look by Emilie Hill",
+    "displayName": "Boho Look",
+    "creator": "Emilie Hill​",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "38mm",
@@ -5107,6 +5127,8 @@
   },
   {
     "name": "British Film Black and White by Vincent Versace",
+    "displayName": "British Film Black and White",
+    "creator": "Vincent Versace",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 135mm f/1.8 S Plena",
     "focal_length": "135mm",
@@ -5617,6 +5639,8 @@
   },
   {
     "name": "Café Cat by yomowasa",
+    "displayName": "Café Cat",
+    "creator": "yomowasa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -6127,6 +6151,8 @@
   },
   {
     "name": "Call It Love by Faloo Mi",
+    "displayName": "Call It Love",
+    "creator": "Faloo Mi",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 28-75mm f/2.8",
     "focal_length": "48mm",
@@ -6637,6 +6663,8 @@
   },
   {
     "name": "Calm Breeze by Dondre Green",
+    "displayName": "Calm Breeze",
+    "creator": "Dondre Green",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "25mm",
@@ -7147,6 +7175,8 @@
   },
   {
     "name": "Catgrain by yomowasa",
+    "displayName": "Catgrain",
+    "creator": "yomowasa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -7657,6 +7687,8 @@
   },
   {
     "name": "Cine Mood by LUIZCLAS",
+    "displayName": "Cine Mood",
+    "creator": "LUIZCLAS​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -8167,6 +8199,8 @@
   },
   {
     "name": "CineBias Achromic by RED",
+    "displayName": "CineBias Achromic",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 35mm f/1.4",
     "focal_length": "35mm",
@@ -8677,6 +8711,8 @@
   },
   {
     "name": "CineBias BleachBypass by RED",
+    "displayName": "CineBias BleachBypass",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -9187,6 +9223,8 @@
   },
   {
     "name": "CineBias WC - Grit & Glow by RED",
+    "displayName": "CineBias WC - Grit & Glow",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 24-70mm f/2.8 S II",
     "focal_length": "70mm",
@@ -9697,6 +9735,8 @@
   },
   {
     "name": "CineBias by RED",
+    "displayName": "CineBias",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -10207,6 +10247,8 @@
   },
   {
     "name": "CineBias-C - Crisp Teal Contrast by RED",
+    "displayName": "CineBias-C - Crisp Teal Contrast",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -10717,6 +10759,8 @@
   },
   {
     "name": "CineBias-CC - Noir Vibes by RED",
+    "displayName": "CineBias-CC - Noir Vibes",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 24-70mm f/2.8 S II",
     "focal_length": "48mm",
@@ -11227,6 +11271,8 @@
   },
   {
     "name": "CineBias-T - Cool Atmosphere by RED",
+    "displayName": "CineBias-T - Cool Atmosphere",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 24-70mm f/2.8 S II",
     "focal_length": "43mm",
@@ -11737,6 +11783,8 @@
   },
   {
     "name": "CineBias-TC - Green Edge Experimental by RED",
+    "displayName": "CineBias-TC - Green Edge Experimental",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -12247,6 +12295,8 @@
   },
   {
     "name": "CineBiasOffset by RED",
+    "displayName": "CineBiasOffset",
+    "creator": "Nikon | RED",
     "camera": "NIKON ZR",
     "lens": "NIKKOR Z 24-70mm f/2.8 S II",
     "focal_length": "70mm",
@@ -12757,6 +12807,8 @@
   },
   {
     "name": "Cinematic Blue by Brandon Woelfel",
+    "displayName": "Cinematic Blue",
+    "creator": "Brandon Woelfel",
     "camera": "NIKON Z 7_2",
     "lens": "NIKKOR Z 20mm f/1.8 S",
     "focal_length": "20mm",
@@ -13267,6 +13319,8 @@
   },
   {
     "name": "Cinematic Night-Red by Kazu Fujisawa",
+    "displayName": "Cinematic Night-Red",
+    "creator": "Kazu Fujisawa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -13777,6 +13831,8 @@
   },
   {
     "name": "Clear Portrait by Takahiro Sakai",
+    "displayName": "Clear Portrait",
+    "creator": "Takahiro Sakai​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -14287,6 +14343,8 @@
   },
   {
     "name": "Cloudy Forest by Y2",
+    "displayName": "Cloudy Forest",
+    "creator": "Y2",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -14797,6 +14855,8 @@
   },
   {
     "name": "Coastal Glow by Najmuddin Muif",
+    "displayName": "Coastal Glow",
+    "creator": "Najmuddin Muif",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "95mm",
@@ -15307,6 +15367,8 @@
   },
   {
     "name": "Color Mode Blue 01a",
+    "displayName": "Color Mode Blue 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -15817,6 +15879,8 @@
   },
   {
     "name": "Color Mode Blue 01b",
+    "displayName": "Color Mode Blue 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -16327,6 +16391,8 @@
   },
   {
     "name": "Color Mode Green 01a",
+    "displayName": "Color Mode Green 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -16837,6 +16903,8 @@
   },
   {
     "name": "Color Mode Green 01b",
+    "displayName": "Color Mode Green 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -17347,6 +17415,8 @@
   },
   {
     "name": "Color Mode Teal&Orange 01a",
+    "displayName": "Color Mode Teal&Orange 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -17857,6 +17927,8 @@
   },
   {
     "name": "Color Mode Teal&Orange 01b",
+    "displayName": "Color Mode Teal&Orange 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -18367,6 +18439,8 @@
   },
   {
     "name": "Color Mode Yellow 01a",
+    "displayName": "Color Mode Yellow 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -18877,6 +18951,8 @@
   },
   {
     "name": "Color Mode Yellow 01b",
+    "displayName": "Color Mode Yellow 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -19387,6 +19463,8 @@
   },
   {
     "name": "Color Splash by Gilmar Smith",
+    "displayName": "Color Splash",
+    "creator": "Gilmar Smith",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 85mm f/1.8 S",
     "focal_length": "85mm",
@@ -19897,6 +19975,8 @@
   },
   {
     "name": "Cozy Autumn by Leno Cainelli",
+    "displayName": "Cozy Autumn",
+    "creator": "Leno Cainelli",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 24mm f/1.7",
     "focal_length": "24mm",
@@ -20407,6 +20487,8 @@
   },
   {
     "name": "Crystal Clear by Eisuke Ishibashi",
+    "displayName": "Crystal Clear",
+    "creator": "Eisuke Ishibashi",
     "camera": "NIKON Z5_2",
     "lens": "NIKKOR Z 24-200mm f/4-6.3 VR",
     "focal_length": "135mm",
@@ -20917,6 +20999,8 @@
   },
   {
     "name": "Cyanora by Eyes Of Belga",
+    "displayName": "Cyanora",
+    "creator": "Eyes Of Belga",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -21427,6 +21511,8 @@
   },
   {
     "name": "DG Film Look by Danny Gevirtz",
+    "displayName": "DG Film Look",
+    "creator": "Danny Gevirtz​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -21937,6 +22023,8 @@
   },
   {
     "name": "Dawn Hues by Leno Cainelli",
+    "displayName": "Dawn Hues",
+    "creator": "Leno Cainelli",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "45mm",
@@ -22447,6 +22535,8 @@
   },
   {
     "name": "Emotional Black-and-White by Wazika",
+    "displayName": "Emotional Black-and-White",
+    "creator": "Wazika",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "120mm",
@@ -22957,6 +23047,8 @@
   },
   {
     "name": "Euro Film Black and White by Vincent Versace",
+    "displayName": "Euro Film Black and White",
+    "creator": "Vincent Versace",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 135mm f/1.8 S Plena",
     "focal_length": "135mm",
@@ -23467,6 +23559,8 @@
   },
   {
     "name": "Faded Blue Film by Kimura Hinami",
+    "displayName": "Faded Blue Film",
+    "creator": "Kimura Hinami",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -23977,6 +24071,8 @@
   },
   {
     "name": "Fern by Ian Harland",
+    "displayName": "Fern",
+    "creator": "Ian Harland",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
     "focal_length": "12mm",
@@ -24487,6 +24583,8 @@
   },
   {
     "name": "Film Pop by Leno Cainelli",
+    "displayName": "Film Pop",
+    "creator": "Leno Cainelli",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
     "focal_length": "135mm",
@@ -24997,6 +25095,8 @@
   },
   {
     "name": "Filmic by Fabio Oliveira",
+    "displayName": "Filmic",
+    "creator": "Fabio Oliveira",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -25507,6 +25607,8 @@
   },
   {
     "name": "Glow Up by Preston Luke",
+    "displayName": "Glow Up",
+    "creator": "Preston Luke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 35mm f/1.4",
     "focal_length": "35mm",
@@ -26017,6 +26119,8 @@
   },
   {
     "name": "Glow by Ian Harland",
+    "displayName": "Glow",
+    "creator": "Ian Harland",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "32.5mm",
@@ -26527,6 +26631,8 @@
   },
   {
     "name": "Golden Brown by Siinapse",
+    "displayName": "Golden Brown",
+    "creator": "Siinapse",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "25.5mm",
@@ -27037,6 +27143,8 @@
   },
   {
     "name": "Golden Dusk by Emilie Hill",
+    "displayName": "Golden Dusk",
+    "creator": "Emilie Hill​",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "69mm",
@@ -27547,6 +27655,8 @@
   },
   {
     "name": "Golden Grid by Kyungjun Lee",
+    "displayName": "Golden Grid",
+    "creator": "Kyungjun Lee",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "120mm",
@@ -28057,6 +28167,8 @@
   },
   {
     "name": "Golden Hour Glow by D'Ann Boal",
+    "displayName": "Golden Hour Glow",
+    "creator": "D’Ann Boal",
     "camera": "NIKON Z 9",
     "lens": "NIKKOR Z 135mm f/1.8 S Plena",
     "focal_length": "135mm",
@@ -28567,6 +28679,8 @@
   },
   {
     "name": "Green Soul By Wong",
+    "displayName": "Green Soul",
+    "creator": "Wong",
     "camera": "NIKON Z5_2",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -29077,6 +29191,8 @@
   },
   {
     "name": "HK Reminiscence by Hiuman Lam",
+    "displayName": "HK Reminiscence",
+    "creator": "Hiuman Lam",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 14-30mm f/4 S",
     "focal_length": "14mm",
@@ -29587,6 +29703,8 @@
   },
   {
     "name": "HT Harmony by Hanaa Turkistani",
+    "displayName": "HT Harmony",
+    "creator": "Hanaa Turkistani",
     "camera": "NIKON Z 8",
     "lens": "16mm f/2.8D",
     "focal_length": "16mm",
@@ -30097,6 +30215,8 @@
   },
   {
     "name": "Hazy Memories by Julia Nimke",
+    "displayName": "Hazy Memories",
+    "creator": "Julia Nimke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 50-250mm f/4.5-6.3 VR",
     "focal_length": "93mm",
@@ -30607,6 +30727,8 @@
   },
   {
     "name": "Heartwarming by Yohei Sawamura",
+    "displayName": "Heartwarming",
+    "creator": "Yohei Sawamura",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 35mm f/1.4",
     "focal_length": "35mm",
@@ -31117,6 +31239,8 @@
   },
   {
     "name": "Hidamari Color by Haruka Koharu",
+    "displayName": "Hidamari Color",
+    "creator": "Haruka Koharu",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "16mm",
@@ -31627,6 +31751,8 @@
   },
   {
     "name": "Honey Tale by MASAYA",
+    "displayName": "Honey Tale",
+    "creator": "MASAYA",
     "camera": "NIKON Z5_2",
     "lens": "NIKKOR Z 135mm f/1.8 S Plena",
     "focal_length": "135mm",
@@ -32137,6 +32263,8 @@
   },
   {
     "name": "Honey by Ian Harland",
+    "displayName": "Honey",
+    "creator": "Ian Harland",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "32.5mm",
@@ -32647,6 +32775,8 @@
   },
   {
     "name": "Indoor Harmony by Julia Nimke",
+    "displayName": "Indoor Harmony",
+    "creator": "Julia Nimke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "34mm",
@@ -33157,6 +33287,8 @@
   },
   {
     "name": "Japanesque Film by Taishi Arashida",
+    "displayName": "Japanesque Film",
+    "creator": "Taishi Arashida",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "24mm",
@@ -33667,6 +33799,8 @@
   },
   {
     "name": "Kota-Green by TAKASU TILE",
+    "displayName": "Kota-Green",
+    "creator": "TAKASU TILE",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -34177,6 +34311,8 @@
   },
   {
     "name": "La Mer by Lou Jasmine",
+    "displayName": "La Mer",
+    "creator": "Lou Jasmine",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "43mm",
@@ -34687,6 +34823,8 @@
   },
   {
     "name": "MOSS by Nagisa Ichikawa",
+    "displayName": "MOSS",
+    "creator": "Nagisa Ichikawa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -35197,6 +35335,8 @@
   },
   {
     "name": "Mate Film by Choi matae",
+    "displayName": "Mate Film",
+    "creator": "Choi matae",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -35707,6 +35847,8 @@
   },
   {
     "name": "Matte Blue Gray by tanco",
+    "displayName": "Matte Blue Gray",
+    "creator": "tanco",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "36mm",
@@ -36217,6 +36359,8 @@
   },
   {
     "name": "Mellow Glow by Monamin",
+    "displayName": "Mellow Glow",
+    "creator": "Monamin",
     "camera": "NIKON Z5_2C",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -36727,6 +36871,8 @@
   },
   {
     "name": "Memory Reverie by hiromin",
+    "displayName": "Memory Reverie",
+    "creator": "hiromin",
     "camera": "NIKON Z5_2C",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -37237,6 +37383,8 @@
   },
   {
     "name": "Mid-Spring by Yinukhi",
+    "displayName": "Mid-Spring",
+    "creator": "Yinukhi",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 85mm f/1.8 S",
     "focal_length": "85mm",
@@ -37747,6 +37895,8 @@
   },
   {
     "name": "Midnight Blush by Preston Luke",
+    "displayName": "Midnight Blush",
+    "creator": "Preston Luke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -38257,6 +38407,8 @@
   },
   {
     "name": "Moisture Green by Hiroki Nose",
+    "displayName": "Moisture Green",
+    "creator": "Hiroki Nose",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "110mm",
@@ -38767,6 +38919,8 @@
   },
   {
     "name": "Moody Greens by Brittany Eliza Kunkel",
+    "displayName": "Moody Greens",
+    "creator": "Brittany Eliza Kunkel",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 24mm f/1.7",
     "focal_length": "24mm",
@@ -39277,6 +39431,8 @@
   },
   {
     "name": "Moody Shadows by Gilmar Smith",
+    "displayName": "Moody Shadows",
+    "creator": "Gilmar Smith",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 85mm f/1.8 S",
     "focal_length": "85mm",
@@ -39787,6 +39943,8 @@
   },
   {
     "name": "Movie Green Orange by Instant Film Studio",
+    "displayName": "Movie Green Orange",
+    "creator": "Instant Film Studio",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -40297,6 +40455,8 @@
   },
   {
     "name": "Movie Green Orange by Noise Woo",
+    "displayName": "Movie Green Orange",
+    "creator": "Noise Woo",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "88mm",
@@ -40807,6 +40967,8 @@
   },
   {
     "name": "Nature by Links",
+    "displayName": "Nature",
+    "creator": "Links",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "31mm",
@@ -41317,6 +41479,8 @@
   },
   {
     "name": "Negative Film Blue 01a",
+    "displayName": "Negative Film Blue 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "31mm",
@@ -41827,6 +41991,8 @@
   },
   {
     "name": "Negative Film Blue 01b",
+    "displayName": "Negative Film Blue 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "34.5mm",
@@ -42337,6 +42503,8 @@
   },
   {
     "name": "Negative Film Cyan 01a",
+    "displayName": "Negative Film Cyan 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -42847,6 +43015,8 @@
   },
   {
     "name": "Negative Film Green&Cyan 01a",
+    "displayName": "Negative Film Green&Cyan 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -43357,6 +43527,8 @@
   },
   {
     "name": "Negative Film Tungsten Color 01a",
+    "displayName": "Negative Film Tungsten Color 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -43867,6 +44039,8 @@
   },
   {
     "name": "Negative Film Tungsten Color 01b",
+    "displayName": "Negative Film Tungsten Color 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -44377,6 +44551,8 @@
   },
   {
     "name": "Negative Film Yellow 01a",
+    "displayName": "Negative Film Yellow 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "42mm",
@@ -44887,6 +45063,8 @@
   },
   {
     "name": "Negative Film Yellow 01b",
+    "displayName": "Negative Film Yellow 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -45397,6 +45575,8 @@
   },
   {
     "name": "Negative Film Yellow 02a",
+    "displayName": "Negative Film Yellow 02a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -45907,6 +46087,8 @@
   },
   {
     "name": "Negative Film Yellow 02b",
+    "displayName": "Negative Film Yellow 02b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -46417,6 +46599,8 @@
   },
   {
     "name": "Negative Film Yellow 03a",
+    "displayName": "Negative Film Yellow 03a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -46927,6 +47111,8 @@
   },
   {
     "name": "Negative Film Yellow 03b",
+    "displayName": "Negative Film Yellow 03b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "42mm",
@@ -47437,6 +47623,8 @@
   },
   {
     "name": "Negative Film Yellow&Cyan 01a",
+    "displayName": "Negative Film Yellow&Cyan 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "25.5mm",
@@ -47947,6 +48135,8 @@
   },
   {
     "name": "Negative Film Yellow&Cyan 02a",
+    "displayName": "Negative Film Yellow&Cyan 02a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -48457,6 +48647,8 @@
   },
   {
     "name": "Negative Film Yellow&Green 01a",
+    "displayName": "Negative Film Yellow&Green 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "51mm",
@@ -48967,6 +49159,8 @@
   },
   {
     "name": "NegativeFilm Cyan&Blue 01a",
+    "displayName": "NegativeFilm Cyan&Blue 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -49477,6 +49671,8 @@
   },
   {
     "name": "NegativeFilm Cyan&Blue 01b",
+    "displayName": "NegativeFilm Cyan&Blue 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -49987,6 +50183,8 @@
   },
   {
     "name": "NegativeFilm Green&Cyan 01b",
+    "displayName": "NegativeFilm Green&Cyan 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -50497,6 +50695,8 @@
   },
   {
     "name": "NegativeFilm Red&Cyan 01a",
+    "displayName": "NegativeFilm Red&Cyan 01a",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -51007,6 +51207,8 @@
   },
   {
     "name": "NegativeFilm Red&Cyan 01b",
+    "displayName": "NegativeFilm Red&Cyan 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "70mm",
@@ -51517,6 +51719,8 @@
   },
   {
     "name": "NegativeFilm Yellow&Green 01b",
+    "displayName": "NegativeFilm Yellow&Green 01b",
+    "creator": "Nikon",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "24mm",
@@ -52027,6 +52231,8 @@
   },
   {
     "name": "Neon Glow by Brandon Woelfel",
+    "displayName": "Neon Glow",
+    "creator": "Brandon Woelfel",
     "camera": "NIKON Z 7_2",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -52537,6 +52743,8 @@
   },
   {
     "name": "Nights Like This by Dondre Green",
+    "displayName": "Nights Like This",
+    "creator": "Dondre Green",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 24mm f/1.7",
     "focal_length": "24mm",
@@ -53047,6 +53255,8 @@
   },
   {
     "name": "Painterly Light by D'Ann Boal",
+    "displayName": "Painterly Light",
+    "creator": "D’Ann Boal",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 85mm f/1.2 S",
     "focal_length": "85mm",
@@ -53557,6 +53767,8 @@
   },
   {
     "name": "Pale Tale by Yuri",
+    "displayName": "Pale Tale",
+    "creator": "Yuri",
     "camera": "NIKON Z5_2",
     "lens": "NIKKOR Z 24-200mm f/4-6.3 VR",
     "focal_length": "51mm",
@@ -54067,6 +54279,8 @@
   },
   {
     "name": "Pastel Nostalgia by Takahiro Sakai",
+    "displayName": "Pastel Nostalgia",
+    "creator": "Takahiro Sakai​",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "48mm",
@@ -54577,6 +54791,8 @@
   },
   {
     "name": "Pastelpink Portrait by Yuki Hirotani",
+    "displayName": "Pastelpink Portrait",
+    "creator": "Yuki Hirotani",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "16mm",
@@ -55087,6 +55303,8 @@
   },
   {
     "name": "Pink Watercolor by HYEYA",
+    "displayName": "Pink Watercolor",
+    "creator": "HYEYA",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX MC 35mm f/1.7",
     "focal_length": "35mm",
@@ -55597,6 +55815,8 @@
   },
   {
     "name": "Primary Pop by Gilmar Smith",
+    "displayName": "Primary Pop",
+    "creator": "Gilmar Smith",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/4 S",
     "focal_length": "65mm",
@@ -56107,6 +56327,8 @@
   },
   {
     "name": "Pure Pale by jyota tomonori",
+    "displayName": "Pure Pale",
+    "creator": "jyota tomonori",
     "camera": "NIKON Z5_2C",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -56617,6 +56839,8 @@
   },
   {
     "name": "Purple Mood by LUIZCLAS",
+    "displayName": "Purple Mood",
+    "creator": "LUIZCLAS​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -57127,6 +57351,8 @@
   },
   {
     "name": "QUIET by Nagisa Ichikawa",
+    "displayName": "QUIET",
+    "creator": "Nagisa Ichikawa",
     "camera": "NIKON Z5_2",
     "lens": "NIKKOR Z 24-70mm f/2.8 S II",
     "focal_length": "70mm",
@@ -57637,6 +57863,8 @@
   },
   {
     "name": "Red Mood by LUIZCLAS",
+    "displayName": "Red Mood",
+    "creator": "LUIZCLAS​",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 35mm f/1.8 S",
     "focal_length": "35mm",
@@ -58147,6 +58375,8 @@
   },
   {
     "name": "Rose Old Film by Fujikawa hinano",
+    "displayName": "Rose Old Film",
+    "creator": "Fujikawa hinano",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z MC 50mm f/2.8",
     "focal_length": "50mm",
@@ -58657,6 +58887,8 @@
   },
   {
     "name": "Satoyama by Hiroshi Kikumoto",
+    "displayName": "Satoyama",
+    "creator": "Hiroshi Kikumoto",
     "camera": "NIKON Z5_2C",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -59167,6 +59399,8 @@
   },
   {
     "name": "Setouchi Blue by Noci Kosho",
+    "displayName": "Setouchi Blue",
+    "creator": "Noci Kosho",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.8 S",
     "focal_length": "50mm",
@@ -59677,6 +59911,8 @@
   },
   {
     "name": "Shades of Fall by Brittany Eliza Kunkel",
+    "displayName": "Shades of Fall",
+    "creator": "Brittany Eliza Kunkel",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 12-28mm f/3.5-5.6 PZ VR",
     "focal_length": "12mm",
@@ -60187,6 +60423,8 @@
   },
   {
     "name": "Sky Mist Film by Fujikawa hinano",
+    "displayName": "Sky Mist Film",
+    "creator": "Fujikawa hinano",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z MC 50mm f/2.8",
     "focal_length": "50mm",
@@ -60697,6 +60935,8 @@
   },
   {
     "name": "Soft Film by Leno Cainelli",
+    "displayName": "Soft Film",
+    "creator": "Leno Cainelli",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "26.5mm",
@@ -61207,6 +61447,8 @@
   },
   {
     "name": "Soft Vivid by Vijay Eesam",
+    "displayName": "Soft Vivid",
+    "creator": "Vijay Eesam",
     "camera": "NIKON Z 7_2",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -61717,6 +61959,8 @@
   },
   {
     "name": "Summertime Shine by Dondre Green",
+    "displayName": "Summertime Shine",
+    "creator": "Dondre Green",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -62227,6 +62471,8 @@
   },
   {
     "name": "Summertime by Marcello Zerletti",
+    "displayName": "Summertime",
+    "creator": "Marcello Zerletti",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "27.5mm",
@@ -62737,6 +62983,8 @@
   },
   {
     "name": "Sunkissed Cool by Julia Nimke",
+    "displayName": "Sunkissed Cool",
+    "creator": "Julia Nimke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 24mm f/1.7",
     "focal_length": "24mm",
@@ -63247,6 +63495,8 @@
   },
   {
     "name": "Sunkissed Warmth by Julia Nimke",
+    "displayName": "Sunkissed Warmth",
+    "creator": "Julia Nimke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 24mm f/1.7",
     "focal_length": "24mm",
@@ -63757,6 +64007,8 @@
   },
   {
     "name": "Sunlight & Happiness by D'Ann Boal",
+    "displayName": "Sunlight & Happiness",
+    "creator": "D’Ann Boal",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 135mm f/1.8 S Plena",
     "focal_length": "135mm",
@@ -64267,6 +64519,8 @@
   },
   {
     "name": "Sunset Film Portrait by Jatenipat Ketpradit (JKBoy)",
+    "displayName": "Sunset Film Portrait",
+    "creator": "Jatenipat Ketpradit (JKBoy)",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "40mm",
@@ -64777,6 +65031,8 @@
   },
   {
     "name": "Sunset Glow by Amanatsu Mikan",
+    "displayName": "Sunset Glow",
+    "creator": "Amanatsu Mikan",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -65287,6 +65543,8 @@
   },
   {
     "name": "Sunset Reset by Baek Jaekwang",
+    "displayName": "Sunset Reset",
+    "creator": "Baek Jaekwang",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z MC 50mm f/2.8",
     "focal_length": "50mm",
@@ -65797,6 +66055,8 @@
   },
   {
     "name": "Teal & Orange by Brandon Woelfel",
+    "displayName": "Teal & Orange",
+    "creator": "Brandon Woelfel",
     "camera": "NIKON Z 7_2",
     "lens": "NIKKOR Z 20mm f/1.8 S",
     "focal_length": "20mm",
@@ -66307,6 +66567,8 @@
   },
   {
     "name": "Tender Clear by Fuka Kamata",
+    "displayName": "Tender Clear",
+    "creator": "Fuka Kamata",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 18-140mm f/3.5-6.3 VR",
     "focal_length": "140mm",
@@ -66817,6 +67079,8 @@
   },
   {
     "name": "Textured Documentary by MediaStorm",
+    "displayName": "Textured Documentary",
+    "creator": "MediaStorm",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
     "focal_length": "200mm",
@@ -67327,6 +67591,8 @@
   },
   {
     "name": "The SOFT GLOW AURA by Harpreet Singh",
+    "displayName": "The SOFT GLOW AURA",
+    "creator": "Harpreet Singh",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "47mm",
@@ -67837,6 +68103,8 @@
   },
   {
     "name": "Turquoise Blue by Yuki Hirotani",
+    "displayName": "Turquoise Blue",
+    "creator": "Yuki Hirotani",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -68347,6 +68615,8 @@
   },
   {
     "name": "USA Film Black and White by Vincent Versace",
+    "displayName": "USA Film Black and White",
+    "creator": "Vincent Versace",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -68857,6 +69127,8 @@
   },
   {
     "name": "VINTAGE FILM by Ludwig Favre",
+    "displayName": "VINTAGE FILM",
+    "creator": "Ludwig Favre",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 24-70mm f/2.8 S",
     "focal_length": "70mm",
@@ -69367,6 +69639,8 @@
   },
   {
     "name": "Vibrant 2383 by Francois Lamoureux",
+    "displayName": "Vibrant 2383",
+    "creator": "Francois Lamoureux",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 26mm f/2.8",
     "focal_length": "26mm",
@@ -69877,6 +70151,8 @@
   },
   {
     "name": "Vintage Autumn by Brittany Eliza Kunkel",
+    "displayName": "Vintage Autumn",
+    "creator": "Brittany Eliza Kunkel",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z 50mm f/1.4",
     "focal_length": "50mm",
@@ -70387,6 +70663,8 @@
   },
   {
     "name": "Vintage Flash by Kazu Fujisawa",
+    "displayName": "Vintage Flash",
+    "creator": "Kazu Fujisawa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -70897,6 +71175,8 @@
   },
   {
     "name": "Vintage Mellow by Takahiro Sakai",
+    "displayName": "Vintage Mellow",
+    "creator": "Takahiro Sakai​",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
     "focal_length": "92mm",
@@ -71407,6 +71687,8 @@
   },
   {
     "name": "Vintage Portrait by Kazu Fujisawa",
+    "displayName": "Vintage Portrait",
+    "creator": "Kazu Fujisawa",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -71917,6 +72199,8 @@
   },
   {
     "name": "Vintage Touch by Amy Shore",
+    "displayName": "Vintage Touch",
+    "creator": "Amy Shore",
     "camera": "NIKON Z 9",
     "lens": "NIKKOR Z 35mm f/1.2 S",
     "focal_length": "35mm",
@@ -72427,6 +72711,8 @@
   },
   {
     "name": "Vintage Vibes by Preston Luke",
+    "displayName": "Vintage Vibes",
+    "creator": "Preston Luke",
     "camera": "NIKON Z50_2",
     "lens": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR",
     "focal_length": "16mm",
@@ -72937,6 +73223,8 @@
   },
   {
     "name": "Vitality Film by Peng Mango",
+    "displayName": "Vitality Film",
+    "creator": "Peng Mango",
     "camera": "NIKON Z f",
     "lens": "AF-S NIKKOR 24-70mm f/2.8E ED VR",
     "focal_length": "55mm",
@@ -73447,6 +73735,8 @@
   },
   {
     "name": "Warm Portrait by Y2",
+    "displayName": "Warm Portrait",
+    "creator": "Y2",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 85mm f/1.2 S",
     "focal_length": "85mm",
@@ -73957,6 +74247,8 @@
   },
   {
     "name": "Warm Street by Ben",
+    "displayName": "Warm Street",
+    "creator": "Ben",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 70-180mm f/2.8",
     "focal_length": "98mm",
@@ -74467,6 +74759,8 @@
   },
   {
     "name": "Warm-toned Portrait by Wazika",
+    "displayName": "Warm-toned Portrait",
+    "creator": "Wazika",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 24-120mm f/4 S",
     "focal_length": "120mm",
@@ -74977,6 +75271,8 @@
   },
   {
     "name": "Warm-toned dim lighting by Luna",
+    "displayName": "Warm-toned dim lighting",
+    "creator": "Luna Atlantis",
     "camera": "NIKON Z6_3",
     "lens": "NIKKOR Z 50mm f/1.2 S",
     "focal_length": "50mm",
@@ -75487,6 +75783,8 @@
   },
   {
     "name": "Winter Hues by Eeva",
+    "displayName": "Winter Hues",
+    "creator": "Eeva Makinen",
     "camera": "NIKON Z 8",
     "lens": "NIKKOR Z 70-200mm f/2.8 VR S",
     "focal_length": "200mm",
@@ -75997,6 +76295,8 @@
   },
   {
     "name": "Yoin by asami",
+    "displayName": "Yoin",
+    "creator": "asami",
     "camera": "NIKON Z5_2C",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
@@ -76507,6 +76807,8 @@
   },
   {
     "name": "Yuragi by Kimura Hinami",
+    "displayName": "Yuragi",
+    "creator": "Kimura Hinami",
     "camera": "NIKON Z f",
     "lens": "NIKKOR Z 40mm f/2",
     "focal_length": "40mm",
