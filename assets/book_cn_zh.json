@@ -1,7 +1,7 @@
 {
   "bookId": "01HXDNNTHY1AZ6RVMMXSXY3BTK",
   "label": "创意色彩灵感库",
-  "isNew": true,
+  "isNew": false,
   "recipes": [
     {
       "name": "Mellow Glow by Monamin",
@@ -13,7 +13,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ0HABCKZPSTRJX21G47D",
       "publicDate": "2026-11-27T09:25:48+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "La Mer by Lou Jasmine",
@@ -25,7 +25,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ0S121671YNE741TM8M8",
       "publicDate": "2026-11-27T09:25:31+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Blue Hour by Rafaelle",
@@ -37,7 +37,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ0Y1TWF2YCTP75G7V0NE",
       "publicDate": "2026-11-27T09:25:18+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Pure Pale by jyota tomonori",
@@ -49,7 +49,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ12H9HJNASVP4YEGCN8P",
       "publicDate": "2026-11-27T09:25:02+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Memory Reverie by hiromin",
@@ -61,7 +61,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ17R541WVAA82TC98CGF",
       "publicDate": "2026-11-27T09:24:40+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Satoyama by Hiroshi Kikumoto",
@@ -73,7 +73,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ1BZC0FQXEDNG1FWJGMJ",
       "publicDate": "2026-11-27T09:24:12+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Yoin by asami",
@@ -85,7 +85,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M7GZJ1H1SQV30Z1MW4Z1PZQD",
       "publicDate": "2026-11-27T09:23:46+08:00",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Mate Film by Choi matae",

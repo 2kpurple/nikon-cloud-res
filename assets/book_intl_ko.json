@@ -1,7 +1,7 @@
 {
   "bookId": "01HXE535KPW07SK75SZT0B5GJP",
   "label": "이미징 레시피",
-  "isNew": true,
+  "isNew": false,
   "recipes": [
     {
       "name": "Mellow Glow by Monamin",
@@ -13,7 +13,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJEV0KSB88V04YRHMXAX",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "La Mer by Lou Jasmine",
@@ -25,7 +25,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJ2RQETC2DPZYF4YCRC0",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Blue Hour by Rafaelle",
@@ -37,7 +37,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJ8W3DVAVZA0NA9J2B3V",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Pure Pale by jyota tomonori",
@@ -49,7 +49,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJQGD16E7YM079GP2K9H",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Memory Reverie by hiromin",
@@ -61,7 +61,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJKEY0VA95GMDTRZFNA3",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Satoyama by Hiroshi Kikumoto",
@@ -73,7 +73,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNJWARDTSFR93ER0G10K9",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Yoin by asami",
@@ -85,7 +85,7 @@
       "coverHeight": 1080,
       "detailUrl": "/recipe/release/detail/?id=01M79VNK11F6RHF576461RWK6P",
       "publicDate": null,
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Mate Film by Choi matae",
